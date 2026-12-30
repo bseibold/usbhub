@@ -1,0 +1,34 @@
+(version 1)
+
+(rule "JLC via 0.2-0.29 hole needs 0.45 pad (else surcharge)"
+  (condition "A.Type == 'Via'")
+  (constraint hole_size (min 0.2mm))
+  (constraint via_diameter (min 0.45mm))
+  (severity error))
+
+(rule "JLC plated pad ring"
+  (condition "A.Type == 'Pad' && A.Pad_Type == 'Through-hole' && A.Hole_Size_X >= 0.4mm")
+  (constraint annular_width (min 0.15mm))
+  (severity error))
+
+(rule "JLC plated pad hole to copper"
+  (condition "A.Type == 'Pad' && A.Pad_Type == 'Through-hole' && A.Hole_Size_X >= 0.4mm")
+  (constraint hole_clearance (min 0.28mm))
+  (severity error))
+
+(rule "JLC pad hole to pad hole"
+  (condition "A.Type == 'Pad' && B.Type == 'Pad' && A.Hole_Size_X >= 0.4mm && B.Hole_Size_X >= 0.4mm")
+  (constraint hole_to_hole (min 0.45mm))
+  (severity error))
+
+(rule "USB fan-out at connectors and ESD parts"
+  (condition "A.hasNetclass('USB_SS') || A.hasNetclass('USB_HS')")
+  (constraint clearance (min 0.1mm))
+  (severity error))
+
+(rule "USB-C connector land pattern as in the datasheet (0.4 holes, 0.8 pitch)"
+  (condition "(A.memberOfFootprint('J1') && B.memberOfFootprint('J1')) || (A.memberOfFootprint('J4') && B.memberOfFootprint('J4'))")
+  (constraint hole_to_hole (min 0.39mm))
+  (constraint hole_clearance (min 0.24mm))
+  (constraint clearance (min 0.1mm))
+  (severity error))

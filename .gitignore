@@ -1,0 +1,11 @@
+# KiCad local state, locks and automatic backups
+*-backups/
+*.kicad_prl
+*.lck
+~*
+fp-info-cache
+_autosave-*
+*.bak
+
+# Parts database, 490 MB, can be downloaded again
+jlcpcb-components.sqlite3*
