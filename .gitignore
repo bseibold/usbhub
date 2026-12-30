@@ -9,3 +9,6 @@ _autosave-*
 
 # Parts database, 490 MB, can be downloaded again
 jlcpcb-components.sqlite3*
+
+# JLCPCB order files, exported from the board
+production/

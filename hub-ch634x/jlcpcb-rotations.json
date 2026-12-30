@@ -1,0 +1,67 @@
+{
+ "schema_version": 1,
+ "policy_id": "hub-ch634x-jlcpcb-v1",
+ "provenance": "From pad positions and pin functions of JLCPCB's own (EasyEDA) footprint compared with KiCad's; not yet seen in the order preview (2026-12-31)",
+ "footprint_rules": [
+  {
+   "id": "sot-23",
+   "footprint_exact": "SOT-23",
+   "rotation_degrees": 180,
+   "note": "From pad positions and pin functions of JLCPCB's own (EasyEDA) footprint compared with KiCad's; not yet seen in the order preview"
+  },
+  {
+   "id": "sot-23-6",
+   "footprint_exact": "SOT-23-6",
+   "rotation_degrees": 270,
+   "note": "From pad positions and pin functions of JLCPCB's own (EasyEDA) footprint compared with KiCad's; not yet seen in the order preview"
+  },
+  {
+   "id": "sot-583",
+   "footprint_exact": "SOT-583-8",
+   "rotation_degrees": 270,
+   "note": "From pad positions and pin functions of JLCPCB's own (EasyEDA) footprint compared with KiCad's; not yet seen in the order preview"
+  },
+  {
+   "id": "uson-10",
+   "footprint_exact": "USON-10_2.5x1.0mm_P0.5mm",
+   "rotation_degrees": 270,
+   "note": "From pad positions and pin functions of JLCPCB's own (EasyEDA) footprint compared with KiCad's; not yet seen in the order preview"
+  },
+  {
+   "id": "qfn-68",
+   "footprint_exact": "QFN-68-1EP_8x8mm_P0.4mm_EP5.2x5.2mm_ThermalVias",
+   "rotation_degrees": 270,
+   "note": "From pad positions and pin functions of JLCPCB's own (EasyEDA) footprint compared with KiCad's; not yet seen in the order preview"
+  },
+  {
+   "id": "sod-523",
+   "footprint_exact": "D_SOD-523",
+   "rotation_degrees": 180,
+   "note": "From pad positions and pin functions of JLCPCB's own (EasyEDA) footprint compared with KiCad's; not yet seen in the order preview. C7420320: pad 1 is the anode there, the cathode in KiCad"
+  },
+  {
+   "id": "led-0603",
+   "footprint_exact": "LED_0603_1608Metric",
+   "rotation_degrees": 0,
+   "note": "From pad positions and pin functions of JLCPCB's own (EasyEDA) footprint compared with KiCad's; not yet seen in the order preview. C2290, C2286: pad 1 is the anode there, the cathode in KiCad, on opposite sides"
+  },
+  {
+   "id": "sma",
+   "footprint_exact": "D_SMA",
+   "rotation_degrees": 0,
+   "note": "From pad positions and pin functions of JLCPCB's own (EasyEDA) footprint compared with KiCad's; not yet seen in the order preview"
+  },
+  {
+   "id": "crystal-2520",
+   "footprint_exact": "Crystal_SMD_2520-4Pin_2.5x2.0mm",
+   "rotation_degrees": 0,
+   "note": "From pad positions and pin functions of JLCPCB's own (EasyEDA) footprint compared with KiCad's; not yet seen in the order preview"
+  },
+  {
+   "id": "usb-a",
+   "footprint_exact": "USB3_A_Receptacle_HCTL_HC-ST-003-01-J",
+   "rotation_degrees": 0,
+   "note": "From pad positions and pin functions of JLCPCB's own (EasyEDA) footprint compared with KiCad's; not yet seen in the order preview"
+  }
+ ]
+}
