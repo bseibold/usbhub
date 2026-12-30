@@ -8,7 +8,8 @@ footprint positions and the 3D model sizes from ../hub-ch634x.kicad_pcb, so
 small placement changes carry over. Writes into this folder:
   hub-ch634x-base.step / .stl        base; the board drops into it
   hub-ch634x-lid.step / .stl         lid; the STL is flipped for printing
-  hub-ch634x-jack-base, -jack-lid    the same with the barrel jack J7 fitted
+  hub-ch634x-jack-base, -jack-lid    the same with the barrel jack J7 instead of
+                                     the USB-C charger input J2
                                      (taller: the jack is 10.7 mm high)
   hub-ch634x[-jack]-assembly.step    --assembly: board, base and lid
   web/*.glb, web/manifest.json       --web: for the viewer web/index.html
@@ -177,6 +178,8 @@ bx0, by0, bx1, by1 = BOARD.bounds
 HOLES = [at(r)[:2] for r in ("H1", "H2", "H3", "H4")]
 USB_A = {"J3": "1", "J6": "4", "J5": "3"}              # opening left; hub port number
 USB_C = {"J1": "back", "J2": "right", "J4": "front"}   # wall
+CHARGER, JACK = "J2", "J7"     # only one of them is fitted
+JACK_DNP = (CHARGER, "R5", "R6")       # not fitted with the jack: J2 and its CC resistors
 LEDS = ("D4", "D7", "D6", "D5", "D3", "D13")
 A_MOUTH, A_W, A_Z0, A_Z1 = 13.9, 14.6, 0.55, 7.75      # USB-A: front edge (own axes), rim
 A_SHELL = 7.0
@@ -276,19 +279,21 @@ def jack_box():
     return next(b for b in boxes() if b[0].startswith("BarrelJack"))
 
 
+def usb_c(jack):
+    """The USB-C connectors that are fitted."""
+    return [r for r in USB_C if not (jack and r == CHARGER)]
+
+
 def cuts(jack):
     out = []
     for r in USB_A:
         out += opening(r, A_MOUTH, (A_W, A_Z0, A_Z1), PLUG_A)
-    for r in USB_C:
+    for r in usb_c(jack):
         out += opening(r, C_MOUTH, (C_W, 0.0, C_Z1), PLUG_C)
     if jack:
         _, x0, y0, x1, y1, z0, z1 = jack_box()
         out.append(kbox(bx1 - 2, y0 - 0.2, bx1 + 5, y1 + 0.2, -0.3, z1 + 0.3))
         out.append(kbox(x1 - 0.05, y0 - 1.5, bx1 + 5, y1 + 1.5, -0.3, z1 + 0.3))      # the plug's body
-        yc = at("J2")[1] + PLUG_C[0] / 2      # no thin fin next to J2's recess
-        if 0 < y0 - 0.2 - yc < 1.2:
-            out.append(kbox(at("J2", 0, C_MOUTH)[0], yc - 0.1, bx1 + 5, y0, -0.3, z1 + 0.3))
     return out
 
 
@@ -400,7 +405,7 @@ def make_lid(jack):
         lid -= label(n, 122.5, at(ref)[1], 7, z_top)
     lid -= label("2", at("J4")[0], 126.0, 7, z_top)
     lid -= label("PC", at("J1")[0], 78.5, 6, z_top)
-    lid -= label("5V", 167.5, at("J2")[1], 6.4, z_top)
+    lid -= label("5V", 167.5, sum(jack_box()[2:5:2]) / 2 if jack else at(CHARGER)[1], 6.4, z_top)
     lid -= label("ON", 165.5, at("D3")[1], 6, z_top)
     lid -= label("ERR", 164.0, at("D13")[1], 5.7, z_top)
     return lid
@@ -437,11 +442,11 @@ def model_boxes():
     return out
 
 
-def connectors():
+def connectors(jack):
     """The USB connectors' real shapes, placed (not just bounding boxes)."""
     out = []
     for refs, name in ((USB_A, "USB3_A_Receptacle_HCTL_HC-ST-003-01-J"),
-                       (USB_C, "USB_C_Receptacle_SHOUHAN_TYPE-C-24P-QCHT")):
+                       (usb_c(jack), "USB_C_Receptacle_SHOUHAN_TYPE-C-24P-QCHT")):
         model = import_step(MODELS / f"{name}.step")
         for r in refs:
             x, y, rot, _ = footprints[r]
@@ -484,21 +489,21 @@ def check(base, lid, jack, i, n):
             continue
         bodies.append((name, kbox(x0 + 0.02, y0 + 0.02, x1 - 0.02, y1 - 0.02, max(z0, 0) + 0.02, z1 - 0.02)))
     for ref, (_, _, _, fp) in footprints.items():      # solder tails
-        if ref.startswith("J"):
+        if ref.startswith("J") and not (jack and ref == CHARGER):
             tail = 0.9 if ref in USB_C else 2.9
             bodies += [("pin of " + ref, kcyl(*at(ref, *xy(item(p, "at"))), 1.2, -PCB_T - tail, -PCB_T))
                        for p in items(fp, "pad") if p[2] in ("thru_hole", "np_thru_hole")]
-    for r, m in connectors():
+    for r, m in connectors(jack):
         bodies += [(r, s) for s in m.solids()]
     for r in USB_A:       # plugs fully inserted: overmould up to the connector's mouth
         p, q = at(r, -8, A_MOUTH), at(r, 8, A_MOUTH + 20)
         bodies.append((f"plug in {r}", kbox(min(p[0], q[0]), min(p[1], q[1]), max(p[0], q[0]), max(p[1], q[1]), 0.15, 8.15)))
-    for r in USB_C:
+    for r in usb_c(jack):
         p, q = at(r, -6.17, C_MOUTH), at(r, 6.17, C_MOUTH + 20)
         bodies.append((f"plug in {r}", kbox(min(p[0], q[0]), min(p[1], q[1]), max(p[0], q[0]), max(p[1], q[1]), -1.67, 4.83)))
     jobs = [(name, body, pname, part) for name, body in bodies for pname, part in (("base", base), ("lid", lid))]
     # dropping the board in: the connectors on their way down into the base
-    for r, m in connectors():
+    for r, m in connectors(jack):
         for dz in (1, 2, 3, 4, 5):
             jobs += [(f"{r} raised by {dz} mm", Pos(0, 0, dz) * s, "base", base) for s in m.solids()]
     if jack:
@@ -528,10 +533,18 @@ def check(base, lid, jack, i, n):
     return bad
 
 
+def fitted(jack):
+    """kicad-cli options: with the barrel jack or with the USB-C charger input."""
+    if jack:
+        dnp = {r for r, (_, _, _, fp) in footprints.items() if "dnp" in (item(fp, "attr") or [])}
+        return ["--component-filter", ",".join(r for r in footprints if r == JACK or r not in dnp.union(JACK_DNP))]
+    return ["--no-dnp"]
+
+
 def board_model(jack):
     with tempfile.TemporaryDirectory() as d:
         subprocess.run(["kicad-cli", "pcb", "export", "step", "--subst-models", "-f", "-o", f"{d}/b.step"]
-                       + ([] if jack else ["--no-dnp"]) + [str(PCB)], check=True, capture_output=True)
+                       + fitted(jack) + [str(PCB)], check=True, capture_output=True)
         m = import_step(f"{d}/b.step")
     pcb = max(m.solids(), key=lambda s: s.bounding_box().size.X * s.bounding_box().size.Y).bounding_box()
     return Pos(0, 0, -pcb.max.Z) * m
@@ -619,7 +632,7 @@ def web(base, lid, jack):
             pbr(raw / f"{name}.glb", lambda rgb: False)
         subprocess.run(["kicad-cli", "pcb", "export", "glb", "--user-origin", "0x0mm", "--subst-models",
                         "--include-tracks", "--include-pads", "--include-zones", "--include-silkscreen",
-                        "--include-soldermask", *([] if jack else ["--no-dnp"]), "-f", "-o", str(raw / "pcb.glb"),
+                        "--include-soldermask", *fitted(jack), "-f", "-o", str(raw / "pcb.glb"),
                         str(PCB)], check=True, capture_output=True)
         pbr(raw / "pcb.glb", metallic)
         for name in ("base", "pcb", "lid"):

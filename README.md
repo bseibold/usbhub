@@ -9,6 +9,10 @@ designed for assembly at JLCPCB, with basic and preferred parts where possible.
 **Status: nothing here has been built or tested yet.** uhubctl may need changes
 to support these hub chips.
 
+The schematics, component placement, routing and enclosure were done by
+[Claude](https://claude.com/claude-code), Anthropic's AI model. Bernhard Seibold
+only guided the process.
+
 There are two variants: a simple one, and one with USB Power Delivery.
 
 | | `hub-ch634x/` | `hub-tusb8041/` |
@@ -56,8 +60,8 @@ status LED, one LED per port and red LEDs for faults.
 ## Files
 
 - `lib/`: symbols, footprints and 3D models used by both projects
-- `hub-ch634x/enclosure/`: case with or without the barrel jack, as STL and STEP
-  files. To regenerate them after a board change (needs
+- `hub-ch634x/enclosure/`: case for the board with the USB-C charger input or with
+  the barrel jack (`-jack`), as STL and STEP files. To regenerate them after a board change (needs
   [uv](https://docs.astral.sh/uv/) and `kicad-cli`; `--web` also updates the 3D
   view and needs `npx`):
 
