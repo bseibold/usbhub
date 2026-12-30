@@ -2663,6 +2663,1431 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Connector:USB_C_Receptacle"
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "J"
+				(at -10.16 29.21 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "USB_C_Receptacle"
+				(at 10.16 29.21 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify right)
+				)
+			)
+			(property "Footprint" ""
+				(at 3.81 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.usb.org/sites/default/files/documents/usb_type-c.zip"
+				(at 3.81 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "USB Full-Featured Type-C Receptacle connector"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "usb universal serial bus type-C full-featured"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "USB*C*Receptacle*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "USB_C_Receptacle_0_0"
+				(rectangle
+					(start -0.254 -35.56)
+					(end 0.254 -34.544)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start 10.16 25.654)
+					(end 9.144 25.146)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start 10.16 20.574)
+					(end 9.144 20.066)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start 10.16 18.034)
+					(end 9.144 17.526)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start 10.16 12.954)
+					(end 9.144 12.446)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start 10.16 10.414)
+					(end 9.144 9.906)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start 10.16 7.874)
+					(end 9.144 7.366)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start 10.16 5.334)
+					(end 9.144 4.826)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start 10.16 0.254)
+					(end 9.144 -0.254)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start 10.16 -2.286)
+					(end 9.144 -2.794)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start 10.16 -7.366)
+					(end 9.144 -7.874)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start 10.16 -9.906)
+					(end 9.144 -10.414)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start 10.16 -14.986)
+					(end 9.144 -15.494)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start 10.16 -17.526)
+					(end 9.144 -18.034)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start 10.16 -22.606)
+					(end 9.144 -23.114)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start 10.16 -25.146)
+					(end 9.144 -25.654)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start 10.16 -30.226)
+					(end 9.144 -30.734)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start 10.16 -32.766)
+					(end 9.144 -33.274)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "USB_C_Receptacle_0_1"
+				(rectangle
+					(start -10.16 27.94)
+					(end 10.16 -35.56)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(polyline
+					(pts
+						(xy -8.89 -3.81) (xy -8.89 3.81)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -7.62 -3.81)
+					(end -6.35 3.81)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(arc
+					(start -7.62 3.81)
+					(mid -6.985 4.4423)
+					(end -6.35 3.81)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start -7.62 3.81)
+					(mid -6.985 4.4423)
+					(end -6.35 3.81)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(arc
+					(start -8.89 3.81)
+					(mid -6.985 5.7067)
+					(end -5.08 3.81)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start -5.08 -3.81)
+					(mid -6.985 -5.7067)
+					(end -8.89 -3.81)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start -6.35 -3.81)
+					(mid -6.985 -4.4423)
+					(end -7.62 -3.81)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start -6.35 -3.81)
+					(mid -6.985 -4.4423)
+					(end -7.62 -3.81)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy -5.08 3.81) (xy -5.08 -3.81)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "USB_C_Receptacle_1_1"
+				(circle
+					(center -2.54 1.143)
+					(radius 0.635)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 4.318) (xy 0 6.858) (xy 1.27 4.318) (xy -1.27 4.318)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -2.032) (xy 2.54 0.508) (xy 2.54 1.778)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -3.302) (xy -2.54 -0.762) (xy -2.54 0.508)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -5.842) (xy 0 4.318)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 0 -5.842)
+					(radius 1.27)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(rectangle
+					(start 1.905 1.778)
+					(end 3.175 3.048)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(pin passive line
+					(at 0 -40.64 90)
+					(length 5.08)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "A1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 15.24 -10.16 180)
+					(length 5.08)
+					(name "TX1+"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "A2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 15.24 -7.62 180)
+					(length 5.08)
+					(name "TX1-"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "A3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 15.24 25.4 180)
+					(length 5.08)
+					(name "VBUS"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "A4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 15.24 20.32 180)
+					(length 5.08)
+					(name "CC1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "A5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 15.24 7.62 180)
+					(length 5.08)
+					(name "D+"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "A6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 15.24 12.7 180)
+					(length 5.08)
+					(name "D-"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "A7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 15.24 -30.48 180)
+					(length 5.08)
+					(name "SBU1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "A8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 15.24 25.4 180)
+					(length 5.08)
+					(hide yes)
+					(name "VBUS"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "A9"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 15.24 -15.24 180)
+					(length 5.08)
+					(name "RX2-"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "A10"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 15.24 -17.78 180)
+					(length 5.08)
+					(name "RX2+"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "A11"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -40.64 90)
+					(length 5.08)
+					(hide yes)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "A12"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -40.64 90)
+					(length 5.08)
+					(hide yes)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "B1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 15.24 -25.4 180)
+					(length 5.08)
+					(name "TX2+"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "B2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 15.24 -22.86 180)
+					(length 5.08)
+					(name "TX2-"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "B3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 15.24 25.4 180)
+					(length 5.08)
+					(hide yes)
+					(name "VBUS"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "B4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 15.24 17.78 180)
+					(length 5.08)
+					(name "CC2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "B5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 15.24 5.08 180)
+					(length 5.08)
+					(name "D+"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "B6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 15.24 10.16 180)
+					(length 5.08)
+					(name "D-"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "B7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 15.24 -33.02 180)
+					(length 5.08)
+					(name "SBU2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "B8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 15.24 25.4 180)
+					(length 5.08)
+					(hide yes)
+					(name "VBUS"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "B9"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 15.24 0 180)
+					(length 5.08)
+					(name "RX1-"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "B10"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 15.24 -2.54 180)
+					(length 5.08)
+					(name "RX1+"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "B11"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -40.64 90)
+					(length 5.08)
+					(hide yes)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "B12"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -7.62 -40.64 90)
+					(length 5.08)
+					(name "SHIELD"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "SH"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Connector:Barrel_Jack_Switch"
+			(pin_names
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "J"
+				(at 0 5.334 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Barrel_Jack_Switch"
+				(at 0 -5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 1.27 -1.016 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 1.27 -1.016 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "DC Barrel Jack with an internal switch"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "DC power barrel jack connector"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "BarrelJack*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Barrel_Jack_Switch_0_1"
+				(rectangle
+					(start -5.08 3.81)
+					(end 5.08 -3.81)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(polyline
+					(pts
+						(xy -3.81 -2.54) (xy -2.54 -2.54) (xy -1.27 -1.27) (xy 0 -2.54) (xy 2.54 -2.54) (xy 5.08 -2.54)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start -3.302 1.905)
+					(mid -3.9343 2.54)
+					(end -3.302 3.175)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start -3.302 1.905)
+					(mid -3.9343 2.54)
+					(end -3.302 3.175)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 -2.286) (xy 1.905 -1.651)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start 3.683 3.175)
+					(end -3.302 1.905)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 5.08 2.54) (xy 3.81 2.54)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 5.08 0) (xy 1.27 0) (xy 1.27 -2.286) (xy 0.635 -1.651)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "Barrel_Jack_Switch_1_1"
+				(pin passive line
+					(at 7.62 2.54 180)
+					(length 2.54)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 -2.54 180)
+					(length 2.54)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 0 180)
+					(length 2.54)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "usbhub:ETA7014S2G"
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "U"
+				(at 0 10.1600 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "ETA7014S2G"
+				(at 0 -7.6200 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "Package_TO_SOT_SMD:SOT-23-6"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8590904849909432320"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "36 V overvoltage protection switch, 5 A, adjustable cutoff, SOT-23-6"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "JLCPCB Class" "Extended"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "JLCPCB PCBA" "Economic and Standard"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "LCSC" "C7465500"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "MPN" "ETA7014S2G"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Manufacturer" "ETA Solutions"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "ETA7014S2G_0_1"
+				(rectangle
+					(start -7.6200 -5.0800)
+					(end 7.6200 7.6200)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(pin input line
+					(at -10.16 -2.54 0)
+					(length 2.54)
+					(name "FB"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -10.16 0 0)
+					(length 2.54)
+					(name "EN"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -10.16 2.54 0)
+					(length 2.54)
+					(name "VCC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -10.16 5.08 0)
+					(length 2.54)
+					(name "IN"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_out line
+					(at 10.16 5.08 180)
+					(length 2.54)
+					(name "OUT"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 10.16 -2.54 180)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 	)
 	(junction
 		(at 109.22 113.03)
@@ -2680,19 +4105,9 @@
 		(uuid "ec24392e-58d1-4c1a-9194-a98a6431af67")
 	)
 	(junction
-		(at 43.18 127)
-		(diameter 0)
-		(uuid "d7f1a394-36fa-4263-907b-6a9cd4a88c34")
-	)
-	(junction
 		(at 167.64 113.03)
 		(diameter 0)
 		(uuid "a95bf498-a2a9-455b-90bb-250ded30322a")
-	)
-	(junction
-		(at 236.22 104.14)
-		(diameter 0)
-		(uuid "c43c8236-a6fa-4f9a-8835-67c6c7a19003")
 	)
 	(junction
 		(at 81.28 181.61)
@@ -2708,6 +4123,51 @@
 		(at 208.28 168.91)
 		(diameter 0)
 		(uuid "e3b3d907-1a83-438c-b65b-246c9169133c")
+	)
+	(junction
+		(at 43.18 154.94)
+		(diameter 0)
+		(uuid "121f41b3-eaea-4d09-be3c-17dd8f989c75")
+	)
+	(junction
+		(at 223.52 168.91)
+		(diameter 0)
+		(uuid "5a505f60-ff6d-448d-9e09-ac17f6572a71")
+	)
+	(junction
+		(at 238.76 168.91)
+		(diameter 0)
+		(uuid "0a234f26-eb18-46bc-8a45-a9a3558dc8f6")
+	)
+	(junction
+		(at 254 168.91)
+		(diameter 0)
+		(uuid "4aa03b28-ed4f-4b36-8cd1-684e38206879")
+	)
+	(junction
+		(at 269.24 168.91)
+		(diameter 0)
+		(uuid "3de36379-5a56-45aa-a1fb-812da4bc386e")
+	)
+	(junction
+		(at 284.48 168.91)
+		(diameter 0)
+		(uuid "3ebdcade-6dde-49a8-b8b9-499fcacc7a5d")
+	)
+	(junction
+		(at 254 181.61)
+		(diameter 0)
+		(uuid "6ecb411d-678c-4ffe-a5c8-d74859cc0d9a")
+	)
+	(junction
+		(at 269.24 181.61)
+		(diameter 0)
+		(uuid "92c7af51-ca96-4442-ba1e-ab080e153487")
+	)
+	(junction
+		(at 284.48 181.61)
+		(diameter 0)
+		(uuid "1bec55e1-2751-4b11-9fbb-19036f9b8c08")
 	)
 	(no_connect
 		(at 66.04 104.14)
@@ -2726,34 +4186,52 @@
 		(uuid "afc01865-d332-4d8a-989a-146d392fb635")
 	)
 	(no_connect
-		(at 66.04 114.3)
-		(uuid "8e0065ae-86b4-466b-baca-074f9e11fed5")
-	)
-	(no_connect
-		(at 66.04 116.84)
-		(uuid "bb7864ce-e811-4246-bc2b-eda8f0b6ee3c")
-	)
-	(no_connect
 		(at 149.86 180.34)
 		(uuid "14203dd0-61bc-4639-ab0e-eb19664a0833")
 	)
-	(wire
-		(pts
-			(xy 43.18 124.46) (xy 43.18 127)
-		)
-		(uuid "3e2d6388-ff42-44ac-b8d5-ec047d06bdf8")
+	(no_connect
+		(at 66.04 121.92)
+		(uuid "ec1ea74b-7976-47af-bf4a-366fb19bf06c")
 	)
-	(wire
-		(pts
-			(xy 50.8 124.46) (xy 50.8 127)
-		)
-		(uuid "41c01de6-b32e-45d0-8066-f4f225a5fcd0")
+	(no_connect
+		(at 66.04 119.38)
+		(uuid "bf4ea9b1-4b4c-40ba-a52e-ecaa9afe4ab7")
 	)
-	(wire
-		(pts
-			(xy 43.18 127) (xy 50.8 127)
-		)
-		(uuid "d2e93d69-d597-41ef-a682-047de897df4e")
+	(no_connect
+		(at 66.04 137.16)
+		(uuid "9a4ceca1-e0b5-4053-8e66-f4a095881528")
+	)
+	(no_connect
+		(at 66.04 134.62)
+		(uuid "6405561c-3a14-49d9-a3a8-d21fb5942acc")
+	)
+	(no_connect
+		(at 66.04 127)
+		(uuid "01093098-2b83-4f8a-8f1f-dc4c4b75c296")
+	)
+	(no_connect
+		(at 66.04 129.54)
+		(uuid "c59b0e13-ae70-49b4-8a23-acf098b217c0")
+	)
+	(no_connect
+		(at 66.04 111.76)
+		(uuid "5b4e7c35-1974-410b-b251-87b27ea01a74")
+	)
+	(no_connect
+		(at 66.04 114.3)
+		(uuid "7b244a50-8535-4a24-a473-4e793ddad512")
+	)
+	(no_connect
+		(at 66.04 142.24)
+		(uuid "0280a18f-4203-4ed1-8615-d1287382ada8")
+	)
+	(no_connect
+		(at 66.04 144.78)
+		(uuid "bb89fa57-cc36-4992-b663-9702921cc38d")
+	)
+	(no_connect
+		(at 213.36 127)
+		(uuid "cbb167f0-d530-496d-aa2c-1104418dd586")
 	)
 	(wire
 		(pts
@@ -2805,24 +4283,6 @@
 	)
 	(wire
 		(pts
-			(xy 233.68 104.14) (xy 236.22 104.14)
-		)
-		(uuid "c50b9645-5cea-45fa-9766-c4ffac3fcc5f")
-	)
-	(wire
-		(pts
-			(xy 233.68 106.68) (xy 236.22 106.68)
-		)
-		(uuid "2a181695-c5fd-4c59-b016-d0edafc6ff19")
-	)
-	(wire
-		(pts
-			(xy 236.22 104.14) (xy 236.22 106.68)
-		)
-		(uuid "610d6ca7-786b-47d1-933a-83590167fea0")
-	)
-	(wire
-		(pts
 			(xy 81.28 179.07) (xy 81.28 181.61)
 		)
 		(uuid "19ec41ba-8a11-4350-b352-13a65b0fb1fb")
@@ -2847,12 +4307,6 @@
 	)
 	(wire
 		(pts
-			(xy 193.04 179.07) (xy 193.04 181.61)
-		)
-		(uuid "cbb0d809-2f83-436b-a555-6eb88d35afe6")
-	)
-	(wire
-		(pts
 			(xy 208.28 179.07) (xy 208.28 181.61)
 		)
 		(uuid "81bfe34a-eeb4-4f22-ab32-ee2cdf60e1e6")
@@ -2871,12 +4325,6 @@
 	)
 	(wire
 		(pts
-			(xy 193.04 171.45) (xy 193.04 168.91)
-		)
-		(uuid "a0248b0c-7761-4ebe-9044-5eb63d2fd5ea")
-	)
-	(wire
-		(pts
 			(xy 208.28 171.45) (xy 208.28 168.91)
 		)
 		(uuid "957ea442-1a12-4df6-b486-2cdf9f23d858")
@@ -2892,6 +4340,190 @@
 			(xy 177.8 168.91) (xy 223.52 168.91)
 		)
 		(uuid "417f46c1-33d3-4e23-ac62-2ce5e19b8eae")
+	)
+	(wire
+		(pts
+			(xy 43.18 152.4) (xy 43.18 154.94)
+		)
+		(uuid "c1297cfb-46bb-41f5-8af5-0336c12cd243")
+	)
+	(wire
+		(pts
+			(xy 50.8 152.4) (xy 50.8 154.94)
+		)
+		(uuid "3af81896-cfa5-4284-adc7-dfe03ce332d9")
+	)
+	(wire
+		(pts
+			(xy 43.18 154.94) (xy 50.8 154.94)
+		)
+		(uuid "c90ef45d-57cc-4be1-b982-60ef43e2c9fe")
+	)
+	(wire
+		(pts
+			(xy 238.76 171.45) (xy 238.76 168.91)
+		)
+		(uuid "ffa4867a-9cb4-4460-8d04-6112d9a35822")
+	)
+	(wire
+		(pts
+			(xy 238.76 179.07) (xy 238.76 181.61)
+		)
+		(uuid "81b56720-ccdd-414b-ade9-ffff74f70720")
+	)
+	(wire
+		(pts
+			(xy 254 171.45) (xy 254 168.91)
+		)
+		(uuid "75a16051-5520-494b-8a1b-573a09a316aa")
+	)
+	(wire
+		(pts
+			(xy 254 179.07) (xy 254 181.61)
+		)
+		(uuid "8a4779dd-4416-4235-9298-7b48424c328d")
+	)
+	(wire
+		(pts
+			(xy 269.24 171.45) (xy 269.24 168.91)
+		)
+		(uuid "c505207e-cb63-4aef-b5e2-4fc814d3c2d7")
+	)
+	(wire
+		(pts
+			(xy 269.24 179.07) (xy 269.24 181.61)
+		)
+		(uuid "9c230a5e-95db-489d-8924-b6e8a71bf437")
+	)
+	(wire
+		(pts
+			(xy 284.48 171.45) (xy 284.48 168.91)
+		)
+		(uuid "52c3b995-40dd-4c87-a62e-675019ea4666")
+	)
+	(wire
+		(pts
+			(xy 284.48 179.07) (xy 284.48 181.61)
+		)
+		(uuid "652d575e-3377-47ed-ab83-ab055ff3bfeb")
+	)
+	(wire
+		(pts
+			(xy 299.72 171.45) (xy 299.72 168.91)
+		)
+		(uuid "a4e5c5ee-1e4c-4f41-90cf-10cf2221c241")
+	)
+	(wire
+		(pts
+			(xy 299.72 179.07) (xy 299.72 181.61)
+		)
+		(uuid "25b950aa-46b1-48b3-af96-d1e85115f6e6")
+	)
+	(wire
+		(pts
+			(xy 223.52 168.91) (xy 238.76 168.91)
+		)
+		(uuid "91a49fc0-2d7e-4937-9c79-f72691cf8c0c")
+	)
+	(wire
+		(pts
+			(xy 238.76 168.91) (xy 254 168.91)
+		)
+		(uuid "b4764e7f-c391-45bd-8e18-453304be39c5")
+	)
+	(wire
+		(pts
+			(xy 254 168.91) (xy 269.24 168.91)
+		)
+		(uuid "009c8c0a-915c-4391-aaa1-10790ed5d57c")
+	)
+	(wire
+		(pts
+			(xy 269.24 168.91) (xy 284.48 168.91)
+		)
+		(uuid "30549f45-596f-4aeb-9a8e-d3eeb924b72c")
+	)
+	(wire
+		(pts
+			(xy 284.48 168.91) (xy 299.72 168.91)
+		)
+		(uuid "b9f5cc2c-abb0-4ad3-9170-fce27f86941c")
+	)
+	(wire
+		(pts
+			(xy 238.76 181.61) (xy 254 181.61)
+		)
+		(uuid "4b498543-fa09-42a2-8e98-8b7cd9798586")
+	)
+	(wire
+		(pts
+			(xy 254 181.61) (xy 269.24 181.61)
+		)
+		(uuid "b06ea22e-ccc9-43fd-93a5-5f9f433f17f1")
+	)
+	(wire
+		(pts
+			(xy 269.24 181.61) (xy 284.48 181.61)
+		)
+		(uuid "ba82e38b-f909-4e13-abc6-a47740730bbf")
+	)
+	(wire
+		(pts
+			(xy 284.48 181.61) (xy 299.72 181.61)
+		)
+		(uuid "3840ae4d-945b-408b-a36b-50ffb91eca21")
+	)
+	(text "J2: 5 V charger input. ETA7014 switches off above about 5.6 V (1.26 V x (R7+R8)/R8)."
+		(at 40.64 71.12 0)
+		(effects
+			(font
+				(size 2 2)
+			)
+			(justify left bottom)
+		)
+		(uuid "5d1a95e8-dedc-44e0-bd66-149ace08f2a7")
+	)
+	(text "Power mux: charger has priority above about 4 V, otherwise PC VBUS.\nC56 is an optional extra bulk capacitor (raises PC inrush current).\nBulk: 5 x 100 uF keep about 29 uF each at 5 V, 146 uF in total."
+		(at 71.12 149 0)
+		(effects
+			(font
+				(size 2 2)
+			)
+			(justify left bottom)
+		)
+		(uuid "f677067e-3d59-402c-8656-1f3efb1faf3b")
+	)
+	(text "PLACEMENT: D1: directly at J2, before all other parts. Short, wide path to GND.\nC23: directly at U5 pin 4 (IN).   C24: at U5 pin 3 (OUT).   C57: at U5 pin 5 (VCC).\nR7, R8: directly at U5 pin 1 (FB), keep the trace short."
+		(at 88 124 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 200 80 0 1)
+			)
+			(justify left top)
+		)
+		(uuid "75856e1f-04d1-4249-ad4a-3aba38d427db")
+	)
+	(text "PLACEMENT: C24, C25: directly at U6 pins 3 and 6 (inputs).   C28: directly at U6 pin 2 (output).\nC24 serves both U5 and U6, so place U5 and U6 next to each other.\nC26, C52-C54 (then C55, C56): right behind U6, on the way to the port switches. All paths here carry up to 3 A: copper areas, not traces.\nR9, R10: at U6 pin 4."
+		(at 40.6 196 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 200 80 0 1)
+			)
+			(justify left top)
+		)
+		(uuid "1e4bdf88-5fb8-475b-b0ac-0e957aaaa5b9")
+	)
+	(text "J7: barrel jack option, not fitted. 5 V, centre positive.\nUse J2 or J7, never both: they share CHG_VBUS."
+		(at 228.6 129.54 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left bottom)
+		)
+		(uuid "ff9945f5-a31c-4fe6-948a-0a5d6ae1a34a")
 	)
 	(label "CHG_VBUS"
 		(at 177.8 228.6 270)
@@ -2983,76 +4615,6 @@
 		)
 		(uuid "7d9a5fe6-24fd-4bb7-95ee-03d03e7b4aca")
 	)
-	(label "CHG_EN"
-		(at 152.4 110.49 270)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "c46604e9-5390-4a27-a6ec-555d808228e7")
-	)
-	(label "CHG_EN"
-		(at 167.64 102.87 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "4803bc2e-1dee-4db5-9519-b7e5a2389b7f")
-	)
-	(label "CHG_ILIM"
-		(at 182.88 102.87 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "765aeea4-c0f9-443b-a27d-15056a1ebdb4")
-	)
-	(label "CHG_VBUS"
-		(at 213.36 96.52 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "dd323c58-7f85-49e7-8dcb-ef0c7245d11e")
-	)
-	(label "CHG_EN"
-		(at 213.36 99.06 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "2cc976c5-a88f-417e-ae71-443d345a4b0d")
-	)
-	(label "CHG_ILIM"
-		(at 213.36 104.14 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "f0fa3e52-9a13-437d-ad41-a0249dec10ec")
-	)
-	(label "CHG_5V"
-		(at 233.68 96.52 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "80c13403-2287-4331-bd05-7645adea5bad")
-	)
 	(label "CHG_5V"
 		(at 50.8 171.45 90)
 		(effects
@@ -3123,6 +4685,116 @@
 		)
 		(uuid "bc6ec952-bcfa-4562-a12b-24032e9e1e3b")
 	)
+	(label "CHG_VBUS"
+		(at 213.36 124.46 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "f4a1bdf1-66dc-47a0-bf60-a93ace0421e9")
+	)
+	(label "CHG_VBUS"
+		(at 213.36 96.52 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "6dbfd959-157c-4a01-9553-d9345eb6b7fd")
+	)
+	(label "CHG_VCC"
+		(at 213.36 99.06 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "92f89441-e244-4c90-8e65-0f5a7c2f1596")
+	)
+	(label "CHG_VBUS"
+		(at 213.36 101.6 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "9fae77f1-b306-40b5-bfdd-84a490f3441b")
+	)
+	(label "CHG_FB"
+		(at 213.36 104.14 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "052401d8-0c3a-4b2a-80f8-70a4ddab518c")
+	)
+	(label "CHG_5V"
+		(at 233.68 96.52 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "a1ebbc00-6b16-465c-91da-84d9462e9d3f")
+	)
+	(label "CHG_FB"
+		(at 152.4 110.49 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "8ba732d0-935d-4994-a960-b3f835b1477a")
+	)
+	(label "CHG_VCC"
+		(at 167.64 102.87 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "d431eb38-dd59-4466-b9b7-fbf7c78b1dbe")
+	)
+	(label "CHG_FB"
+		(at 182.88 102.87 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "6a6a747f-353c-402b-a952-63ebbd91c71f")
+	)
+	(label "CHG_VBUS"
+		(at 195.58 102.87 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "32e265c4-84eb-4ad5-94d8-19437333c8c0")
+	)
+	(label "CHG_VCC"
+		(at 195.58 110.49 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "7f8acfbe-e475-4173-b7f9-b366e81d8168")
+	)
 	(global_label "PC_VBUS"
 		(shape bidirectional)
 		(at 198.12 228.6 270)
@@ -3133,17 +4805,6 @@
 			(justify right)
 		)
 		(uuid "e6f0e655-27d9-43c3-9462-375ecadd3ac3")
-	)
-	(global_label "~{CHG_FAULT}"
-		(shape bidirectional)
-		(at 233.68 99.06 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "dbb712cb-9509-4e5c-a2b8-2851353255aa")
 	)
 	(global_label "PC_VBUS"
 		(shape bidirectional)
@@ -3167,29 +4828,9 @@
 		)
 		(uuid "62023ce6-fc88-4fac-82d0-fc457e84ad95")
 	)
-  (text "Charger input: 5 V only. TPS25200 limits to about 2.5 A, clamps at 5.4 V and switches off above about 7.6 V."
-    (at 40.64 71.12 0)
-    (effects (font (size 2 2)) (justify left bottom))
-    (uuid "5d1a95e8-dedc-44e0-bd66-149ace08f2a7")
-  )
-  (text "Power mux: charger has priority above about 4 V, otherwise PC VBUS.\nC27 is an optional second bulk capacitor (raises PC inrush current)."
-    (at 40.64 152.4 0)
-    (effects (font (size 2 2)) (justify left bottom))
-    (uuid "f677067e-3d59-402c-8656-1f3efb1faf3b")
-  )
-  (text "PLACEMENT: D1: directly at J2, before all other parts. Short, wide path to GND.\nC23: directly at U5 pin 6 (IN).   C24: at U5 pin 1 (OUT).\nR8: directly at U5 pin 2 (ILIM), GND end to U5 GND. Sets the current limit, keep the trace short.\nU5: thermal vias in the pad, large GND copper. It gets hot when it clamps."
-    (at 88 124 0)
-    (effects (font (size 1.27 1.27) (color 200 80 0 1)) (justify left top))
-    (uuid "75856e1f-04d1-4249-ad4a-3aba38d427db")
-  )
-  (text "PLACEMENT: C24, C25: directly at U6 pins 3 and 6 (inputs).   C28: directly at U6 pin 2 (output).\nC24 serves both U5 and U6, so place U5 and U6 next to each other.\nC26, C27: right behind U6, on the way to the port switches. All paths here carry up to 3 A: copper areas, not traces.\nR9, R10: at U6 pin 4."
-    (at 40.6 196 0)
-    (effects (font (size 1.27 1.27) (color 200 80 0 1)) (justify left top))
-    (uuid "1e4bdf88-5fb8-475b-b0ac-0e957aaaa5b9")
-  )
 	(symbol
-		(lib_id "Connector:USB_C_Receptacle_USB2.0_16P")
-		(at 50.8 101.6 0)
+		(lib_id "Connector:USB_C_Receptacle")
+		(at 50.8 111.76 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -3198,23 +4839,23 @@
 		(dnp no)
 		(uuid "99deaca0-8e10-4ad5-ac6e-f39196167de5")
 		(property "Reference" "J2"
-			(at 50.8 79.375 0)
+			(at 50.8 89.535 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Value" "5V charger"
-			(at 50.8 81.915 0)
+		(property "Value" "USB_C_24P"
+			(at 50.8 92.075 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Footprint" "Connector_USB:USB_C_Receptacle_HRO_TYPE-C-31-M-12"
-			(at 50.8 101.6 0)
+		(property "Footprint" "usbhub:USB_C_Receptacle_SHOUHAN_TYPE-C-24P-QCHT"
+			(at 50.8 111.76 0)
 			(hide yes)
 			(effects
 				(font
@@ -3222,8 +4863,8 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.usb.org/sites/default/files/documents/usb_type-c.zip"
-			(at 50.8 101.6 0)
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8756352776610172928"
+			(at 50.8 111.76 0)
 			(hide yes)
 			(effects
 				(font
@@ -3231,8 +4872,8 @@
 				)
 			)
 		)
-		(property "Description" "USB 2.0-only 16P Type-C Receptacle connector"
-			(at 50.8 101.6 0)
+		(property "Description" "USB Full-Featured Type-C Receptacle connector"
+			(at 50.8 111.76 0)
 			(hide yes)
 			(effects
 				(font
@@ -3240,8 +4881,8 @@
 				)
 			)
 		)
-		(property "LCSC" "C165948"
-			(at 50.8 101.6 0)
+		(property "LCSC" "C456013"
+			(at 50.8 111.76 0)
 			(hide yes)
 			(effects
 				(font
@@ -3249,8 +4890,8 @@
 				)
 			)
 		)
-		(property "MPN" "TYPE-C-31-M-12"
-			(at 50.8 101.6 0)
+		(property "MPN" "TYPE-C 24P QCHT"
+			(at 50.8 111.76 0)
 			(hide yes)
 			(effects
 				(font
@@ -3258,8 +4899,26 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Korean Hroparts Elec"
-			(at 50.8 101.6 0)
+		(property "Manufacturer" "SHOU HAN"
+			(at 50.8 111.76 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Class" "Extended"
+			(at 50.8 111.76 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB PCBA" "Economic and Standard"
+			(at 50.8 111.76 0)
 			(hide yes)
 			(effects
 				(font
@@ -3275,25 +4934,7 @@
 				)
 			)
 		)
-	
-		(property "JLCPCB Class" "Extended"
-			(at 50.8 101.6 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "JLCPCB PCBA" "Economic and Standard"
-			(at 50.8 101.6 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		))
+	)
 	(symbol
 		(lib_id "Device:R")
 		(at 96.52 106.68 0)
@@ -3320,7 +4961,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 96.52 106.68 0)
 			(hide yes)
 			(effects
@@ -3329,7 +4970,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010116_UNI-ROYAL-Uniroyal-Elec-0603WAF5101T5E_C23186.pdf"
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8579706036003409920"
 			(at 96.52 106.68 0)
 			(hide yes)
 			(effects
@@ -3347,7 +4988,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C23186"
+		(property "LCSC" "C25905"
 			(at 96.52 106.68 0)
 			(hide yes)
 			(effects
@@ -3356,7 +4997,7 @@
 				)
 			)
 		)
-		(property "MPN" "0603WAF5101T5E"
+		(property "MPN" "0402WGF5101TCE"
 			(at 96.52 106.68 0)
 			(hide yes)
 			(effects
@@ -3365,7 +5006,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
+		(property "Manufacturer" "UNI ROYAL Uniroyal Elec"
 			(at 96.52 106.68 0)
 			(hide yes)
 			(effects
@@ -3374,15 +5015,6 @@
 				)
 			)
 		)
-		(instances
-			(project "hub-ch634x"
-				(path "/f24c7d49-c074-45ea-9088-9bfce71b7147/45310391-e693-4ff7-9135-6d4e43b46986"
-					(reference "R5")
-					(unit 1)
-				)
-			)
-		)
-	
 		(property "JLCPCB Class" "Basic"
 			(at 96.52 106.68 0)
 			(hide yes)
@@ -3400,7 +5032,16 @@
 					(size 1.27 1.27)
 				)
 			)
-		))
+		)
+		(instances
+			(project "hub-ch634x"
+				(path "/f24c7d49-c074-45ea-9088-9bfce71b7147/45310391-e693-4ff7-9135-6d4e43b46986"
+					(reference "R5")
+					(unit 1)
+				)
+			)
+		)
+	)
 	(symbol
 		(lib_id "Device:R")
 		(at 109.22 106.68 0)
@@ -3427,7 +5068,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 109.22 106.68 0)
 			(hide yes)
 			(effects
@@ -3436,7 +5077,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010116_UNI-ROYAL-Uniroyal-Elec-0603WAF5101T5E_C23186.pdf"
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8579706036003409920"
 			(at 109.22 106.68 0)
 			(hide yes)
 			(effects
@@ -3454,7 +5095,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C23186"
+		(property "LCSC" "C25905"
 			(at 109.22 106.68 0)
 			(hide yes)
 			(effects
@@ -3463,7 +5104,7 @@
 				)
 			)
 		)
-		(property "MPN" "0603WAF5101T5E"
+		(property "MPN" "0402WGF5101TCE"
 			(at 109.22 106.68 0)
 			(hide yes)
 			(effects
@@ -3472,7 +5113,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
+		(property "Manufacturer" "UNI ROYAL Uniroyal Elec"
 			(at 109.22 106.68 0)
 			(hide yes)
 			(effects
@@ -3481,15 +5122,6 @@
 				)
 			)
 		)
-		(instances
-			(project "hub-ch634x"
-				(path "/f24c7d49-c074-45ea-9088-9bfce71b7147/45310391-e693-4ff7-9135-6d4e43b46986"
-					(reference "R6")
-					(unit 1)
-				)
-			)
-		)
-	
 		(property "JLCPCB Class" "Basic"
 			(at 109.22 106.68 0)
 			(hide yes)
@@ -3507,7 +5139,16 @@
 					(size 1.27 1.27)
 				)
 			)
-		))
+		)
+		(instances
+			(project "hub-ch634x"
+				(path "/f24c7d49-c074-45ea-9088-9bfce71b7147/45310391-e693-4ff7-9135-6d4e43b46986"
+					(reference "R6")
+					(unit 1)
+				)
+			)
+		)
+	)
 	(symbol
 		(lib_id "Device:D_Zener")
 		(at 124.46 106.68 270)
@@ -3588,15 +5229,6 @@
 				)
 			)
 		)
-		(instances
-			(project "hub-ch634x"
-				(path "/f24c7d49-c074-45ea-9088-9bfce71b7147/45310391-e693-4ff7-9135-6d4e43b46986"
-					(reference "D1")
-					(unit 1)
-				)
-			)
-		)
-	
 		(property "JLCPCB Class" "Preferred"
 			(at 124.46 106.68 0)
 			(hide yes)
@@ -3614,7 +5246,16 @@
 					(size 1.27 1.27)
 				)
 			)
-		))
+		)
+		(instances
+			(project "hub-ch634x"
+				(path "/f24c7d49-c074-45ea-9088-9bfce71b7147/45310391-e693-4ff7-9135-6d4e43b46986"
+					(reference "D1")
+					(unit 1)
+				)
+			)
+		)
+	)
 	(symbol
 		(lib_id "Device:C")
 		(at 137.16 106.68 0)
@@ -3697,15 +5338,6 @@
 				)
 			)
 		)
-		(instances
-			(project "hub-ch634x"
-				(path "/f24c7d49-c074-45ea-9088-9bfce71b7147/45310391-e693-4ff7-9135-6d4e43b46986"
-					(reference "C23")
-					(unit 1)
-				)
-			)
-		)
-	
 		(property "JLCPCB Class" "Basic"
 			(at 137.16 106.68 0)
 			(hide yes)
@@ -3723,7 +5355,16 @@
 					(size 1.27 1.27)
 				)
 			)
-		))
+		)
+		(instances
+			(project "hub-ch634x"
+				(path "/f24c7d49-c074-45ea-9088-9bfce71b7147/45310391-e693-4ff7-9135-6d4e43b46986"
+					(reference "C23")
+					(unit 1)
+				)
+			)
+		)
+	)
 	(symbol
 		(lib_id "Device:R")
 		(at 152.4 106.68 0)
@@ -3742,7 +5383,7 @@
 				)
 			)
 		)
-		(property "Value" "100k"
+		(property "Value" "75k"
 			(at 152.4 106.68 90)
 			(effects
 				(font
@@ -3750,7 +5391,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 152.4 106.68 0)
 			(hide yes)
 			(effects
@@ -3759,7 +5400,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010045_UNI-ROYAL-Uniroyal-Elec-0603WAF1003T5E_C25803.pdf"
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8579706063584878592"
 			(at 152.4 106.68 0)
 			(hide yes)
 			(effects
@@ -3777,7 +5418,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25803"
+		(property "LCSC" "C25798"
 			(at 152.4 106.68 0)
 			(hide yes)
 			(effects
@@ -3786,7 +5427,7 @@
 				)
 			)
 		)
-		(property "MPN" "0603WAF1003T5E"
+		(property "MPN" "0402WGF7502TCE"
 			(at 152.4 106.68 0)
 			(hide yes)
 			(effects
@@ -3795,7 +5436,25 @@
 				)
 			)
 		)
-		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
+		(property "Manufacturer" "UNI ROYAL Uniroyal Elec"
+			(at 152.4 106.68 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Class" "Preferred"
+			(at 152.4 106.68 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB PCBA" "Economic and Standard"
 			(at 152.4 106.68 0)
 			(hide yes)
 			(effects
@@ -3812,132 +5471,7 @@
 				)
 			)
 		)
-	
-		(property "JLCPCB Class" "Basic"
-			(at 152.4 106.68 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "JLCPCB PCBA" "Economic and Standard"
-			(at 152.4 106.68 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		))
-	(symbol
-		(lib_id "Device:D_Zener")
-		(at 167.64 106.68 270)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "48ff7961-9db1-4be1-8b7d-7e1f86f0cf33")
-		(property "Reference" "D2"
-			(at 170.18 106.68 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "BZT52C5V1S"
-			(at 165.1 106.68 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Diode_SMD:D_SOD-323"
-			(at 167.64 106.68 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2403280430_hongjiacheng-BZT52C5V1S_C19077440.pdf"
-			(at 167.64 106.68 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Zener diode"
-			(at 167.64 106.68 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C19077440"
-			(at 167.64 106.68 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "BZT52C5V1S"
-			(at 167.64 106.68 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "hongjiacheng"
-			(at 167.64 106.68 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(instances
-			(project "hub-ch634x"
-				(path "/f24c7d49-c074-45ea-9088-9bfce71b7147/45310391-e693-4ff7-9135-6d4e43b46986"
-					(reference "D2")
-					(unit 1)
-				)
-			)
-		)
-	
-		(property "JLCPCB Class" "Preferred"
-			(at 167.64 106.68 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "JLCPCB PCBA" "Economic and Standard"
-			(at 167.64 106.68 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		))
+	)
 	(symbol
 		(lib_id "Device:R")
 		(at 182.88 106.68 0)
@@ -3956,7 +5490,7 @@
 				)
 			)
 		)
-		(property "Value" "39k"
+		(property "Value" "22k"
 			(at 182.88 106.68 90)
 			(effects
 				(font
@@ -3964,7 +5498,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 182.88 106.68 0)
 			(hide yes)
 			(effects
@@ -3973,7 +5507,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010116_UNI-ROYAL-Uniroyal-Elec-0603WAF3902T5E_C23153.pdf"
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8579705997331927040"
 			(at 182.88 106.68 0)
 			(hide yes)
 			(effects
@@ -3991,7 +5525,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C23153"
+		(property "LCSC" "C25768"
 			(at 182.88 106.68 0)
 			(hide yes)
 			(effects
@@ -4000,7 +5534,7 @@
 				)
 			)
 		)
-		(property "MPN" "0603WAF3902T5E"
+		(property "MPN" "0402WGF2202TCE"
 			(at 182.88 106.68 0)
 			(hide yes)
 			(effects
@@ -4009,7 +5543,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
+		(property "Manufacturer" "UNI ROYAL Uniroyal Elec"
 			(at 182.88 106.68 0)
 			(hide yes)
 			(effects
@@ -4018,15 +5552,6 @@
 				)
 			)
 		)
-		(instances
-			(project "hub-ch634x"
-				(path "/f24c7d49-c074-45ea-9088-9bfce71b7147/45310391-e693-4ff7-9135-6d4e43b46986"
-					(reference "R8")
-					(unit 1)
-				)
-			)
-		)
-	
 		(property "JLCPCB Class" "Basic"
 			(at 182.88 106.68 0)
 			(hide yes)
@@ -4044,114 +5569,16 @@
 					(size 1.27 1.27)
 				)
 			)
-		))
-	(symbol
-		(lib_id "usbhub:TPS25200DRV")
-		(at 223.52 101.6 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "9ead3a44-51aa-4827-ac3f-c5e61bb8be95")
-		(property "Reference" "U5"
-			(at 223.52 91.44 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "TPS25200DRV"
-			(at 223.52 111.76 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Package_SON:WSON-6-1EP_2x2mm_P0.65mm_EP1x1.6mm"
-			(at 223.52 101.6 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tps25200.pdf"
-			(at 223.52 101.6 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "5 V eFuse, 20 V input withstand, 5.4 V output clamp, adjustable current limit, WSON-6"
-			(at 223.52 101.6 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C128401"
-			(at 223.52 101.6 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "TPS25200DRVR"
-			(at 223.52 101.6 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "Texas Instruments"
-			(at 223.52 101.6 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
 		)
 		(instances
 			(project "hub-ch634x"
 				(path "/f24c7d49-c074-45ea-9088-9bfce71b7147/45310391-e693-4ff7-9135-6d4e43b46986"
-					(reference "U5")
+					(reference "R8")
 					(unit 1)
 				)
 			)
 		)
-	
-		(property "JLCPCB Class" "Extended"
-			(at 223.52 101.6 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "JLCPCB PCBA" "Economic and Standard"
-			(at 223.52 101.6 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		))
+	)
 	(symbol
 		(lib_id "Device:C")
 		(at 50.8 175.26 0)
@@ -4234,15 +5661,6 @@
 				)
 			)
 		)
-		(instances
-			(project "hub-ch634x"
-				(path "/f24c7d49-c074-45ea-9088-9bfce71b7147/45310391-e693-4ff7-9135-6d4e43b46986"
-					(reference "C24")
-					(unit 1)
-				)
-			)
-		)
-	
 		(property "JLCPCB Class" "Basic"
 			(at 50.8 175.26 0)
 			(hide yes)
@@ -4260,7 +5678,16 @@
 					(size 1.27 1.27)
 				)
 			)
-		))
+		)
+		(instances
+			(project "hub-ch634x"
+				(path "/f24c7d49-c074-45ea-9088-9bfce71b7147/45310391-e693-4ff7-9135-6d4e43b46986"
+					(reference "C24")
+					(unit 1)
+				)
+			)
+		)
+	)
 	(symbol
 		(lib_id "Device:R")
 		(at 66.04 175.26 0)
@@ -4279,7 +5706,7 @@
 				)
 			)
 		)
-		(property "Value" "30k"
+		(property "Value" "100k"
 			(at 66.04 175.26 90)
 			(effects
 				(font
@@ -4287,7 +5714,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 66.04 175.26 0)
 			(hide yes)
 			(effects
@@ -4296,7 +5723,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010116_UNI-ROYAL-Uniroyal-Elec-0603WAF3002T5E_C22984.pdf"
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8579705919464263680"
 			(at 66.04 175.26 0)
 			(hide yes)
 			(effects
@@ -4314,7 +5741,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C22984"
+		(property "LCSC" "C25741"
 			(at 66.04 175.26 0)
 			(hide yes)
 			(effects
@@ -4323,7 +5750,7 @@
 				)
 			)
 		)
-		(property "MPN" "0603WAF3002T5E"
+		(property "MPN" "0402WGF1003TCE"
 			(at 66.04 175.26 0)
 			(hide yes)
 			(effects
@@ -4332,7 +5759,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
+		(property "Manufacturer" "UNI ROYAL Uniroyal Elec"
 			(at 66.04 175.26 0)
 			(hide yes)
 			(effects
@@ -4341,15 +5768,6 @@
 				)
 			)
 		)
-		(instances
-			(project "hub-ch634x"
-				(path "/f24c7d49-c074-45ea-9088-9bfce71b7147/45310391-e693-4ff7-9135-6d4e43b46986"
-					(reference "R9")
-					(unit 1)
-				)
-			)
-		)
-	
 		(property "JLCPCB Class" "Basic"
 			(at 66.04 175.26 0)
 			(hide yes)
@@ -4367,7 +5785,16 @@
 					(size 1.27 1.27)
 				)
 			)
-		))
+		)
+		(instances
+			(project "hub-ch634x"
+				(path "/f24c7d49-c074-45ea-9088-9bfce71b7147/45310391-e693-4ff7-9135-6d4e43b46986"
+					(reference "R9")
+					(unit 1)
+				)
+			)
+		)
+	)
 	(symbol
 		(lib_id "Device:R")
 		(at 81.28 175.26 0)
@@ -4386,7 +5813,7 @@
 				)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "33k"
 			(at 81.28 175.26 90)
 			(effects
 				(font
@@ -4394,7 +5821,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 81.28 175.26 0)
 			(hide yes)
 			(effects
@@ -4403,7 +5830,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010045_UNI-ROYAL-Uniroyal-Elec-0603WAF1002T5E_C25804.pdf"
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8579706021431853056"
 			(at 81.28 175.26 0)
 			(hide yes)
 			(effects
@@ -4421,7 +5848,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25804"
+		(property "LCSC" "C25779"
 			(at 81.28 175.26 0)
 			(hide yes)
 			(effects
@@ -4430,7 +5857,7 @@
 				)
 			)
 		)
-		(property "MPN" "0603WAF1002T5E"
+		(property "MPN" "0402WGF3302TCE"
 			(at 81.28 175.26 0)
 			(hide yes)
 			(effects
@@ -4439,7 +5866,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
+		(property "Manufacturer" "UNI ROYAL Uniroyal Elec"
 			(at 81.28 175.26 0)
 			(hide yes)
 			(effects
@@ -4448,15 +5875,6 @@
 				)
 			)
 		)
-		(instances
-			(project "hub-ch634x"
-				(path "/f24c7d49-c074-45ea-9088-9bfce71b7147/45310391-e693-4ff7-9135-6d4e43b46986"
-					(reference "R10")
-					(unit 1)
-				)
-			)
-		)
-	
 		(property "JLCPCB Class" "Basic"
 			(at 81.28 175.26 0)
 			(hide yes)
@@ -4474,7 +5892,16 @@
 					(size 1.27 1.27)
 				)
 			)
-		))
+		)
+		(instances
+			(project "hub-ch634x"
+				(path "/f24c7d49-c074-45ea-9088-9bfce71b7147/45310391-e693-4ff7-9135-6d4e43b46986"
+					(reference "R10")
+					(unit 1)
+				)
+			)
+		)
+	)
 	(symbol
 		(lib_id "Device:C")
 		(at 96.52 175.26 0)
@@ -4557,15 +5984,6 @@
 				)
 			)
 		)
-		(instances
-			(project "hub-ch634x"
-				(path "/f24c7d49-c074-45ea-9088-9bfce71b7147/45310391-e693-4ff7-9135-6d4e43b46986"
-					(reference "C25")
-					(unit 1)
-				)
-			)
-		)
-	
 		(property "JLCPCB Class" "Basic"
 			(at 96.52 175.26 0)
 			(hide yes)
@@ -4583,7 +6001,16 @@
 					(size 1.27 1.27)
 				)
 			)
-		))
+		)
+		(instances
+			(project "hub-ch634x"
+				(path "/f24c7d49-c074-45ea-9088-9bfce71b7147/45310391-e693-4ff7-9135-6d4e43b46986"
+					(reference "C25")
+					(unit 1)
+				)
+			)
+		)
+	)
 	(symbol
 		(lib_id "Power_Management:TPS2116DRL")
 		(at 139.7 175.26 0)
@@ -4666,15 +6093,6 @@
 				)
 			)
 		)
-		(instances
-			(project "hub-ch634x"
-				(path "/f24c7d49-c074-45ea-9088-9bfce71b7147/45310391-e693-4ff7-9135-6d4e43b46986"
-					(reference "U6")
-					(unit 1)
-				)
-			)
-		)
-	
 		(property "JLCPCB Class" "Extended"
 			(at 139.7 175.26 0)
 			(hide yes)
@@ -4692,9 +6110,18 @@
 					(size 1.27 1.27)
 				)
 			)
-		))
+		)
+		(instances
+			(project "hub-ch634x"
+				(path "/f24c7d49-c074-45ea-9088-9bfce71b7147/45310391-e693-4ff7-9135-6d4e43b46986"
+					(reference "U6")
+					(unit 1)
+				)
+			)
+		)
+	)
 	(symbol
-		(lib_id "Device:C_Polarized")
+		(lib_id "Device:C")
 		(at 177.8 175.26 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -4712,7 +6139,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "220uF"
+		(property "Value" "100uF"
 			(at 178.435 177.8 0)
 			(effects
 				(font
@@ -4721,7 +6148,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:CP_Elec_6.3x5.4"
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
 			(at 177.8 175.26 0)
 			(hide yes)
 			(effects
@@ -4730,7 +6157,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8757291449756983296"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Samsung-Electro-Mechanics-CL31A107MQHNNNE_C15008.pdf"
 			(at 177.8 175.26 0)
 			(hide yes)
 			(effects
@@ -4739,7 +6166,7 @@
 				)
 			)
 		)
-		(property "Description" "Polarized capacitor"
+		(property "Description" "Unpolarized capacitor"
 			(at 177.8 175.26 0)
 			(hide yes)
 			(effects
@@ -4748,7 +6175,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C3345"
+		(property "LCSC" "C15008"
 			(at 177.8 175.26 0)
 			(hide yes)
 			(effects
@@ -4757,7 +6184,7 @@
 				)
 			)
 		)
-		(property "MPN" "RVT1A221M0605"
+		(property "MPN" "CL31A107MQHNNNE"
 			(at 177.8 175.26 0)
 			(hide yes)
 			(effects
@@ -4766,7 +6193,25 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Honor Elec"
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 177.8 175.26 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Class" "Basic"
+			(at 177.8 175.26 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB PCBA" "Economic and Standard"
 			(at 177.8 175.26 0)
 			(hide yes)
 			(effects
@@ -4783,134 +6228,7 @@
 				)
 			)
 		)
-	
-		(property "JLCPCB Class" "Extended"
-			(at 177.8 175.26 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "JLCPCB PCBA" "Economic and Standard"
-			(at 177.8 175.26 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		))
-	(symbol
-		(lib_id "Device:C_Polarized")
-		(at 193.04 175.26 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp yes)
-		(uuid "d8c96e17-331d-4ba9-bd34-d81028aa6ff9")
-		(property "Reference" "C27"
-			(at 193.675 172.72 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "220uF"
-			(at 193.675 177.8 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:CP_Elec_6.3x5.4"
-			(at 193.04 175.26 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8757291449756983296"
-			(at 193.04 175.26 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Polarized capacitor"
-			(at 193.04 175.26 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C3345"
-			(at 193.04 175.26 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "RVT1A221M0605"
-			(at 193.04 175.26 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "Honor Elec"
-			(at 193.04 175.26 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(instances
-			(project "hub-ch634x"
-				(path "/f24c7d49-c074-45ea-9088-9bfce71b7147/45310391-e693-4ff7-9135-6d4e43b46986"
-					(reference "C27")
-					(unit 1)
-				)
-			)
-		)
-	
-		(property "JLCPCB Class" "Extended"
-			(at 193.04 175.26 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "JLCPCB PCBA" "Economic and Standard"
-			(at 193.04 175.26 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		))
+	)
 	(symbol
 		(lib_id "Device:C")
 		(at 208.28 175.26 0)
@@ -4993,15 +6311,6 @@
 				)
 			)
 		)
-		(instances
-			(project "hub-ch634x"
-				(path "/f24c7d49-c074-45ea-9088-9bfce71b7147/45310391-e693-4ff7-9135-6d4e43b46986"
-					(reference "C28")
-					(unit 1)
-				)
-			)
-		)
-	
 		(property "JLCPCB Class" "Basic"
 			(at 208.28 175.26 0)
 			(hide yes)
@@ -5019,7 +6328,16 @@
 					(size 1.27 1.27)
 				)
 			)
-		))
+		)
+		(instances
+			(project "hub-ch634x"
+				(path "/f24c7d49-c074-45ea-9088-9bfce71b7147/45310391-e693-4ff7-9135-6d4e43b46986"
+					(reference "C28")
+					(unit 1)
+				)
+			)
+		)
+	)
 	(symbol
 		(lib_id "Device:R")
 		(at 223.52 175.26 0)
@@ -5046,7 +6364,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 223.52 175.26 0)
 			(hide yes)
 			(effects
@@ -5055,7 +6373,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010230_UNI-ROYAL-Uniroyal-Elec-0603WAF2201T5E_C4190.pdf"
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8579705935700279296"
 			(at 223.52 175.26 0)
 			(hide yes)
 			(effects
@@ -5073,7 +6391,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C4190"
+		(property "LCSC" "C25879"
 			(at 223.52 175.26 0)
 			(hide yes)
 			(effects
@@ -5082,7 +6400,7 @@
 				)
 			)
 		)
-		(property "MPN" "0603WAF2201T5E"
+		(property "MPN" "0402WGF2201TCE"
 			(at 223.52 175.26 0)
 			(hide yes)
 			(effects
@@ -5091,7 +6409,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
+		(property "Manufacturer" "UNI ROYAL Uniroyal Elec"
 			(at 223.52 175.26 0)
 			(hide yes)
 			(effects
@@ -5100,15 +6418,6 @@
 				)
 			)
 		)
-		(instances
-			(project "hub-ch634x"
-				(path "/f24c7d49-c074-45ea-9088-9bfce71b7147/45310391-e693-4ff7-9135-6d4e43b46986"
-					(reference "R11")
-					(unit 1)
-				)
-			)
-		)
-	
 		(property "JLCPCB Class" "Basic"
 			(at 223.52 175.26 0)
 			(hide yes)
@@ -5126,7 +6435,16 @@
 					(size 1.27 1.27)
 				)
 			)
-		))
+		)
+		(instances
+			(project "hub-ch634x"
+				(path "/f24c7d49-c074-45ea-9088-9bfce71b7147/45310391-e693-4ff7-9135-6d4e43b46986"
+					(reference "R11")
+					(unit 1)
+				)
+			)
+		)
+	)
 	(symbol
 		(lib_id "Device:LED")
 		(at 223.52 182.88 90)
@@ -5216,15 +6534,6 @@
 				)
 			)
 		)
-		(instances
-			(project "hub-ch634x"
-				(path "/f24c7d49-c074-45ea-9088-9bfce71b7147/45310391-e693-4ff7-9135-6d4e43b46986"
-					(reference "D3")
-					(unit 1)
-				)
-			)
-		)
-	
 		(property "JLCPCB Class" "Basic"
 			(at 223.52 182.88 0)
 			(hide yes)
@@ -5242,7 +6551,16 @@
 					(size 1.27 1.27)
 				)
 			)
-		))
+		)
+		(instances
+			(project "hub-ch634x"
+				(path "/f24c7d49-c074-45ea-9088-9bfce71b7147/45310391-e693-4ff7-9135-6d4e43b46986"
+					(reference "D3")
+					(unit 1)
+				)
+			)
+		)
+	)
 	(symbol
 		(lib_id "Mechanical:MountingHole")
 		(at 50.8 228.6 0)
@@ -5745,7 +7063,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 43.18 127 0)
+		(at 43.18 154.94 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -5754,7 +7072,7 @@
 		(dnp no)
 		(uuid "b7893b69-ba3f-4a74-98d9-ccd5297ce59a")
 		(property "Reference" "#PWR026"
-			(at 43.18 133.35 0)
+			(at 43.18 161.29 0)
 			(hide yes)
 			(effects
 				(font
@@ -5763,7 +7081,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 43.18 130.81 0)
+			(at 43.18 158.75 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5771,7 +7089,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 43.18 127 0)
+			(at 43.18 154.94 0)
 			(hide yes)
 			(effects
 				(font
@@ -5780,7 +7098,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 43.18 127 0)
+			(at 43.18 154.94 0)
 			(hide yes)
 			(effects
 				(font
@@ -5789,7 +7107,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 43.18 127 0)
+			(at 43.18 154.94 0)
 			(hide yes)
 			(effects
 				(font
@@ -5927,69 +7245,6 @@
 			(project "hub-ch634x"
 				(path "/f24c7d49-c074-45ea-9088-9bfce71b7147/45310391-e693-4ff7-9135-6d4e43b46986"
 					(reference "#PWR028")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 236.22 104.14 90)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "2e7e6685-b56f-4c8b-91d9-31b87053da9b")
-		(property "Reference" "#PWR029"
-			(at 242.57 104.14 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 240.03 104.14 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 236.22 104.14 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 236.22 104.14 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 236.22 104.14 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(instances
-			(project "hub-ch634x"
-				(path "/f24c7d49-c074-45ea-9088-9bfce71b7147/45310391-e693-4ff7-9135-6d4e43b46986"
-					(reference "#PWR029")
 					(unit 1)
 				)
 			)
@@ -6431,6 +7686,1170 @@
 			(project "hub-ch634x"
 				(path "/f24c7d49-c074-45ea-9088-9bfce71b7147/45310391-e693-4ff7-9135-6d4e43b46986"
 					(reference "#PWR036")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 238.76 175.26 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b3722b5b-7d71-4f55-aeb5-05d3b047a42a")
+		(property "Reference" "C52"
+			(at 239.395 172.72 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100uF"
+			(at 239.395 177.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
+			(at 238.76 175.26 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Samsung-Electro-Mechanics-CL31A107MQHNNNE_C15008.pdf"
+			(at 238.76 175.26 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 238.76 175.26 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Class" "Basic"
+			(at 238.76 175.26 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB PCBA" "Economic and Standard"
+			(at 238.76 175.26 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C15008"
+			(at 238.76 175.26 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL31A107MQHNNNE"
+			(at 238.76 175.26 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 238.76 175.26 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "hub-ch634x"
+				(path "/f24c7d49-c074-45ea-9088-9bfce71b7147/45310391-e693-4ff7-9135-6d4e43b46986"
+					(reference "C52")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 254 175.26 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "01dcf49a-afb5-4c27-a995-b681cf7efb35")
+		(property "Reference" "C53"
+			(at 254.635 172.72 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100uF"
+			(at 254.635 177.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
+			(at 254 175.26 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Samsung-Electro-Mechanics-CL31A107MQHNNNE_C15008.pdf"
+			(at 254 175.26 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 254 175.26 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Class" "Basic"
+			(at 254 175.26 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB PCBA" "Economic and Standard"
+			(at 254 175.26 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C15008"
+			(at 254 175.26 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL31A107MQHNNNE"
+			(at 254 175.26 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 254 175.26 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "hub-ch634x"
+				(path "/f24c7d49-c074-45ea-9088-9bfce71b7147/45310391-e693-4ff7-9135-6d4e43b46986"
+					(reference "C53")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 269.24 175.26 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "30516f13-c95e-479d-88f7-e7912de32cfb")
+		(property "Reference" "C54"
+			(at 269.875 172.72 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100uF"
+			(at 269.875 177.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
+			(at 269.24 175.26 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Samsung-Electro-Mechanics-CL31A107MQHNNNE_C15008.pdf"
+			(at 269.24 175.26 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 269.24 175.26 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Class" "Basic"
+			(at 269.24 175.26 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB PCBA" "Economic and Standard"
+			(at 269.24 175.26 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C15008"
+			(at 269.24 175.26 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL31A107MQHNNNE"
+			(at 269.24 175.26 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 269.24 175.26 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "hub-ch634x"
+				(path "/f24c7d49-c074-45ea-9088-9bfce71b7147/45310391-e693-4ff7-9135-6d4e43b46986"
+					(reference "C54")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 284.48 175.26 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "d7e43396-91f6-4d39-b234-66e4ba5627c8")
+		(property "Reference" "C55"
+			(at 285.115 172.72 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100uF"
+			(at 285.115 177.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
+			(at 284.48 175.26 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Samsung-Electro-Mechanics-CL31A107MQHNNNE_C15008.pdf"
+			(at 284.48 175.26 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 284.48 175.26 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Class" "Basic"
+			(at 284.48 175.26 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB PCBA" "Economic and Standard"
+			(at 284.48 175.26 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C15008"
+			(at 284.48 175.26 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL31A107MQHNNNE"
+			(at 284.48 175.26 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 284.48 175.26 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "hub-ch634x"
+				(path "/f24c7d49-c074-45ea-9088-9bfce71b7147/45310391-e693-4ff7-9135-6d4e43b46986"
+					(reference "C55")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 299.72 175.26 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp yes)
+		(uuid "931cafde-caea-47cd-a318-279ccd353415")
+		(property "Reference" "C56"
+			(at 300.355 172.72 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100uF"
+			(at 300.355 177.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
+			(at 299.72 175.26 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Samsung-Electro-Mechanics-CL31A107MQHNNNE_C15008.pdf"
+			(at 299.72 175.26 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 299.72 175.26 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Class" "Basic"
+			(at 299.72 175.26 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB PCBA" "Economic and Standard"
+			(at 299.72 175.26 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C15008"
+			(at 299.72 175.26 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL31A107MQHNNNE"
+			(at 299.72 175.26 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 299.72 175.26 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "hub-ch634x"
+				(path "/f24c7d49-c074-45ea-9088-9bfce71b7147/45310391-e693-4ff7-9135-6d4e43b46986"
+					(reference "C56")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 269.24 181.61 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "843a4807-efab-48f6-afe2-a9636d224ec3")
+		(property "Reference" "#PWR01"
+			(at 269.24 187.96 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 269.24 185.42 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 269.24 181.61 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 269.24 181.61 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 269.24 181.61 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "hub-ch634x"
+				(path "/f24c7d49-c074-45ea-9088-9bfce71b7147/45310391-e693-4ff7-9135-6d4e43b46986"
+					(reference "#PWR01")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:Barrel_Jack_Switch")
+		(at 205.74 127 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp yes)
+		(uuid "269f0715-f777-4dd9-a92c-b554f4f276f6")
+		(property "Reference" "J7"
+			(at 205.74 121.666 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "5V barrel jack"
+			(at 205.74 132.08 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Connector_BarrelJack:BarrelJack_Horizontal"
+			(at 205.74 127 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2110151630_XKB-Connection-DC-005-5A-2-0_C381116.pdf"
+			(at 205.74 127 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "DC Barrel Jack with an internal switch"
+			(at 205.74 127 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Class" "Extended"
+			(at 205.74 127 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB PCBA" "Economic and Standard"
+			(at 205.74 127 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C381116"
+			(at 205.74 127 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "DC-005-5A-2.0"
+			(at 205.74 127 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "XKB Connection"
+			(at 205.74 127 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "hub-ch634x"
+				(path "/f24c7d49-c074-45ea-9088-9bfce71b7147/45310391-e693-4ff7-9135-6d4e43b46986"
+					(reference "J7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 213.36 129.54 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "618fc2ba-2b47-4949-a432-f6b967e30f94")
+		(property "Reference" "#PWR04"
+			(at 213.36 135.89 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 213.36 133.35 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 213.36 129.54 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 213.36 129.54 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 213.36 129.54 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "hub-ch634x"
+				(path "/f24c7d49-c074-45ea-9088-9bfce71b7147/45310391-e693-4ff7-9135-6d4e43b46986"
+					(reference "#PWR04")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "usbhub:ETA7014S2G")
+		(at 223.52 101.6 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "c23546e7-5226-4386-961b-ca42482f52be")
+		(property "Reference" "U5"
+			(at 223.52 91.44 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "ETA7014S2G"
+			(at 223.52 109.22 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-6"
+			(at 223.52 101.6 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8590904849909432320"
+			(at 223.52 101.6 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "36 V overvoltage protection switch, 5 A, adjustable cutoff, SOT-23-6"
+			(at 223.52 101.6 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Class" "Extended"
+			(at 223.52 101.6 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB PCBA" "Economic and Standard"
+			(at 223.52 101.6 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C7465500"
+			(at 223.52 101.6 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "ETA7014S2G"
+			(at 223.52 101.6 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "ETA Solutions"
+			(at 223.52 101.6 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "hub-ch634x"
+				(path "/f24c7d49-c074-45ea-9088-9bfce71b7147/45310391-e693-4ff7-9135-6d4e43b46986"
+					(reference "U5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 167.64 106.68 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "64e2727a-9392-43b4-9860-0a598413216c")
+		(property "Reference" "C57"
+			(at 168.275 104.14 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "1uF"
+			(at 168.275 109.22 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(at 167.64 106.68 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8579707174974914560"
+			(at 167.64 106.68 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 167.64 106.68 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "hub-ch634x"
+				(path "/f24c7d49-c074-45ea-9088-9bfce71b7147/45310391-e693-4ff7-9135-6d4e43b46986"
+					(reference "C57")
+					(unit 1)
+				)
+			)
+		)
+	
+		(property "JLCPCB Class" "Basic"
+			(at 167.64 106.68 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB PCBA" "Economic and Standard"
+			(at 167.64 106.68 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C52923"
+			(at 167.64 106.68 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL05A105KA5NQNC"
+			(at 167.64 106.68 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro Mechanics"
+			(at 167.64 106.68 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
+	(symbol
+		(lib_id "Device:R")
+		(at 195.58 106.68 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "15c631c6-d075-40ad-b56e-803af7de7301")
+		(property "Reference" "R31"
+			(at 197.612 106.68 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "100"
+			(at 195.58 106.68 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 195.58 106.68 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8579705907481001984"
+			(at 195.58 106.68 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 195.58 106.68 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "hub-ch634x"
+				(path "/f24c7d49-c074-45ea-9088-9bfce71b7147/45310391-e693-4ff7-9135-6d4e43b46986"
+					(reference "R31")
+					(unit 1)
+				)
+			)
+		)
+	
+		(property "JLCPCB Class" "Basic"
+			(at 195.58 106.68 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB PCBA" "Economic and Standard"
+			(at 195.58 106.68 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25076"
+			(at 195.58 106.68 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0402WGF1000TCE"
+			(at 195.58 106.68 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI ROYAL Uniroyal Elec"
+			(at 195.58 106.68 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
+	(symbol
+		(lib_id "power:GND")
+		(at 233.68 104.14 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "20f8ec9a-2f8d-41fd-bd7f-6bb1c54071f4")
+		(property "Reference" "#PWR029"
+			(at 240.03 104.14 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 237.49 104.14 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 233.68 104.14 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 233.68 104.14 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 233.68 104.14 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "hub-ch634x"
+				(path "/f24c7d49-c074-45ea-9088-9bfce71b7147/45310391-e693-4ff7-9135-6d4e43b46986"
+					(reference "#PWR029")
 					(unit 1)
 				)
 			)

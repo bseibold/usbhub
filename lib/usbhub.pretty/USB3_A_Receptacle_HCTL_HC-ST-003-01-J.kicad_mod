@@ -21,4 +21,8 @@
   (fp_circle (center -8.7000 0.0000) (end -8.5500 0.0000) (stroke (width 0.1) (type solid)) (fill solid) (layer "F.SilkS"))
   (fp_text reference "REF**" (at 0.0000 -3.5500 0) (layer "F.SilkS") (effects (font (size 1 1) (thickness 0.15))))
   (fp_text value "USB3_A_Receptacle_HCTL_HC-ST-003-01-J" (at 0.0000 5.2000 0) (layer "F.Fab") (effects (font (size 1 1) (thickness 0.15))))
+  (model "${KIPRJMOD}/../lib/usbhub.3dshapes/USB3_A_Receptacle_HCTL_HC-ST-003-01-J.step"
+    (offset (xyz 0 0 0))
+    (scale (xyz 1 1 1))
+    (rotate (xyz 0 0 0)))
 )

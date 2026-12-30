@@ -27,8 +27,13 @@
   (severity error))
 
 (rule "USB-C connector land pattern as in the datasheet (0.4 holes, 0.8 pitch)"
-  (condition "(A.memberOfFootprint('J1') && B.memberOfFootprint('J1')) || (A.memberOfFootprint('J4') && B.memberOfFootprint('J4'))")
+  (condition "(A.memberOfFootprint('J1') && B.memberOfFootprint('J1')) || (A.memberOfFootprint('J4') && B.memberOfFootprint('J4')) || (A.memberOfFootprint('J2') && B.memberOfFootprint('J2'))")
   (constraint hole_to_hole (min 0.39mm))
   (constraint hole_clearance (min 0.24mm))
   (constraint clearance (min 0.1mm))
+  (severity error))
+
+(rule "Ground pour stays away from USB pairs (keeps 90 ohm)"
+  (condition "(A.Name == 'GND F.Cu' || A.Name == 'GND B.Cu') && (B.hasNetclass('USB_SS') || B.hasNetclass('USB_HS'))")
+  (constraint clearance (min 0.5mm))
   (severity error))

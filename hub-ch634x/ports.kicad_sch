@@ -4728,6 +4728,273 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Power_Protection:SP0502BAHT"
+			(pin_names
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "D"
+				(at 5.715 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "SP0502BAHT"
+				(at 5.715 0.635 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+				(at 5.715 -1.27 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Datasheet" "http://www.littelfuse.com/~/media/files/littelfuse/technical%20resources/documents/data%20sheets/sp05xxba.pdf"
+				(at 3.175 3.175 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "TVS Diode Array, 5.5V Standoff, 2 Channels, SOT-23 package"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "usb esd protection suppression transient"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "SOT?23*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "SP0502BAHT_0_0"
+				(pin passive line
+					(at 0 -5.08 90)
+					(length 2.54)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "SP0502BAHT_0_1"
+				(rectangle
+					(start -4.445 2.54)
+					(end 4.445 -2.54)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(polyline
+					(pts
+						(xy -3.302 1.016) (xy -3.302 1.27) (xy -1.905 1.27) (xy -1.778 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.54 2.54) (xy -2.54 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.54 1.27) (xy -2.54 -1.27) (xy 2.54 -1.27) (xy 2.54 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.54 1.27) (xy -1.905 0) (xy -3.175 0) (xy -2.54 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -1.27) (xy 0 -2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 0 -1.27)
+					(radius 0.254)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.778 1.016) (xy 1.778 1.27) (xy 3.175 1.27) (xy 3.302 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 2.54) (xy 2.54 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 1.27) (xy 1.905 0) (xy 3.175 0) (xy 2.54 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "SP0502BAHT_1_1"
+				(pin passive line
+					(at -2.54 5.08 270)
+					(length 2.54)
+					(name "K"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 2.54 5.08 270)
+					(length 2.54)
+					(name "K"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 	)
 	(junction
 		(at 38.1 172.72)
@@ -5078,7 +5345,7 @@
 		)
 		(uuid "c19c2fbd-a507-437a-bd9b-3696aa088744")
 	)
-	(text "Shared fault LED: any overcurrent or charger fault, held for about 1 s"
+	(text "Shared fault LED: any overcurrent, held for about 1 s"
 		(at 30.48 297.18 0)
 		(effects
 			(font
@@ -5166,7 +5433,7 @@
 		)
 		(uuid "340e2728-a165-4c4b-82aa-666396f71961")
 	)
-	(text "PLACEMENT: U11, U12, U13: right behind J4, before anything else.\nC37-C40: next, side by side in pairs, same distance from J4."
+	(text "PLACEMENT: U11, U21, U12, U13: right behind J4, before anything else.\nC37-C40: next, side by side in pairs, same distance from J4."
 		(at 166 283 0)
 		(effects
 			(font
@@ -5818,16 +6085,6 @@
 		(uuid "4d52904e-e839-475d-a03c-3d2585ad282c")
 	)
 	(label "FLT_OR"
-		(at 54.61 355.6 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "a9ef4c52-52de-449e-9ea7-1f600a2b70cb")
-	)
-	(label "FLT_OR"
 		(at 106.68 316.23 90)
 		(effects
 			(font
@@ -6065,50 +6322,6 @@
 		)
 		(uuid "3f8a9204-9a2b-42f7-b89a-7ed6240a53c0")
 	)
-	(global_label "A1_D_P"
-		(shape bidirectional)
-		(at 106.68 144.78 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "0fdd0d99-ab58-4e09-8fcf-d1e8bc9863ed")
-	)
-	(global_label "A1_D_P"
-		(shape bidirectional)
-		(at 116.84 144.78 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "2d5af0ed-498a-43ff-a1f8-73e4e98ac738")
-	)
-	(global_label "A1_D_N"
-		(shape bidirectional)
-		(at 106.68 147.32 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "70fec874-f50e-44c4-8e1e-54af65ed9b25")
-	)
-	(global_label "A1_D_N"
-		(shape bidirectional)
-		(at 116.84 147.32 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "3faf1f47-2277-457e-bd64-7b48a2cd5458")
-	)
 	(global_label "A1_RX_P"
 		(shape bidirectional)
 		(at 111.76 187.96 180)
@@ -6329,28 +6542,6 @@
 		)
 		(uuid "9807ea39-754d-41d9-854b-0a260f0c9a13")
 	)
-	(global_label "C2_D_P"
-		(shape bidirectional)
-		(at 274.32 142.24 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "70382cb3-4c05-4abc-8528-fc30e796c59b")
-	)
-	(global_label "C2_D_N"
-		(shape bidirectional)
-		(at 274.32 147.32 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "93b36726-2b16-4fbc-9075-cd7105073082")
-	)
 	(global_label "C2_TX1_P"
 		(shape bidirectional)
 		(at 207.01 246.38 0)
@@ -6482,50 +6673,6 @@
 			(justify left)
 		)
 		(uuid "c1b14ba5-98d1-4677-9153-94a146337c88")
-	)
-	(global_label "A3_D_P"
-		(shape bidirectional)
-		(at 391.16 144.78 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "28ffae77-f987-47a7-aacf-784272b6981b")
-	)
-	(global_label "A3_D_P"
-		(shape bidirectional)
-		(at 401.32 144.78 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "a9a91e1c-d253-41ed-a3dc-91fe0fe5c95b")
-	)
-	(global_label "A3_D_N"
-		(shape bidirectional)
-		(at 391.16 147.32 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "765067be-1142-4f1c-a996-c018e8cf755f")
-	)
-	(global_label "A3_D_N"
-		(shape bidirectional)
-		(at 401.32 147.32 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "435d0fd2-f14b-4643-9083-9abf2e06e3d6")
 	)
 	(global_label "A3_RX_P"
 		(shape bidirectional)
@@ -6681,50 +6828,6 @@
 		)
 		(uuid "720d3851-2202-4736-99ea-e6454ba3c208")
 	)
-	(global_label "A4_D_P"
-		(shape bidirectional)
-		(at 533.4 144.78 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "694a362d-53e8-4d45-81cc-8a6f3aeeab04")
-	)
-	(global_label "A4_D_P"
-		(shape bidirectional)
-		(at 543.56 144.78 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "5ea86097-031c-4afb-98c5-0bdb0e5b95b5")
-	)
-	(global_label "A4_D_N"
-		(shape bidirectional)
-		(at 533.4 147.32 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "49f0809e-dbe2-493b-8693-acc4ed0aca2a")
-	)
-	(global_label "A4_D_N"
-		(shape bidirectional)
-		(at 543.56 147.32 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "68601111-5c00-4790-8026-734618b8c990")
-	)
 	(global_label "A4_RX_P"
 		(shape bidirectional)
 		(at 538.48 187.96 180)
@@ -6835,17 +6938,6 @@
 		)
 		(uuid "5ac9db15-93df-4506-bcdc-7d9882e12d61")
 	)
-	(global_label "~{CHG_FAULT}"
-		(shape bidirectional)
-		(at 46.99 355.6 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "6e00e9fe-eb01-4876-8e7e-dc2432baceaf")
-	)
 	(global_label "C2_RX2_P"
 		(shape input)
 		(at 254 226.06 180)
@@ -6890,28 +6982,6 @@
 		)
 		(uuid "83441f2c-2da0-440b-8ca4-d3e6d24c6f54")
 	)
-	(global_label "C2_CC2"
-		(shape input)
-		(at 248.92 142.24 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "7475ef90-dac7-4bc8-92f7-ad455b305cbc")
-	)
-	(global_label "C2_CC1"
-		(shape input)
-		(at 248.92 147.32 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "6b8296e8-7d41-4c53-a571-5205788b4c19")
-	)
 	(global_label "C2_RX1_N"
 		(shape input)
 		(at 254 175.26 180)
@@ -6955,6 +7025,116 @@
 			(justify right)
 		)
 		(uuid "3579ab9d-e14b-4fe1-8927-1b7595dd7ce7")
+	)
+	(global_label "A1_D_P"
+		(shape input)
+		(at 109.22 142.24 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "1385408c-596f-402b-9daf-ab04e98225a6")
+	)
+	(global_label "A1_D_N"
+		(shape input)
+		(at 114.3 142.24 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "a6ec410b-0278-4c5a-9430-3697df827d37")
+	)
+	(global_label "A3_D_P"
+		(shape input)
+		(at 393.7 142.24 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "4a9e1fee-ff23-40e6-bbb4-b466ed709cf5")
+	)
+	(global_label "A3_D_N"
+		(shape input)
+		(at 398.78 142.24 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "c2b54c58-3eb7-48ef-88a6-b1433e5eef11")
+	)
+	(global_label "A4_D_P"
+		(shape input)
+		(at 535.94 142.24 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "0055fc2c-65de-4f36-a595-547cb46f34f0")
+	)
+	(global_label "A4_D_N"
+		(shape input)
+		(at 541.02 142.24 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "8491f702-9062-4234-9f9d-93c3d817d03a")
+	)
+	(global_label "C2_D_N"
+		(shape input)
+		(at 248.92 139.7 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "62ea25c2-f0ff-4d2e-8d0c-1cdd27809a67")
+	)
+	(global_label "C2_D_P"
+		(shape input)
+		(at 254 139.7 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "5dadf433-7fa0-4fed-9b82-ff437030d0e5")
+	)
+	(global_label "C2_CC2"
+		(shape input)
+		(at 269.24 139.7 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "3ea2e356-ac93-43ea-8c9b-4de8fa72efbb")
+	)
+	(global_label "C2_CC1"
+		(shape input)
+		(at 274.32 139.7 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "92e20368-10c5-45cb-a889-9e4325d6079c")
 	)
 	(symbol
 		(lib_id "usbhub:CH217A")
@@ -7089,7 +7269,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 25.4 93.98 0)
 			(hide yes)
 			(effects
@@ -7098,7 +7278,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010116_UNI-ROYAL-Uniroyal-Elec-0603WAF5602T5E_C23206.pdf"
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8579705929912410112"
 			(at 25.4 93.98 0)
 			(hide yes)
 			(effects
@@ -7116,7 +7296,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C23206"
+		(property "LCSC" "C25796"
 			(at 25.4 93.98 0)
 			(hide yes)
 			(effects
@@ -7125,7 +7305,7 @@
 				)
 			)
 		)
-		(property "MPN" "0603WAF5602T5E"
+		(property "MPN" "0402WGF5602TCE"
 			(at 25.4 93.98 0)
 			(hide yes)
 			(effects
@@ -7134,7 +7314,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
+		(property "Manufacturer" "UNI ROYAL Uniroyal Elec"
 			(at 25.4 93.98 0)
 			(hide yes)
 			(effects
@@ -7143,7 +7323,7 @@
 				)
 			)
 		)
-		(property "JLCPCB Class" "Basic"
+		(property "JLCPCB Class" "Preferred"
 			(at 25.4 93.98 0)
 			(hide yes)
 			(effects
@@ -7196,7 +7376,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 39.37 93.98 0)
 			(hide yes)
 			(effects
@@ -7205,7 +7385,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010045_UNI-ROYAL-Uniroyal-Elec-0603WAF1002T5E_C25804.pdf"
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8556212101498380288"
 			(at 39.37 93.98 0)
 			(hide yes)
 			(effects
@@ -7223,7 +7403,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25804"
+		(property "LCSC" "C25744"
 			(at 39.37 93.98 0)
 			(hide yes)
 			(effects
@@ -7232,7 +7412,7 @@
 				)
 			)
 		)
-		(property "MPN" "0603WAF1002T5E"
+		(property "MPN" "0402WGF1002TCE"
 			(at 39.37 93.98 0)
 			(hide yes)
 			(effects
@@ -7303,7 +7483,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 53.34 93.98 0)
 			(hide yes)
 			(effects
@@ -7312,7 +7492,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010045_UNI-ROYAL-Uniroyal-Elec-0603WAF1002T5E_C25804.pdf"
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8556212101498380288"
 			(at 53.34 93.98 0)
 			(hide yes)
 			(effects
@@ -7330,7 +7510,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25804"
+		(property "LCSC" "C25744"
 			(at 53.34 93.98 0)
 			(hide yes)
 			(effects
@@ -7339,7 +7519,7 @@
 				)
 			)
 		)
-		(property "MPN" "0603WAF1002T5E"
+		(property "MPN" "0402WGF1002TCE"
 			(at 53.34 93.98 0)
 			(hide yes)
 			(effects
@@ -7737,7 +7917,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 109.22 93.98 0)
 			(hide yes)
 			(effects
@@ -7746,7 +7926,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010230_UNI-ROYAL-Uniroyal-Elec-0603WAF2201T5E_C4190.pdf"
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8579705935700279296"
 			(at 109.22 93.98 0)
 			(hide yes)
 			(effects
@@ -7764,7 +7944,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C4190"
+		(property "LCSC" "C25879"
 			(at 109.22 93.98 0)
 			(hide yes)
 			(effects
@@ -7773,7 +7953,7 @@
 				)
 			)
 		)
-		(property "MPN" "0603WAF2201T5E"
+		(property "MPN" "0402WGF2201TCE"
 			(at 109.22 93.98 0)
 			(hide yes)
 			(effects
@@ -7782,7 +7962,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
+		(property "Manufacturer" "UNI ROYAL Uniroyal Elec"
 			(at 109.22 93.98 0)
 			(hide yes)
 			(effects
@@ -8044,8 +8224,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Power_Protection:USBLC6-2SC6")
-		(at 111.76 144.78 0)
+		(lib_id "Power_Protection:SP0502BAHT")
+		(at 111.76 147.32 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -8054,7 +8234,7 @@
 		(dnp no)
 		(uuid "9533035a-4c27-47d0-a51f-3ad2b46d4749")
 		(property "Reference" "U8"
-			(at 112.395 139.065 0)
+			(at 117.475 144.78 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8062,8 +8242,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "USBLC6-2SC6"
-			(at 112.395 140.97 0)
+		(property "Value" "H5VUT2U"
+			(at 117.475 146.685 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8071,8 +8251,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-6"
-			(at 111.76 144.78 0)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+			(at 111.76 147.32 0)
 			(hide yes)
 			(effects
 				(font
@@ -8080,8 +8260,8 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.st.com/resource/en/datasheet/usblc6-2.pdf"
-			(at 111.76 144.78 0)
+		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2401261525_hongjiacheng-H5VUT2U_C20615824.pdf"
+			(at 111.76 147.32 0)
 			(hide yes)
 			(effects
 				(font
@@ -8089,8 +8269,8 @@
 				)
 			)
 		)
-		(property "Description" "Very low capacitance ESD protection diode, 2 data-line, SOT-23-6"
-			(at 111.76 144.78 0)
+		(property "Description" "Dual ESD protection, 5 V, 0.6 pF, SOT-23"
+			(at 111.76 147.32 0)
 			(hide yes)
 			(effects
 				(font
@@ -8098,8 +8278,8 @@
 				)
 			)
 		)
-		(property "LCSC" "C2827654"
-			(at 111.76 144.78 0)
+		(property "LCSC" "C20615824"
+			(at 111.76 147.32 0)
 			(hide yes)
 			(effects
 				(font
@@ -8107,8 +8287,8 @@
 				)
 			)
 		)
-		(property "MPN" "USBLC6-2SC6"
-			(at 111.76 144.78 0)
+		(property "MPN" "H5VUT2U"
+			(at 111.76 147.32 0)
 			(hide yes)
 			(effects
 				(font
@@ -8116,8 +8296,8 @@
 				)
 			)
 		)
-		(property "Manufacturer" "TECH PUBLIC"
-			(at 111.76 144.78 0)
+		(property "Manufacturer" "hongjiacheng"
+			(at 111.76 147.32 0)
 			(hide yes)
 			(effects
 				(font
@@ -8125,8 +8305,8 @@
 				)
 			)
 		)
-		(property "JLCPCB Class" "Extended"
-			(at 111.76 144.78 0)
+		(property "JLCPCB Class" "Preferred"
+			(at 111.76 147.32 0)
 			(hide yes)
 			(effects
 				(font
@@ -8135,7 +8315,7 @@
 			)
 		)
 		(property "JLCPCB PCBA" "Economic and Standard"
-			(at 111.76 144.78 0)
+			(at 111.76 147.32 0)
 			(hide yes)
 			(effects
 				(font
@@ -8719,7 +8899,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 181.61 93.98 0)
 			(hide yes)
 			(effects
@@ -8728,7 +8908,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010045_UNI-ROYAL-Uniroyal-Elec-0603WAF1002T5E_C25804.pdf"
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8556212101498380288"
 			(at 181.61 93.98 0)
 			(hide yes)
 			(effects
@@ -8746,7 +8926,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25804"
+		(property "LCSC" "C25744"
 			(at 181.61 93.98 0)
 			(hide yes)
 			(effects
@@ -8755,7 +8935,7 @@
 				)
 			)
 		)
-		(property "MPN" "0603WAF1002T5E"
+		(property "MPN" "0402WGF1002TCE"
 			(at 181.61 93.98 0)
 			(hide yes)
 			(effects
@@ -8826,7 +9006,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 195.58 93.98 0)
 			(hide yes)
 			(effects
@@ -8835,7 +9015,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010045_UNI-ROYAL-Uniroyal-Elec-0603WAF1002T5E_C25804.pdf"
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8556212101498380288"
 			(at 195.58 93.98 0)
 			(hide yes)
 			(effects
@@ -8853,7 +9033,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25804"
+		(property "LCSC" "C25744"
 			(at 195.58 93.98 0)
 			(hide yes)
 			(effects
@@ -8862,7 +9042,7 @@
 				)
 			)
 		)
-		(property "MPN" "0603WAF1002T5E"
+		(property "MPN" "0402WGF1002TCE"
 			(at 195.58 93.98 0)
 			(hide yes)
 			(effects
@@ -9260,7 +9440,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 251.46 93.98 0)
 			(hide yes)
 			(effects
@@ -9269,7 +9449,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010230_UNI-ROYAL-Uniroyal-Elec-0603WAF2201T5E_C4190.pdf"
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8579705935700279296"
 			(at 251.46 93.98 0)
 			(hide yes)
 			(effects
@@ -9287,7 +9467,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C4190"
+		(property "LCSC" "C25879"
 			(at 251.46 93.98 0)
 			(hide yes)
 			(effects
@@ -9296,7 +9476,7 @@
 				)
 			)
 		)
-		(property "MPN" "0603WAF2201T5E"
+		(property "MPN" "0402WGF2201TCE"
 			(at 251.46 93.98 0)
 			(hide yes)
 			(effects
@@ -9305,7 +9485,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
+		(property "Manufacturer" "UNI ROYAL Uniroyal Elec"
 			(at 251.46 93.98 0)
 			(hide yes)
 			(effects
@@ -9561,115 +9741,6 @@
 			(project "hub-ch634x"
 				(path "/f24c7d49-c074-45ea-9088-9bfce71b7147/900c96c9-efc2-468a-aa02-db03481358d6"
 					(reference "J4")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Power_Protection:SRV05-4")
-		(at 261.62 144.78 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "afa50b18-ff1f-4ded-a787-c0df81cf9c38")
-		(property "Reference" "U11"
-			(at 256.54 133.35 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "SRV05-4"
-			(at 264.16 133.35 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-6"
-			(at 261.62 144.78 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "http://www.onsemi.com/pub/Collateral/SRV05-4-D.PDF"
-			(at 261.62 144.78 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "ESD Protection Diodes with Low Clamping Voltage, SOT-23-6"
-			(at 261.62 144.78 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C558418"
-			(at 261.62 144.78 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "SRV05-4"
-			(at 261.62 144.78 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "TECH PUBLIC"
-			(at 261.62 144.78 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "JLCPCB Class" "Extended"
-			(at 261.62 144.78 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "JLCPCB PCBA" "Economic and Standard"
-			(at 261.62 144.78 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(instances
-			(project "hub-ch634x"
-				(path "/f24c7d49-c074-45ea-9088-9bfce71b7147/900c96c9-efc2-468a-aa02-db03481358d6"
-					(reference "U11")
 					(unit 1)
 				)
 			)
@@ -10462,7 +10533,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 309.88 93.98 0)
 			(hide yes)
 			(effects
@@ -10471,7 +10542,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010116_UNI-ROYAL-Uniroyal-Elec-0603WAF5602T5E_C23206.pdf"
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8579705929912410112"
 			(at 309.88 93.98 0)
 			(hide yes)
 			(effects
@@ -10489,7 +10560,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C23206"
+		(property "LCSC" "C25796"
 			(at 309.88 93.98 0)
 			(hide yes)
 			(effects
@@ -10498,7 +10569,7 @@
 				)
 			)
 		)
-		(property "MPN" "0603WAF5602T5E"
+		(property "MPN" "0402WGF5602TCE"
 			(at 309.88 93.98 0)
 			(hide yes)
 			(effects
@@ -10507,7 +10578,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
+		(property "Manufacturer" "UNI ROYAL Uniroyal Elec"
 			(at 309.88 93.98 0)
 			(hide yes)
 			(effects
@@ -10516,7 +10587,7 @@
 				)
 			)
 		)
-		(property "JLCPCB Class" "Basic"
+		(property "JLCPCB Class" "Preferred"
 			(at 309.88 93.98 0)
 			(hide yes)
 			(effects
@@ -10569,7 +10640,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 323.85 93.98 0)
 			(hide yes)
 			(effects
@@ -10578,7 +10649,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010045_UNI-ROYAL-Uniroyal-Elec-0603WAF1002T5E_C25804.pdf"
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8556212101498380288"
 			(at 323.85 93.98 0)
 			(hide yes)
 			(effects
@@ -10596,7 +10667,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25804"
+		(property "LCSC" "C25744"
 			(at 323.85 93.98 0)
 			(hide yes)
 			(effects
@@ -10605,7 +10676,7 @@
 				)
 			)
 		)
-		(property "MPN" "0603WAF1002T5E"
+		(property "MPN" "0402WGF1002TCE"
 			(at 323.85 93.98 0)
 			(hide yes)
 			(effects
@@ -10676,7 +10747,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 337.82 93.98 0)
 			(hide yes)
 			(effects
@@ -10685,7 +10756,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010045_UNI-ROYAL-Uniroyal-Elec-0603WAF1002T5E_C25804.pdf"
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8556212101498380288"
 			(at 337.82 93.98 0)
 			(hide yes)
 			(effects
@@ -10703,7 +10774,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25804"
+		(property "LCSC" "C25744"
 			(at 337.82 93.98 0)
 			(hide yes)
 			(effects
@@ -10712,7 +10783,7 @@
 				)
 			)
 		)
-		(property "MPN" "0603WAF1002T5E"
+		(property "MPN" "0402WGF1002TCE"
 			(at 337.82 93.98 0)
 			(hide yes)
 			(effects
@@ -11110,7 +11181,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 393.7 93.98 0)
 			(hide yes)
 			(effects
@@ -11119,7 +11190,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010230_UNI-ROYAL-Uniroyal-Elec-0603WAF2201T5E_C4190.pdf"
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8579705935700279296"
 			(at 393.7 93.98 0)
 			(hide yes)
 			(effects
@@ -11137,7 +11208,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C4190"
+		(property "LCSC" "C25879"
 			(at 393.7 93.98 0)
 			(hide yes)
 			(effects
@@ -11146,7 +11217,7 @@
 				)
 			)
 		)
-		(property "MPN" "0603WAF2201T5E"
+		(property "MPN" "0402WGF2201TCE"
 			(at 393.7 93.98 0)
 			(hide yes)
 			(effects
@@ -11155,7 +11226,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
+		(property "Manufacturer" "UNI ROYAL Uniroyal Elec"
 			(at 393.7 93.98 0)
 			(hide yes)
 			(effects
@@ -11417,8 +11488,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Power_Protection:USBLC6-2SC6")
-		(at 396.24 144.78 0)
+		(lib_id "Power_Protection:SP0502BAHT")
+		(at 396.24 147.32 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -11427,7 +11498,7 @@
 		(dnp no)
 		(uuid "d6be3e72-3eff-4cb6-8b72-2d4dd7ba83be")
 		(property "Reference" "U15"
-			(at 396.875 139.065 0)
+			(at 401.955 144.78 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11435,8 +11506,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "USBLC6-2SC6"
-			(at 396.875 140.97 0)
+		(property "Value" "H5VUT2U"
+			(at 401.955 146.685 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11444,8 +11515,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-6"
-			(at 396.24 144.78 0)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+			(at 396.24 147.32 0)
 			(hide yes)
 			(effects
 				(font
@@ -11453,8 +11524,8 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.st.com/resource/en/datasheet/usblc6-2.pdf"
-			(at 396.24 144.78 0)
+		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2401261525_hongjiacheng-H5VUT2U_C20615824.pdf"
+			(at 396.24 147.32 0)
 			(hide yes)
 			(effects
 				(font
@@ -11462,8 +11533,8 @@
 				)
 			)
 		)
-		(property "Description" "Very low capacitance ESD protection diode, 2 data-line, SOT-23-6"
-			(at 396.24 144.78 0)
+		(property "Description" "Dual ESD protection, 5 V, 0.6 pF, SOT-23"
+			(at 396.24 147.32 0)
 			(hide yes)
 			(effects
 				(font
@@ -11471,8 +11542,8 @@
 				)
 			)
 		)
-		(property "LCSC" "C2827654"
-			(at 396.24 144.78 0)
+		(property "LCSC" "C20615824"
+			(at 396.24 147.32 0)
 			(hide yes)
 			(effects
 				(font
@@ -11480,8 +11551,8 @@
 				)
 			)
 		)
-		(property "MPN" "USBLC6-2SC6"
-			(at 396.24 144.78 0)
+		(property "MPN" "H5VUT2U"
+			(at 396.24 147.32 0)
 			(hide yes)
 			(effects
 				(font
@@ -11489,8 +11560,8 @@
 				)
 			)
 		)
-		(property "Manufacturer" "TECH PUBLIC"
-			(at 396.24 144.78 0)
+		(property "Manufacturer" "hongjiacheng"
+			(at 396.24 147.32 0)
 			(hide yes)
 			(effects
 				(font
@@ -11498,8 +11569,8 @@
 				)
 			)
 		)
-		(property "JLCPCB Class" "Extended"
-			(at 396.24 144.78 0)
+		(property "JLCPCB Class" "Preferred"
+			(at 396.24 147.32 0)
 			(hide yes)
 			(effects
 				(font
@@ -11508,7 +11579,7 @@
 			)
 		)
 		(property "JLCPCB PCBA" "Economic and Standard"
-			(at 396.24 144.78 0)
+			(at 396.24 147.32 0)
 			(hide yes)
 			(effects
 				(font
@@ -11985,7 +12056,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 452.12 93.98 0)
 			(hide yes)
 			(effects
@@ -11994,7 +12065,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010116_UNI-ROYAL-Uniroyal-Elec-0603WAF5602T5E_C23206.pdf"
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8579705929912410112"
 			(at 452.12 93.98 0)
 			(hide yes)
 			(effects
@@ -12012,7 +12083,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C23206"
+		(property "LCSC" "C25796"
 			(at 452.12 93.98 0)
 			(hide yes)
 			(effects
@@ -12021,7 +12092,7 @@
 				)
 			)
 		)
-		(property "MPN" "0603WAF5602T5E"
+		(property "MPN" "0402WGF5602TCE"
 			(at 452.12 93.98 0)
 			(hide yes)
 			(effects
@@ -12030,7 +12101,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
+		(property "Manufacturer" "UNI ROYAL Uniroyal Elec"
 			(at 452.12 93.98 0)
 			(hide yes)
 			(effects
@@ -12039,7 +12110,7 @@
 				)
 			)
 		)
-		(property "JLCPCB Class" "Basic"
+		(property "JLCPCB Class" "Preferred"
 			(at 452.12 93.98 0)
 			(hide yes)
 			(effects
@@ -12092,7 +12163,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 466.09 93.98 0)
 			(hide yes)
 			(effects
@@ -12101,7 +12172,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010045_UNI-ROYAL-Uniroyal-Elec-0603WAF1002T5E_C25804.pdf"
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8556212101498380288"
 			(at 466.09 93.98 0)
 			(hide yes)
 			(effects
@@ -12119,7 +12190,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25804"
+		(property "LCSC" "C25744"
 			(at 466.09 93.98 0)
 			(hide yes)
 			(effects
@@ -12128,7 +12199,7 @@
 				)
 			)
 		)
-		(property "MPN" "0603WAF1002T5E"
+		(property "MPN" "0402WGF1002TCE"
 			(at 466.09 93.98 0)
 			(hide yes)
 			(effects
@@ -12199,7 +12270,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 480.06 93.98 0)
 			(hide yes)
 			(effects
@@ -12208,7 +12279,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010045_UNI-ROYAL-Uniroyal-Elec-0603WAF1002T5E_C25804.pdf"
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8556212101498380288"
 			(at 480.06 93.98 0)
 			(hide yes)
 			(effects
@@ -12226,7 +12297,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25804"
+		(property "LCSC" "C25744"
 			(at 480.06 93.98 0)
 			(hide yes)
 			(effects
@@ -12235,7 +12306,7 @@
 				)
 			)
 		)
-		(property "MPN" "0603WAF1002T5E"
+		(property "MPN" "0402WGF1002TCE"
 			(at 480.06 93.98 0)
 			(hide yes)
 			(effects
@@ -12633,7 +12704,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 535.94 93.98 0)
 			(hide yes)
 			(effects
@@ -12642,7 +12713,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010230_UNI-ROYAL-Uniroyal-Elec-0603WAF2201T5E_C4190.pdf"
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8579705935700279296"
 			(at 535.94 93.98 0)
 			(hide yes)
 			(effects
@@ -12660,7 +12731,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C4190"
+		(property "LCSC" "C25879"
 			(at 535.94 93.98 0)
 			(hide yes)
 			(effects
@@ -12669,7 +12740,7 @@
 				)
 			)
 		)
-		(property "MPN" "0603WAF2201T5E"
+		(property "MPN" "0402WGF2201TCE"
 			(at 535.94 93.98 0)
 			(hide yes)
 			(effects
@@ -12678,7 +12749,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
+		(property "Manufacturer" "UNI ROYAL Uniroyal Elec"
 			(at 535.94 93.98 0)
 			(hide yes)
 			(effects
@@ -12940,8 +13011,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Power_Protection:USBLC6-2SC6")
-		(at 538.48 144.78 0)
+		(lib_id "Power_Protection:SP0502BAHT")
+		(at 538.48 147.32 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -12950,7 +13021,7 @@
 		(dnp no)
 		(uuid "1ceb5a3d-f2a6-4d2f-87af-c699046c5bef")
 		(property "Reference" "U18"
-			(at 539.115 139.065 0)
+			(at 544.195 144.78 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12958,8 +13029,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "USBLC6-2SC6"
-			(at 539.115 140.97 0)
+		(property "Value" "H5VUT2U"
+			(at 544.195 146.685 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12967,8 +13038,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-6"
-			(at 538.48 144.78 0)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+			(at 538.48 147.32 0)
 			(hide yes)
 			(effects
 				(font
@@ -12976,8 +13047,8 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.st.com/resource/en/datasheet/usblc6-2.pdf"
-			(at 538.48 144.78 0)
+		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2401261525_hongjiacheng-H5VUT2U_C20615824.pdf"
+			(at 538.48 147.32 0)
 			(hide yes)
 			(effects
 				(font
@@ -12985,8 +13056,8 @@
 				)
 			)
 		)
-		(property "Description" "Very low capacitance ESD protection diode, 2 data-line, SOT-23-6"
-			(at 538.48 144.78 0)
+		(property "Description" "Dual ESD protection, 5 V, 0.6 pF, SOT-23"
+			(at 538.48 147.32 0)
 			(hide yes)
 			(effects
 				(font
@@ -12994,8 +13065,8 @@
 				)
 			)
 		)
-		(property "LCSC" "C2827654"
-			(at 538.48 144.78 0)
+		(property "LCSC" "C20615824"
+			(at 538.48 147.32 0)
 			(hide yes)
 			(effects
 				(font
@@ -13003,8 +13074,8 @@
 				)
 			)
 		)
-		(property "MPN" "USBLC6-2SC6"
-			(at 538.48 144.78 0)
+		(property "MPN" "H5VUT2U"
+			(at 538.48 147.32 0)
 			(hide yes)
 			(effects
 				(font
@@ -13012,8 +13083,8 @@
 				)
 			)
 		)
-		(property "Manufacturer" "TECH PUBLIC"
-			(at 538.48 144.78 0)
+		(property "Manufacturer" "hongjiacheng"
+			(at 538.48 147.32 0)
 			(hide yes)
 			(effects
 				(font
@@ -13021,8 +13092,8 @@
 				)
 			)
 		)
-		(property "JLCPCB Class" "Extended"
-			(at 538.48 144.78 0)
+		(property "JLCPCB Class" "Preferred"
+			(at 538.48 147.32 0)
 			(hide yes)
 			(effects
 				(font
@@ -13031,7 +13102,7 @@
 			)
 		)
 		(property "JLCPCB PCBA" "Economic and Standard"
-			(at 538.48 144.78 0)
+			(at 538.48 147.32 0)
 			(hide yes)
 			(effects
 				(font
@@ -13393,7 +13464,7 @@
 				)
 			)
 		)
-		(property "Value" "1N4148WS"
+		(property "Value" "1N4148WT"
 			(at 50.8 317.5 0)
 			(effects
 				(font
@@ -13401,7 +13472,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SOD-323"
+		(property "Footprint" "Diode_SMD:D_SOD-523"
 			(at 50.8 314.96 0)
 			(hide yes)
 			(effects
@@ -13410,7 +13481,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.vishay.com/docs/85751/1n4148ws.pdf"
+		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2311171118_hongjiacheng-1N4148WT_C7420320.pdf"
 			(at 50.8 314.96 0)
 			(hide yes)
 			(effects
@@ -13446,7 +13517,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C2128"
+		(property "LCSC" "C7420320"
 			(at 50.8 314.96 0)
 			(hide yes)
 			(effects
@@ -13455,7 +13526,7 @@
 				)
 			)
 		)
-		(property "MPN" "1N4148WS"
+		(property "MPN" "1N4148WT"
 			(at 50.8 314.96 0)
 			(hide yes)
 			(effects
@@ -13464,7 +13535,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Jiangsu Changjing Electronics Technology Co., Ltd."
+		(property "Manufacturer" "hongjiacheng"
 			(at 50.8 314.96 0)
 			(hide yes)
 			(effects
@@ -13473,7 +13544,7 @@
 				)
 			)
 		)
-		(property "JLCPCB Class" "Basic"
+		(property "JLCPCB Class" "Preferred"
 			(at 50.8 314.96 0)
 			(hide yes)
 			(effects
@@ -13518,7 +13589,7 @@
 				)
 			)
 		)
-		(property "Value" "1N4148WS"
+		(property "Value" "1N4148WT"
 			(at 50.8 327.66 0)
 			(effects
 				(font
@@ -13526,7 +13597,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SOD-323"
+		(property "Footprint" "Diode_SMD:D_SOD-523"
 			(at 50.8 325.12 0)
 			(hide yes)
 			(effects
@@ -13535,7 +13606,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.vishay.com/docs/85751/1n4148ws.pdf"
+		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2311171118_hongjiacheng-1N4148WT_C7420320.pdf"
 			(at 50.8 325.12 0)
 			(hide yes)
 			(effects
@@ -13571,7 +13642,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C2128"
+		(property "LCSC" "C7420320"
 			(at 50.8 325.12 0)
 			(hide yes)
 			(effects
@@ -13580,7 +13651,7 @@
 				)
 			)
 		)
-		(property "MPN" "1N4148WS"
+		(property "MPN" "1N4148WT"
 			(at 50.8 325.12 0)
 			(hide yes)
 			(effects
@@ -13589,7 +13660,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Jiangsu Changjing Electronics Technology Co., Ltd."
+		(property "Manufacturer" "hongjiacheng"
 			(at 50.8 325.12 0)
 			(hide yes)
 			(effects
@@ -13598,7 +13669,7 @@
 				)
 			)
 		)
-		(property "JLCPCB Class" "Basic"
+		(property "JLCPCB Class" "Preferred"
 			(at 50.8 325.12 0)
 			(hide yes)
 			(effects
@@ -13643,7 +13714,7 @@
 				)
 			)
 		)
-		(property "Value" "1N4148WS"
+		(property "Value" "1N4148WT"
 			(at 50.8 337.82 0)
 			(effects
 				(font
@@ -13651,7 +13722,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SOD-323"
+		(property "Footprint" "Diode_SMD:D_SOD-523"
 			(at 50.8 335.28 0)
 			(hide yes)
 			(effects
@@ -13660,7 +13731,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.vishay.com/docs/85751/1n4148ws.pdf"
+		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2311171118_hongjiacheng-1N4148WT_C7420320.pdf"
 			(at 50.8 335.28 0)
 			(hide yes)
 			(effects
@@ -13696,7 +13767,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C2128"
+		(property "LCSC" "C7420320"
 			(at 50.8 335.28 0)
 			(hide yes)
 			(effects
@@ -13705,7 +13776,7 @@
 				)
 			)
 		)
-		(property "MPN" "1N4148WS"
+		(property "MPN" "1N4148WT"
 			(at 50.8 335.28 0)
 			(hide yes)
 			(effects
@@ -13714,7 +13785,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Jiangsu Changjing Electronics Technology Co., Ltd."
+		(property "Manufacturer" "hongjiacheng"
 			(at 50.8 335.28 0)
 			(hide yes)
 			(effects
@@ -13723,7 +13794,7 @@
 				)
 			)
 		)
-		(property "JLCPCB Class" "Basic"
+		(property "JLCPCB Class" "Preferred"
 			(at 50.8 335.28 0)
 			(hide yes)
 			(effects
@@ -13768,7 +13839,7 @@
 				)
 			)
 		)
-		(property "Value" "1N4148WS"
+		(property "Value" "1N4148WT"
 			(at 50.8 347.98 0)
 			(effects
 				(font
@@ -13776,7 +13847,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SOD-323"
+		(property "Footprint" "Diode_SMD:D_SOD-523"
 			(at 50.8 345.44 0)
 			(hide yes)
 			(effects
@@ -13785,7 +13856,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.vishay.com/docs/85751/1n4148ws.pdf"
+		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2311171118_hongjiacheng-1N4148WT_C7420320.pdf"
 			(at 50.8 345.44 0)
 			(hide yes)
 			(effects
@@ -13821,7 +13892,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C2128"
+		(property "LCSC" "C7420320"
 			(at 50.8 345.44 0)
 			(hide yes)
 			(effects
@@ -13830,7 +13901,7 @@
 				)
 			)
 		)
-		(property "MPN" "1N4148WS"
+		(property "MPN" "1N4148WT"
 			(at 50.8 345.44 0)
 			(hide yes)
 			(effects
@@ -13839,7 +13910,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Jiangsu Changjing Electronics Technology Co., Ltd."
+		(property "Manufacturer" "hongjiacheng"
 			(at 50.8 345.44 0)
 			(hide yes)
 			(effects
@@ -13848,7 +13919,7 @@
 				)
 			)
 		)
-		(property "JLCPCB Class" "Basic"
+		(property "JLCPCB Class" "Preferred"
 			(at 50.8 345.44 0)
 			(hide yes)
 			(effects
@@ -13870,131 +13941,6 @@
 			(project "hub-ch634x"
 				(path "/f24c7d49-c074-45ea-9088-9bfce71b7147/900c96c9-efc2-468a-aa02-db03481358d6"
 					(reference "D11")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Diode:1N4148WS")
-		(at 50.8 355.6 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "09f0bfe9-db52-4c01-bd2a-63ae28efec4e")
-		(property "Reference" "D12"
-			(at 50.8 353.06 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "1N4148WS"
-			(at 50.8 358.14 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Diode_SMD:D_SOD-323"
-			(at 50.8 355.6 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.vishay.com/docs/85751/1n4148ws.pdf"
-			(at 50.8 355.6 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "75V 0.15A Fast switching Diode, SOD-323"
-			(at 50.8 355.6 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Device" "D"
-			(at 50.8 355.6 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Pins" "1=K 2=A"
-			(at 50.8 355.6 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C2128"
-			(at 50.8 355.6 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "1N4148WS"
-			(at 50.8 355.6 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "Jiangsu Changjing Electronics Technology Co., Ltd."
-			(at 50.8 355.6 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "JLCPCB Class" "Basic"
-			(at 50.8 355.6 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "JLCPCB PCBA" "Economic and Standard"
-			(at 50.8 355.6 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(instances
-			(project "hub-ch634x"
-				(path "/f24c7d49-c074-45ea-9088-9bfce71b7147/900c96c9-efc2-468a-aa02-db03481358d6"
-					(reference "D12")
 					(unit 1)
 				)
 			)
@@ -14026,7 +13972,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 106.68 320.04 0)
 			(hide yes)
 			(effects
@@ -14035,7 +13981,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010130_UNI-ROYAL-Uniroyal-Elec-0603WAF1001T5E_C21190.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010216_UNI-ROYAL-Uniroyal-Elec-0402WGF1001TCE_C11702.pdf"
 			(at 106.68 320.04 0)
 			(hide yes)
 			(effects
@@ -14053,7 +13999,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C21190"
+		(property "LCSC" "C11702"
 			(at 106.68 320.04 0)
 			(hide yes)
 			(effects
@@ -14062,7 +14008,7 @@
 				)
 			)
 		)
-		(property "MPN" "0603WAF1001T5E"
+		(property "MPN" "0402WGF1001TCE"
 			(at 106.68 320.04 0)
 			(hide yes)
 			(effects
@@ -14133,7 +14079,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 121.92 320.04 0)
 			(hide yes)
 			(effects
@@ -14142,7 +14088,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010130_UNI-ROYAL-Uniroyal-Elec-0603WAF1004T5E_C22935.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010030_UNI-ROYAL-Uniroyal-Elec-0402WGF1004TCE_C26083.pdf"
 			(at 121.92 320.04 0)
 			(hide yes)
 			(effects
@@ -14160,7 +14106,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C22935"
+		(property "LCSC" "C26083"
 			(at 121.92 320.04 0)
 			(hide yes)
 			(effects
@@ -14169,7 +14115,7 @@
 				)
 			)
 		)
-		(property "MPN" "0603WAF1004T5E"
+		(property "MPN" "0402WGF1004TCE"
 			(at 121.92 320.04 0)
 			(hide yes)
 			(effects
@@ -14458,7 +14404,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 190.5 320.04 0)
 			(hide yes)
 			(effects
@@ -14467,7 +14413,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010130_UNI-ROYAL-Uniroyal-Elec-0603WAF1001T5E_C21190.pdf"
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8579705924167974912"
 			(at 190.5 320.04 0)
 			(hide yes)
 			(effects
@@ -14485,7 +14431,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C21190"
+		(property "LCSC" "C11702"
 			(at 190.5 320.04 0)
 			(hide yes)
 			(effects
@@ -14494,7 +14440,7 @@
 				)
 			)
 		)
-		(property "MPN" "0603WAF1001T5E"
+		(property "MPN" "0402WGF1001TCE"
 			(at 190.5 320.04 0)
 			(hide yes)
 			(effects
@@ -14503,7 +14449,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "UNI-ROYAL(Uniroyal Elec)"
+		(property "Manufacturer" "UNI ROYAL Uniroyal Elec"
 			(at 190.5 320.04 0)
 			(hide yes)
 			(effects
@@ -14902,258 +14848,6 @@
 			(project "hub-ch634x"
 				(path "/f24c7d49-c074-45ea-9088-9bfce71b7147/900c96c9-efc2-468a-aa02-db03481358d6"
 					(reference "#PWR041")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+5V")
-		(at 111.76 139.7 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "4908029d-460c-4b6f-b06a-d609cf0bd736")
-		(property "Reference" "#PWR042"
-			(at 111.76 143.51 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+5V"
-			(at 111.76 136.144 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 111.76 139.7 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 111.76 139.7 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 111.76 139.7 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(instances
-			(project "hub-ch634x"
-				(path "/f24c7d49-c074-45ea-9088-9bfce71b7147/900c96c9-efc2-468a-aa02-db03481358d6"
-					(reference "#PWR042")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+5V")
-		(at 396.24 139.7 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "ec54c552-0e39-4e2a-a8cb-2e963e439633")
-		(property "Reference" "#PWR043"
-			(at 396.24 143.51 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+5V"
-			(at 396.24 136.144 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 396.24 139.7 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 396.24 139.7 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 396.24 139.7 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(instances
-			(project "hub-ch634x"
-				(path "/f24c7d49-c074-45ea-9088-9bfce71b7147/900c96c9-efc2-468a-aa02-db03481358d6"
-					(reference "#PWR043")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+5V")
-		(at 538.48 139.7 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "16ecb194-981f-404b-bdc0-59a793468da4")
-		(property "Reference" "#PWR044"
-			(at 538.48 143.51 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+5V"
-			(at 538.48 136.144 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 538.48 139.7 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 538.48 139.7 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 538.48 139.7 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(instances
-			(project "hub-ch634x"
-				(path "/f24c7d49-c074-45ea-9088-9bfce71b7147/900c96c9-efc2-468a-aa02-db03481358d6"
-					(reference "#PWR044")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+5V")
-		(at 261.62 132.08 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "9af47e4e-2b60-4615-9b41-6dd9c30d7e70")
-		(property "Reference" "#PWR046"
-			(at 261.62 135.89 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+5V"
-			(at 261.62 128.524 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 261.62 132.08 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 261.62 132.08 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 261.62 132.08 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(instances
-			(project "hub-ch634x"
-				(path "/f24c7d49-c074-45ea-9088-9bfce71b7147/900c96c9-efc2-468a-aa02-db03481358d6"
-					(reference "#PWR046")
 					(unit 1)
 				)
 			)
@@ -17114,69 +16808,6 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 261.62 157.48 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "9e62f1bc-7935-46ba-8918-ef52e3118509")
-		(property "Reference" "#PWR082"
-			(at 261.62 163.83 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 261.62 161.29 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 261.62 157.48 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 261.62 157.48 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 261.62 157.48 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(instances
-			(project "hub-ch634x"
-				(path "/f24c7d49-c074-45ea-9088-9bfce71b7147/900c96c9-efc2-468a-aa02-db03481358d6"
-					(reference "#PWR082")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
 		(at 264.16 238.76 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -18178,6 +17809,350 @@
 			(project "hub-ch634x"
 				(path "/f24c7d49-c074-45ea-9088-9bfce71b7147/900c96c9-efc2-468a-aa02-db03481358d6"
 					(reference "#PWR0118")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Power_Protection:SP0502BAHT")
+		(at 251.46 144.78 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "8cc1641f-9b81-4a67-9229-b3b1c64cef81")
+		(property "Reference" "U11"
+			(at 257.175 142.24 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "H5VUT2U"
+			(at 257.175 144.145 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+			(at 251.46 144.78 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2401261525_hongjiacheng-H5VUT2U_C20615824.pdf"
+			(at 251.46 144.78 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Dual ESD protection, 5 V, 0.6 pF, SOT-23"
+			(at 251.46 144.78 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Class" "Preferred"
+			(at 251.46 144.78 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB PCBA" "Economic and Standard"
+			(at 251.46 144.78 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C20615824"
+			(at 251.46 144.78 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "H5VUT2U"
+			(at 251.46 144.78 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "hongjiacheng"
+			(at 251.46 144.78 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "hub-ch634x"
+				(path "/f24c7d49-c074-45ea-9088-9bfce71b7147/900c96c9-efc2-468a-aa02-db03481358d6"
+					(reference "U11")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Power_Protection:SP0502BAHT")
+		(at 271.78 144.78 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "4fbe4696-2df2-4a75-96a6-595acacfe55c")
+		(property "Reference" "U21"
+			(at 277.495 142.24 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "H5VUT2U"
+			(at 277.495 144.145 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+			(at 271.78 144.78 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2401261525_hongjiacheng-H5VUT2U_C20615824.pdf"
+			(at 271.78 144.78 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Dual ESD protection, 5 V, 0.6 pF, SOT-23"
+			(at 271.78 144.78 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Class" "Preferred"
+			(at 271.78 144.78 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB PCBA" "Economic and Standard"
+			(at 271.78 144.78 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C20615824"
+			(at 271.78 144.78 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "H5VUT2U"
+			(at 271.78 144.78 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "hongjiacheng"
+			(at 271.78 144.78 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "hub-ch634x"
+				(path "/f24c7d49-c074-45ea-9088-9bfce71b7147/900c96c9-efc2-468a-aa02-db03481358d6"
+					(reference "U21")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 251.46 149.86 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "76161c62-949e-47a4-851a-dde5cf3336d9")
+		(property "Reference" "#PWR042"
+			(at 251.46 156.21 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 251.46 153.67 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 251.46 149.86 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 251.46 149.86 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 251.46 149.86 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "hub-ch634x"
+				(path "/f24c7d49-c074-45ea-9088-9bfce71b7147/900c96c9-efc2-468a-aa02-db03481358d6"
+					(reference "#PWR042")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 271.78 149.86 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f399f319-e785-4f16-a3ba-07b39dd6e20d")
+		(property "Reference" "#PWR043"
+			(at 271.78 156.21 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 271.78 153.67 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 271.78 149.86 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 271.78 149.86 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 271.78 149.86 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "hub-ch634x"
+				(path "/f24c7d49-c074-45ea-9088-9bfce71b7147/900c96c9-efc2-468a-aa02-db03481358d6"
+					(reference "#PWR043")
 					(unit 1)
 				)
 			)
