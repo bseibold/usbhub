@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """3D-printable enclosure for the CH634X USB hub.
 
-Run: uv run --with build123d --with shapely --with numpy python enclosure.py [--check] [--assembly]
+Run: uv run --with build123d --with shapely --with numpy python enclosure.py [--check] [--assembly] [--web]
 
 Same construction as the openebus enclosures. Reads the board outline, the
 footprint positions and the 3D model sizes from ../hub-ch634x.kicad_pcb, so
@@ -11,6 +11,8 @@ small placement changes carry over. Writes into this folder:
   hub-ch634x-jack-base, -jack-lid    the same with the barrel jack J7 fitted
                                      (taller: the jack is 10.7 mm high)
   hub-ch634x[-jack]-assembly.step    --assembly: board, base and lid
+  web/*.glb, web/manifest.json       --web: for the viewer web/index.html
+                                     (needs npx: gltf-transform)
 The STEP files are in board coordinates: x as in KiCad, y = -y(KiCad),
 z = 0 at the board's top surface. --check lists every part that would collide.
 
@@ -535,6 +537,109 @@ def board_model(jack):
     return Pos(0, 0, -pcb.max.Z) * m
 
 
+# ------------------------------------------------------------------- web
+# The web viewer (web/index.html): one GLB per part, in glTF's frame (metres,
+# y up: x as in KiCad, y = z here, z = y(KiCad)), compressed with Draco by
+# gltf-transform; web/manifest.json names them and holds EXPLODE.
+WEB = HERE / "web"
+GLTF_TRANSFORM = ["npx", "--yes", "@gltf-transform/cli@4.5.1"]
+EXPLODE = {"base": 0.0, "pcb": 22.0, "lid": 44.0}      # exploded view: how far each part moves up (mm)
+
+
+def baked(shape, label, colour):
+    """A copy with its placement in the geometry: build123d's glTF export
+    turns the geometry to y up but not the placement."""
+    from build123d import Shape
+    from OCP.BRepBuilderAPI import BRepBuilderAPI_Transform
+    from OCP.TopLoc import TopLoc_Location
+    trsf = shape.wrapped.Location().Transformation()
+    out = Shape.cast(BRepBuilderAPI_Transform(shape.wrapped.Located(TopLoc_Location()), trsf, True).Shape())
+    out.label, out.color = label, colour
+    return out
+
+
+def leaves(shape):
+    """The parts of an assembly, with their placements combined."""
+    if not shape.children:
+        return [shape]
+    out = []
+    for ch in shape.children:
+        for leaf in leaves(ch):
+            moved = shape.location * leaf
+            moved.label, moved.color = leaf.label or shape.label, leaf.color or shape.color
+            out.append(moved)
+    return out
+
+
+def pbr(path, metal):
+    """Sets metalness and roughness in a GLB where a material has none
+    (build123d writes none, KiCad none for the parts; glTF then means: all
+    metal, which mirrors the viewer's white environment and looks white):
+    plastic, or metal where metal(rgb) says so (0..1, linear)."""
+    import json
+    import struct
+    data = path.read_bytes()
+    n = struct.unpack("<I", data[12:16])[0]
+    doc = json.loads(data[20:20 + n])
+    for m in doc.get("materials", []):
+        p = m.setdefault("pbrMetallicRoughness", {})
+        if "metallicFactor" in p:
+            continue
+        is_metal = metal(p.get("baseColorFactor", [1, 1, 1, 1])[:3])
+        p["metallicFactor"], p["roughnessFactor"] = (1.0, 0.45) if is_metal else (0.0, 0.6)
+        c = p.get("baseColorFactor", [1, 1, 1, 1])
+        if is_metal and max(c[:3]) - min(c[:3]) < 0.15 * max(c[:3]):
+            # the models' silver is nearly white: a darker metal (gold stays)
+            p["baseColorFactor"] = [x * 0.45 for x in c[:3]] + c[3:]
+    js = json.dumps(doc, separators=(",", ":")).encode()
+    js += b" " * (-len(js) % 4)
+    rest = data[20 + n:]
+    path.write_bytes(data[:8] + struct.pack("<I", 20 + len(js) + len(rest)) + struct.pack("<I", len(js))
+                     + data[16:20] + js + rest)
+
+
+def metallic(rgb):
+    """Silver (light grey, not white) and gold or brass (yellow, light,
+    not pure yellow)."""
+    import colorsys
+    h, s, v = colorsys.rgb_to_hsv(*(c ** (1 / 2.2) for c in rgb))   # as seen (sRGB)
+    return (s < 0.12 and 0.55 < v < 0.97) or (0.08 < h < 0.17 and 0.3 < s < 0.9 and v > 0.6)
+
+
+def web(base, lid, jack):
+    """Writes the GLB files of one variant."""
+    from build123d import export_gltf
+    WEB.mkdir(exist_ok=True)
+    suffix = "-jack" if jack else ""
+    with tempfile.TemporaryDirectory() as d:
+        raw = Path(d)
+        for name, part, colour in (("base", base, Color(0.22, 0.23, 0.25)), ("lid", lid, Color(0.6, 0.68, 0.72))):
+            export_gltf(Compound(children=[baked(part, name, colour)], label=name), str(raw / f"{name}.glb"),
+                        binary=True, linear_deflection=0.02, angular_deflection=0.2)
+            pbr(raw / f"{name}.glb", lambda rgb: False)
+        subprocess.run(["kicad-cli", "pcb", "export", "glb", "--user-origin", "0x0mm", "--subst-models",
+                        "--include-tracks", "--include-pads", "--include-zones", "--include-silkscreen",
+                        "--include-soldermask", *([] if jack else ["--no-dnp"]), "-f", "-o", str(raw / "pcb.glb"),
+                        str(PCB)], check=True, capture_output=True)
+        pbr(raw / "pcb.glb", metallic)
+        for name in ("base", "pcb", "lid"):
+            out = WEB / f"{name}{suffix}.glb"
+            subprocess.run(GLTF_TRANSFORM + ["optimize", str(raw / f"{name}.glb"), str(out), "--compress", "draco",
+                                             "--simplify", "false", "--texture-compress", "false"],
+                           check=True, capture_output=True)
+            print(f"  web/{out.name}: {out.stat().st_size / 1e6:.2f} MB")
+
+
+def web_manifest():
+    import json
+    (WEB / "manifest.json").write_text(json.dumps({
+        "variants": {v: {g: f"{g}{x}.glb" for g in EXPLODE} for v, x in (("plain", ""), ("jack", "-jack"))},
+        "explode": {g: d / 1000 for g, d in EXPLODE.items()},      # metres, along y
+        "shift": {"pcb": -PCB_T / 1000},                           # KiCad's GLB: board bottom at y = 0
+        "centre": [(bx0 + bx1) / 2000, 0.0, (by0 + by1) / 2000],
+    }, indent=1) + "\n")
+
+
 def job(jack, i, n):
     """One variant: slice 0 writes the files, every slice does 1/n of the check."""
     name = "hub-ch634x" + ("-jack" if jack else "")
@@ -548,6 +653,8 @@ def job(jack, i, n):
         export_stl(Rot(180, 0, 0) * lid, HERE / f"{name}-lid.stl", tolerance=0.01, angular_tolerance=0.2)
         a, b = base.bounding_box(), lid.bounding_box()
         print(f"{name}: outside {a.size.X:.1f} x {a.size.Y:.1f} x {b.max.Z - a.min.Z:.1f} mm")
+        if "--web" in sys.argv:
+            web(base, lid, jack)
         if "--assembly" in sys.argv:
             export_step(Compound(label=name, children=[base, lid, board_model(jack)]), HERE / f"{name}-assembly.step")
     return check(base, lid, jack, i, n) if "--check" in sys.argv else 0
@@ -562,6 +669,8 @@ def main():
     ps = [subprocess.Popen([sys.executable, __file__, *sys.argv[1:], "--job", str(j), str(i), str(n)])
           for j in (0, 1) for i in range(n)]
     bad = [p.wait() for p in ps]
+    if "--web" in sys.argv:
+        web_manifest()
     if "--check" in sys.argv:
         print("check: " + ("PROBLEMS, see above" if any(bad) else "no collisions"))
     sys.exit(1 if any(bad) else 0)

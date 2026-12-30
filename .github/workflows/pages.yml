@@ -1,0 +1,37 @@
+# The 3D viewer on GitHub Pages. Needs Settings > Pages > Source: GitHub Actions.
+name: Pages
+
+on:
+  push:
+    branches: [main]
+    paths: [hub-ch634x/enclosure/web/**, tools/build_site.sh, .github/workflows/pages.yml]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-24.04
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v7
+      - name: Site
+        run: |
+          mkdir three && npm pack three@0.187.0 --silent --pack-destination three
+          tar xzf three/three-0.187.0.tgz -C three
+          tools/build_site.sh site three/package
+      - uses: actions/configure-pages@v6
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: site
+      - id: deploy
+        uses: actions/deploy-pages@v5

@@ -4,28 +4,66 @@ USB 3 hubs whose ports can be switched on and off individually from the PC,
 for use with [uhubctl](https://github.com/mvp/uhubctl). KiCad 10 projects,
 designed for assembly at JLCPCB, with basic and preferred parts where possible.
 
-**Status: nothing here has been built or tested yet.**
+**[Look at the CH634X hub and its enclosure in 3D](https://bseibold.github.io/usbhub/)**
+
+**Status: nothing here has been built or tested yet.** uhubctl may need changes
+to support these hub chips.
+
+There are two variants: a simple one, and one with USB Power Delivery.
 
 | | `hub-ch634x/` | `hub-tusb8041/` |
 |---|---|---|
 | Hub chip | WCH CH634X | TI TUSB8041I |
-| Ports | 3 × USB-A, 1 × USB-C (5 V) | 2 × USB-A, 2 × USB-C with USB PD |
-| PC connection | USB-C | USB-C |
-| Extra supply | 5 V over USB-C, or a barrel jack (not fitted) | USB PD, or a barrel jack (not fitted) |
-| Controller | none | STM32G071 for USB PD (no firmware yet) |
+| Ports | 3 × USB-A, 1 × USB-C | 2 × USB-A, 2 × USB-C |
+| USB PD on the ports | no, 5 V only | yes, up to 20 V / 3 A per USB-C port |
+| Supply | PC, or 5 V over a second USB-C connector | PC, or USB PD charger up to 28 V / 5 A |
+| Microcontroller | none | STM32G071 (no firmware yet) |
 | Schematic | done | done |
 | Board | routed, 4 layers, 1.2 mm (JLC04121H-7628) | not laid out |
 
-uhubctl may need changes to support these hub chips.
+Both connect to the PC over USB-C and have ESD protection on all ports, a
+status LED, one LED per port and red LEDs for faults.
+
+### CH634X: the simple one
+
+- Every port has its own power switch with current limit: about 1.1 A for
+  USB-A, about 2 A for USB-C
+- 5 V from the charger input is used when present, otherwise from the PC. The
+  input takes up to 3 A for all ports together and has no USB PD: it only
+  accepts 5 V, and switches off at higher voltages
+- A barrel jack can be fitted instead of the USB-C charger input (5 V, centre
+  positive)
+- Works without firmware
+- 3D-printable [enclosure](hub-ch634x/enclosure/)
+
+### TUSB8041I: with USB Power Delivery
+
+- **PD output:** each USB-C port has its own converter, adjustable from 3.6 to
+  23 V. Meant for fixed voltages up to 20 V, PPS and AVS at up to 3 A per
+  port, as far as the charger's power allows
+- **PD input:** takes 20 V or 28 V from a USB PD charger; a boost converter
+  makes full 20 V output possible from a 20 V charger. A barrel jack (up to 24 V) can
+  be fitted instead
+- **Without a charger** the hub runs from the PC's 5 V, and the USB-C ports
+  supply 5 V
+- **USB-A ports** are limited to about 1.1 A and work without firmware
+- **The USB-C ports need firmware** on the STM32G071, which negotiates PD on
+  both ports. It is not written yet; until then, these ports stay off
+- The microcontroller has its own USB-C connector for configuration and
+  firmware updates (CH340X), independent of the hub
+- The boost converter can be bypassed or left out
+
+## Files
 
 - `lib/`: symbols, footprints and 3D models used by both projects
-- `hub-ch634x/enclosure/`: 3D-printable case, with or without the barrel jack.
-  STL and STEP files are included. To regenerate them after a board change
-  (needs [uv](https://docs.astral.sh/uv/) and `kicad-cli`):
+- `hub-ch634x/enclosure/`: case with or without the barrel jack, as STL and STEP
+  files. To regenerate them after a board change (needs
+  [uv](https://docs.astral.sh/uv/) and `kicad-cli`; `--web` also updates the 3D
+  view and needs `npx`):
 
   ```
   cd hub-ch634x/enclosure
-  uv run --with build123d --with shapely --with numpy python enclosure.py --check
+  uv run --with build123d --with shapely --with numpy python enclosure.py --check --web
   ```
 
 ## License

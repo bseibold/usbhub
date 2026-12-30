@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>USB hub with per-port power switching (3D view)</title>
+<meta name="description" content="3D view of an open hardware USB 3 hub with individually switchable ports and its 3D-printable enclosure.">
+<link rel="icon" href="data:,">
+<!-- three.js is served from this site (tools/build_site.sh, the npm package three), no CDN -->
+<script type="importmap">
+{ "imports": { "three": "./three/three.module.js", "three/addons/": "./three/addons/" } }
+</script>
+<style>
+  :root {
+    --bg: #f4f6f8; --surface: #ffffff; --surface-2: #eef1f4; --text: #17202a;
+    --text-muted: #4d5b69; --border: #d3dae1; --accent: #0b6bcb; --accent-text: #ffffff;
+    --focus: #0b6bcb; --radius: 10px; color-scheme: light;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #11161b; --surface: #1a2128; --surface-2: #232c35; --text: #e8edf2;
+      --text-muted: #a5b2bf; --border: #35414d; --accent: #5aa6f5; --accent-text: #0a1520;
+      --focus: #8fc2fa; color-scheme: dark;
+    }
+  }
+  *, *::before, *::after { box-sizing: border-box; }
+  html, body { height: 100%; }
+  body { margin: 0; background: var(--bg); color: var(--text); display: flex; flex-direction: column;
+    font: 16px/1.45 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  a { color: var(--accent); }
+  :focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; border-radius: 4px; }
+  .top { background: var(--surface); border-bottom: 1px solid var(--border); }
+  .inner { max-width: 1100px; margin: 0 auto; padding: 8px 16px; display: flex; flex-wrap: wrap;
+    align-items: center; gap: 6px 20px; }
+  .inner h1 { font-size: 1.15rem; margin: 0; }
+  .inner a { margin-left: auto; font-weight: 600; }
+  button { font: inherit; font-weight: 600; cursor: pointer; padding: 4px 12px; border-radius: 6px;
+    border: 1px solid var(--border); background: var(--surface-2); color: var(--text); }
+  button:hover { border-color: var(--accent); }
+  button[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: var(--accent-text); }
+  .stage { position: relative; flex: 1; min-height: 360px; }
+  canvas { display: block; width: 100%; height: 100%; touch-action: none; }
+  .panel { position: absolute; top: 12px; left: 12px; width: min(280px, calc(100% - 24px));
+    background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius);
+    padding: 12px 14px; display: grid; gap: 10px; font-size: 0.92rem; }
+  .row { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+  .label { color: var(--text-muted); font-size: 0.85rem; }
+  input[type="range"] { width: 100%; accent-color: var(--accent); }
+  .parts label { display: inline-flex; gap: 4px; align-items: center; margin-right: 10px; }
+  .status:empty { display: none; }
+  .status { color: var(--text-muted); font-size: 0.85rem; }
+  .panel { max-height: calc(100% - 24px); overflow-y: auto; }
+  .hint { position: absolute; bottom: 10px; right: 12px; color: var(--text-muted); font-size: 0.8rem; }
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="inner">
+    <h1>USB hub with per-port power switching</h1>
+    <a href="https://github.com/bseibold/usbhub">GitHub</a>
+  </div>
+</header>
+<div class="stage" id="stage">
+  <canvas id="view" role="img" aria-label="3D model of the hub: base, board and lid"></canvas>
+  <div class="panel">
+    <div class="row" role="group" aria-label="Barrel jack">
+      <span class="label">Barrel jack</span>
+      <button type="button" data-variant="plain" aria-pressed="true">without</button>
+      <button type="button" data-variant="jack" aria-pressed="false">with</button>
+    </div>
+    <label>
+      <span class="label">Exploded view</span>
+      <input type="range" id="explode" min="0" max="1" step="0.01" value="1">
+    </label>
+    <div class="parts" id="parts">
+      <label><input type="checkbox" data-group="lid" checked>lid</label>
+      <label><input type="checkbox" data-group="pcb" checked>board</label>
+      <label><input type="checkbox" data-group="base" checked>base</label>
+    </div>
+    <div class="status" id="status" aria-live="polite">Loading …</div>
+  </div>
+  <div class="hint">Drag to turn, scroll to zoom, right-drag to move</div>
+</div>
+<script type="module" src="viewer.js"></script>
+</body>
+</html>

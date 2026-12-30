@@ -1,0 +1,27 @@
+{
+ "variants": {
+  "plain": {
+   "base": "base.glb",
+   "pcb": "pcb.glb",
+   "lid": "lid.glb"
+  },
+  "jack": {
+   "base": "base-jack.glb",
+   "pcb": "pcb-jack.glb",
+   "lid": "lid-jack.glb"
+  }
+ },
+ "explode": {
+  "base": 0.0,
+  "pcb": 0.022,
+  "lid": 0.044
+ },
+ "shift": {
+  "pcb": -0.0011412
+ },
+ "centre": [
+  0.14549999999999963,
+  0.0,
+  0.1025
+ ]
+}
