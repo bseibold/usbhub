@@ -33,8 +33,12 @@ status LED, one LED per port and red LEDs for faults.
 - Every port has its own power switch with current limit: about 1.1 A for
   USB-A, about 2 A for USB-C
 - 5 V from the charger input is used when present, otherwise from the PC. The
-  input takes up to 3 A for all ports together and has no USB PD: it only
-  accepts 5 V, and switches off at higher voltages
+  input is designed for 3 A in total, the hub chip included, and has no USB PD:
+  it only accepts 5 V, and switches off at higher voltages. Use a 5 V / 3 A
+  supply: the hub neither reads the current rating of the supply nor limits the
+  total current
+- When the charger is unplugged, the enabled ports keep running from the PC,
+  which then has to supply the whole load
 - A barrel jack can be fitted instead of the USB-C charger input (5 V, centre
   positive)
 - Works without firmware

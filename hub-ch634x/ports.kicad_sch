@@ -9674,7 +9674,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8756352776610172928"
+		(property "Datasheet" "https://jlcpcb.com/partdetail/C22355752"
 			(at 182.88 182.88 0)
 			(hide yes)
 			(effects
@@ -9692,7 +9692,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C456013"
+		(property "LCSC" "C22355752"
 			(at 182.88 182.88 0)
 			(hide yes)
 			(effects
@@ -9701,7 +9701,7 @@
 				)
 			)
 		)
-		(property "MPN" "TYPE-C 24P QCHT"
+		(property "MPN" "MC-313G"
 			(at 182.88 182.88 0)
 			(hide yes)
 			(effects
@@ -9710,7 +9710,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "SHOU HAN"
+		(property "Manufacturer" "SOFNG"
 			(at 182.88 182.88 0)
 			(hide yes)
 			(effects

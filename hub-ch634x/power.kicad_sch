@@ -4169,6 +4169,12 @@
 		(diameter 0)
 		(uuid "1bec55e1-2751-4b11-9fbb-19036f9b8c08")
 	)
+	(junction
+		(at 96.52 181.61)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "7141c1cf-b6a2-4e2c-ae02-419530d362b6")
+	)
 	(no_connect
 		(at 66.04 104.14)
 		(uuid "de4f9ef4-997f-40c6-a442-db23a6321799")
@@ -4473,6 +4479,36 @@
 		)
 		(uuid "3840ae4d-945b-408b-a36b-50ffb91eca21")
 	)
+	(wire
+		(pts
+			(xy 104.14 170.18) (xy 104.14 171.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ae902706-1f0a-42ac-b3aa-bbff9922081b")
+	)
+	(wire
+		(pts
+			(xy 104.14 179.07) (xy 104.14 181.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a4e11b4d-3e76-43d5-bbe9-46006b5f1389")
+	)
+	(wire
+		(pts
+			(xy 96.52 181.61) (xy 104.14 181.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3a6d7fed-0d8d-4ac5-8dc2-1c87577a6e0a")
+	)
 	(text "J2: 5 V charger input. ETA7014 switches off above about 5.5 V (1.26 V x (R7+R8)/R8)."
 		(at 40.64 71.12 0)
 		(effects
@@ -4504,7 +4540,7 @@
 		)
 		(uuid "75856e1f-04d1-4249-ad4a-3aba38d427db")
 	)
-	(text "PLACEMENT: C24, C25: directly at U6 pins 3 and 6 (inputs).   C28: directly at U6 pin 2 (output).\nC24 serves both U5 and U6, so place U5 and U6 next to each other.\nC26, C52-C54 (then C55, C56): right behind U6, on the way to the port switches. All paths here carry up to 3 A: copper areas, not traces.\nR9, R10: at U6 pin 4."
+	(text "PLACEMENT: C24, C25: directly at U6 pins 3 and 6 (inputs).   C28: directly at U6 pin 2 (output).\nC24 serves both U5 and U6, so place U5 and U6 next to each other.\nC26, C52-C54 (then C55, C56): right behind U6, on the way to the port switches. All paths here carry up to 3 A: copper areas, not traces.\nR9, R10: at U6 pin 4.\nR32, C58: damp the ringing when a live PC cable is plugged in (U6: 6 V maximum). Between J1 and U6, on PC_VBUS."
 		(at 40.6 196 0)
 		(effects
 			(font
@@ -4795,6 +4831,16 @@
 		)
 		(uuid "7f8acfbe-e475-4173-b7f9-b366e81d8168")
 	)
+	(label "PC_DAMP"
+		(at 104.14 170.18 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "cba541eb-1931-4be5-bea0-b7ed6885ef61")
+	)
 	(global_label "PC_VBUS"
 		(shape bidirectional)
 		(at 198.12 228.6 270)
@@ -4827,6 +4873,17 @@
 			(justify right)
 		)
 		(uuid "62023ce6-fc88-4fac-82d0-fc457e84ad95")
+	)
+	(global_label "PC_VBUS"
+		(shape input)
+		(at 104.14 162.56 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "0c00e4ad-7a69-4d45-9d0a-7301e35ca942")
 	)
 	(symbol
 		(lib_id "Connector:USB_C_Receptacle")
@@ -4863,7 +4920,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8756352776610172928"
+		(property "Datasheet" "https://jlcpcb.com/partdetail/C22355752"
 			(at 50.8 111.76 0)
 			(hide yes)
 			(effects
@@ -4881,7 +4938,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C456013"
+		(property "LCSC" "C22355752"
 			(at 50.8 111.76 0)
 			(hide yes)
 			(effects
@@ -4890,7 +4947,7 @@
 				)
 			)
 		)
-		(property "MPN" "TYPE-C 24P QCHT"
+		(property "MPN" "MC-313G"
 			(at 50.8 111.76 0)
 			(hide yes)
 			(effects
@@ -4899,7 +4956,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "SHOU HAN"
+		(property "Manufacturer" "SOFNG"
 			(at 50.8 111.76 0)
 			(hide yes)
 			(effects
@@ -5167,7 +5224,7 @@
 				)
 			)
 		)
-		(property "Value" "SMAJ12A"
+		(property "Value" "SMAJ20A"
 			(at 121.92 106.68 0)
 			(effects
 				(font
@@ -5184,7 +5241,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2312041002_hongjiacheng-SMAJ12A_C19077531.pdf"
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8786200112950898688"
 			(at 124.46 106.68 0)
 			(hide yes)
 			(effects
@@ -5202,7 +5259,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C19077531"
+		(property "LCSC" "C41376408"
 			(at 124.46 106.68 0)
 			(hide yes)
 			(effects
@@ -5211,7 +5268,7 @@
 				)
 			)
 		)
-		(property "MPN" "SMAJ12A"
+		(property "MPN" "SMAJ20A"
 			(at 124.46 106.68 0)
 			(hide yes)
 			(effects
@@ -6030,7 +6087,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "TPS2116DRL"
+		(property "Value" "TPS2117DRL"
 			(at 140.208 184.15 0)
 			(effects
 				(font
@@ -6048,7 +6105,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tps2116.pdf"
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tps2117.pdf"
 			(at 139.7 175.26 0)
 			(hide yes)
 			(effects
@@ -6057,7 +6114,7 @@
 				)
 			)
 		)
-		(property "Description" "2 Channnels Power Mux with Manual and Priority Switchover, 1.6-5.5V Input Voltage, 2.5A Output Current, Ron 40 mOhm, SOT-583-8"
+		(property "Description" "2 channel power mux with manual and priority switchover, 1.6-5.5V input voltage, 4A output current, Ron 20 mOhm, SOT-583-8 (same pinout as TPS2116)"
 			(at 139.7 175.26 0)
 			(hide yes)
 			(effects
@@ -6066,7 +6123,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C3235557"
+		(property "LCSC" "C22399676"
 			(at 139.7 175.26 0)
 			(hide yes)
 			(effects
@@ -6075,7 +6132,7 @@
 				)
 			)
 		)
-		(property "MPN" "TPS2116DRLR"
+		(property "MPN" "TPS2117DRLR"
 			(at 139.7 175.26 0)
 			(hide yes)
 			(effects
@@ -8631,15 +8688,6 @@
 				)
 			)
 		)
-		(instances
-			(project "hub-ch634x"
-				(path "/f24c7d49-c074-45ea-9088-9bfce71b7147/45310391-e693-4ff7-9135-6d4e43b46986"
-					(reference "C57")
-					(unit 1)
-				)
-			)
-		)
-	
 		(property "JLCPCB Class" "Basic"
 			(at 167.64 106.68 0)
 			(hide yes)
@@ -8684,7 +8732,16 @@
 					(size 1.27 1.27)
 				)
 			)
-		))
+		)
+		(instances
+			(project "hub-ch634x"
+				(path "/f24c7d49-c074-45ea-9088-9bfce71b7147/45310391-e693-4ff7-9135-6d4e43b46986"
+					(reference "C57")
+					(unit 1)
+				)
+			)
+		)
+	)
 	(symbol
 		(lib_id "Device:R")
 		(at 195.58 106.68 0)
@@ -8738,15 +8795,6 @@
 				)
 			)
 		)
-		(instances
-			(project "hub-ch634x"
-				(path "/f24c7d49-c074-45ea-9088-9bfce71b7147/45310391-e693-4ff7-9135-6d4e43b46986"
-					(reference "R31")
-					(unit 1)
-				)
-			)
-		)
-	
 		(property "JLCPCB Class" "Basic"
 			(at 195.58 106.68 0)
 			(hide yes)
@@ -8791,7 +8839,16 @@
 					(size 1.27 1.27)
 				)
 			)
-		))
+		)
+		(instances
+			(project "hub-ch634x"
+				(path "/f24c7d49-c074-45ea-9088-9bfce71b7147/45310391-e693-4ff7-9135-6d4e43b46986"
+					(reference "R31")
+					(unit 1)
+				)
+			)
+		)
+	)
 	(symbol
 		(lib_id "power:GND")
 		(at 233.68 104.14 90)
@@ -8850,6 +8907,222 @@
 			(project "hub-ch634x"
 				(path "/f24c7d49-c074-45ea-9088-9bfce71b7147/45310391-e693-4ff7-9135-6d4e43b46986"
 					(reference "#PWR029")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 104.14 166.37 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "c838a6c2-370e-4484-8257-94bbe70928f9")
+		(property "Reference" "R32"
+			(at 106.172 166.37 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "1"
+			(at 104.14 166.37 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+			(at 104.14 166.37 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8579706684228489216"
+			(at 104.14 166.37 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 104.14 166.37 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25271"
+			(at 104.14 166.37 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0805W8F100KT5E"
+			(at 104.14 166.37 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI ROYAL Uniroyal Elec"
+			(at 104.14 166.37 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Class" "Basic"
+			(at 104.14 166.37 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB PCBA" "Economic and Standard"
+			(at 104.14 166.37 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "hub-ch634x"
+				(path "/f24c7d49-c074-45ea-9088-9bfce71b7147/45310391-e693-4ff7-9135-6d4e43b46986"
+					(reference "R32")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 104.14 175.26 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "1b2c4fd4-a417-4741-ac98-4c76ca7d9c69")
+		(property "Reference" "C58"
+			(at 104.775 172.72 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "4.7uF"
+			(at 104.775 177.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+			(at 104.14 175.26 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8556213325555400704"
+			(at 104.14 175.26 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 104.14 175.26 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C1779"
+			(at 104.14 175.26 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL21A475KAQNNNE"
+			(at 104.14 175.26 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 104.14 175.26 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Class" "Basic"
+			(at 104.14 175.26 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB PCBA" "Economic and Standard"
+			(at 104.14 175.26 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "hub-ch634x"
+				(path "/f24c7d49-c074-45ea-9088-9bfce71b7147/45310391-e693-4ff7-9135-6d4e43b46986"
+					(reference "C58")
 					(unit 1)
 				)
 			)
