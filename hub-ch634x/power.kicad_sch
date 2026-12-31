@@ -4473,7 +4473,7 @@
 		)
 		(uuid "3840ae4d-945b-408b-a36b-50ffb91eca21")
 	)
-	(text "J2: 5 V charger input. ETA7014 switches off above about 5.6 V (1.26 V x (R7+R8)/R8)."
+	(text "J2: 5 V charger input. ETA7014 switches off above about 5.5 V (1.26 V x (R7+R8)/R8)."
 		(at 40.64 71.12 0)
 		(effects
 			(font
@@ -5383,7 +5383,7 @@
 				)
 			)
 		)
-		(property "Value" "75k"
+		(property "Value" "51k"
 			(at 152.4 106.68 90)
 			(effects
 				(font
@@ -5400,7 +5400,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8579706063584878592"
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8568525518196965376"
 			(at 152.4 106.68 0)
 			(hide yes)
 			(effects
@@ -5418,7 +5418,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25798"
+		(property "LCSC" "C25794"
 			(at 152.4 106.68 0)
 			(hide yes)
 			(effects
@@ -5427,7 +5427,7 @@
 				)
 			)
 		)
-		(property "MPN" "0402WGF7502TCE"
+		(property "MPN" "0402WGF5102TCE"
 			(at 152.4 106.68 0)
 			(hide yes)
 			(effects
@@ -5445,7 +5445,7 @@
 				)
 			)
 		)
-		(property "JLCPCB Class" "Preferred"
+		(property "JLCPCB Class" "Basic"
 			(at 152.4 106.68 0)
 			(hide yes)
 			(effects
@@ -5490,7 +5490,7 @@
 				)
 			)
 		)
-		(property "Value" "22k"
+		(property "Value" "15k"
 			(at 182.88 106.68 90)
 			(effects
 				(font
@@ -5507,7 +5507,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8579705997331927040"
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8579705971410853888"
 			(at 182.88 106.68 0)
 			(hide yes)
 			(effects
@@ -5525,7 +5525,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25768"
+		(property "LCSC" "C25756"
 			(at 182.88 106.68 0)
 			(hide yes)
 			(effects
@@ -5534,7 +5534,7 @@
 				)
 			)
 		)
-		(property "MPN" "0402WGF2202TCE"
+		(property "MPN" "0402WGF1502TCE"
 			(at 182.88 106.68 0)
 			(hide yes)
 			(effects

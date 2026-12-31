@@ -381,7 +381,7 @@
 				)
 			)
 		)
-		(property "Value" "56k"
+		(property "Value" "51k"
 			(at 0 1.17 0)
 			(layer "F.Fab")
 			(uuid "df13c38e-03ba-484f-ab5f-cb2a03774a5e")
@@ -392,7 +392,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8579705929912410112"
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8568525518196965376"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -426,7 +426,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25796"
+		(property "LCSC" "C25794"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -439,7 +439,7 @@
 				)
 			)
 		)
-		(property "MPN" "0402WGF5602TCE"
+		(property "MPN" "0402WGF5102TCE"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -465,7 +465,7 @@
 				)
 			)
 		)
-		(property "JLCPCB Class" "Preferred"
+		(property "JLCPCB Class" "Basic"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -3135,7 +3135,7 @@
 				)
 			)
 		)
-		(property "Value" "56k"
+		(property "Value" "51k"
 			(at 0 1.17 0)
 			(layer "F.Fab")
 			(uuid "500f5625-efe1-4129-9346-d19140882996")
@@ -3146,7 +3146,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8579705929912410112"
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8568525518196965376"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -3180,7 +3180,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25796"
+		(property "LCSC" "C25794"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -3193,7 +3193,7 @@
 				)
 			)
 		)
-		(property "MPN" "0402WGF5602TCE"
+		(property "MPN" "0402WGF5102TCE"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -3219,7 +3219,7 @@
 				)
 			)
 		)
-		(property "JLCPCB Class" "Preferred"
+		(property "JLCPCB Class" "Basic"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -6482,7 +6482,7 @@
 				)
 			)
 		)
-		(property "Value" "22k"
+		(property "Value" "15k"
 			(at 0 1.17 180)
 			(layer "F.Fab")
 			(uuid "87b229cd-b250-44b0-9f4e-7c83f3799bb1")
@@ -6493,7 +6493,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8579705997331927040"
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8579705971410853888"
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -6527,7 +6527,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25768"
+		(property "LCSC" "C25756"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -6540,7 +6540,7 @@
 				)
 			)
 		)
-		(property "MPN" "0402WGF2202TCE"
+		(property "MPN" "0402WGF1502TCE"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -12343,7 +12343,7 @@
 				)
 			)
 		)
-		(property "Value" "56k"
+		(property "Value" "51k"
 			(at 0 1.17 270)
 			(layer "F.Fab")
 			(uuid "22881f64-411d-4cd9-bf60-35f391eb1c32")
@@ -12354,7 +12354,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8579705929912410112"
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8568525518196965376"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -12388,7 +12388,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25796"
+		(property "LCSC" "C25794"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -12401,7 +12401,7 @@
 				)
 			)
 		)
-		(property "MPN" "0402WGF5602TCE"
+		(property "MPN" "0402WGF5102TCE"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -12427,7 +12427,7 @@
 				)
 			)
 		)
-		(property "JLCPCB Class" "Preferred"
+		(property "JLCPCB Class" "Basic"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -12558,7 +12558,7 @@
 				)
 			)
 		)
-		(property "Value" "75k"
+		(property "Value" "51k"
 			(at 0 1.17 180)
 			(layer "F.Fab")
 			(uuid "0515646e-8304-4a65-be20-12f0dec57d50")
@@ -12569,7 +12569,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8579706063584878592"
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8568525518196965376"
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -12603,7 +12603,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25798"
+		(property "LCSC" "C25794"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -12616,7 +12616,7 @@
 				)
 			)
 		)
-		(property "MPN" "0402WGF7502TCE"
+		(property "MPN" "0402WGF5102TCE"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -12642,7 +12642,7 @@
 				)
 			)
 		)
-		(property "JLCPCB Class" "Preferred"
+		(property "JLCPCB Class" "Basic"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -25556,7 +25556,7 @@
 			)
 		)
 		(property "Value" "SMAJ12A"
-			(at 0 2.6 -90)
+			(at 0 2.6 270)
 			(layer "F.Fab")
 			(uuid "fedf7b45-db1e-4f5b-b017-09a5586df211")
 			(effects
@@ -25567,7 +25567,7 @@
 			)
 		)
 		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2312041002_hongjiacheng-SMAJ12A_C19077531.pdf"
-			(at 0 0 -90)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -25580,7 +25580,7 @@
 			)
 		)
 		(property "Description" "Zener diode"
-			(at 0 0 -90)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -25593,7 +25593,7 @@
 			)
 		)
 		(property "LCSC" "C19077531"
-			(at 0 0 -90)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -25606,7 +25606,7 @@
 			)
 		)
 		(property "MPN" "SMAJ12A"
-			(at 0 0 -90)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -25619,7 +25619,7 @@
 			)
 		)
 		(property "Manufacturer" "hongjiacheng"
-			(at 0 0 -90)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -25632,7 +25632,7 @@
 			)
 		)
 		(property "JLCPCB Class" "Preferred"
-			(at 0 0 -90)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -25645,7 +25645,7 @@
 			)
 		)
 		(property "JLCPCB PCBA" "Economic and Standard"
-			(at 0 0 -90)
+			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -25834,7 +25834,7 @@
 			(uuid "4364cfde-b4b1-4dfa-b58e-32cdb94a0293")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 -2.5 -90)
+			(at 0 -2.5 270)
 			(layer "F.Fab")
 			(uuid "d320884a-6a6f-4591-b34b-3e8e9edce9e5")
 			(effects
