@@ -563,8 +563,12 @@ def baked(shape, label, colour):
     """A copy with its placement in the geometry: build123d's glTF export
     turns the geometry to y up but not the placement."""
     from build123d import Shape
-    from OCP.BRepBuilderAPI import BRepBuilderAPI_Transform
-    from OCP.TopLoc import TopLoc_Location
+    try:        # build123d 0.15 and later
+        from nanocct.BRepBuilderAPI import BRepBuilderAPI_Transform
+        from nanocct.TopLoc import TopLoc_Location
+    except ImportError:
+        from OCP.BRepBuilderAPI import BRepBuilderAPI_Transform
+        from OCP.TopLoc import TopLoc_Location
     trsf = shape.wrapped.Location().Transformation()
     out = Shape.cast(BRepBuilderAPI_Transform(shape.wrapped.Located(TopLoc_Location()), trsf, True).Shape())
     out.label, out.color = label, colour

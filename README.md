@@ -6,8 +6,8 @@ designed for assembly at JLCPCB, with basic and preferred parts where possible.
 
 **[Look at the CH634X hub and its enclosure in 3D](https://bseibold.github.io/usbhub/)**
 
-**Status: nothing here has been built or tested yet.** uhubctl may need changes
-to support these hub chips.
+**Status: nothing here has been built or tested yet, and nothing is certified.**
+This is a hobby project. uhubctl may need changes to support these hub chips.
 
 The schematics, component placement, routing and enclosure were done by
 [Claude](https://claude.com/claude-code), Anthropic's AI model. Bernhard Seibold
@@ -43,6 +43,8 @@ status LED, one LED per port and red LEDs for faults.
   positive)
 - Works without firmware
 - 3D-printable [enclosure](hub-ch634x/enclosure/)
+- [Design decisions, known limits and what to measure first](hub-ch634x/DESIGN.md)
+- Eject storage devices before switching their port off
 
 ### TUSB8041I: with USB Power Delivery
 
