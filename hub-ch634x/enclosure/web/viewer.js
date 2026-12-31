@@ -88,8 +88,8 @@ function object(name, file) {
   if (!objects[file]) {
     objects[file] = load(file).then((o) => {
       o.userData.file = file;
-      // the lid is made of transparent resin
-      if (name === "lid") o.traverse((m) => { if (m.isMesh) Object.assign(m.material, { transparent: true, opacity: 0.6 }); });
+      // the light pipes are made of transparent resin
+      if (name === "pipes") o.traverse((m) => { if (m.isMesh) Object.assign(m.material, { transparent: true, opacity: 0.6 }); });
       group(name).add(o);
       return o;
     });

@@ -11,14 +11,17 @@ small placement changes carry over. Writes into this folder:
   hub-ch634x-jack-base, -jack-lid    the same with the barrel jack J7 instead of
                                      the USB-C charger input J2
                                      (taller: the jack is 10.7 mm high)
-  hub-ch634x[-jack]-assembly.step    --assembly: board, base and lid
+  hub-ch634x[-jack]-pipes.step / .stl  light pipes for the LEDs, on a strip
+  hub-ch634x[-jack]-assembly.step    --assembly: board, base, lid, light pipes
   web/*.glb, web/manifest.json       --web: for the viewer web/index.html
                                      (needs npx: gltf-transform)
 The STEP files are in board coordinates: x as in KiCad, y = -y(KiCad),
 z = 0 at the board's top surface. --check lists every part that would collide.
 
-Made for JLC3DP: base in PA12-HP nylon (MJF), lid in transparent resin (SLA,
-8001); gaps, walls and engraving follow their design guideline for these.
+Made for JLC3DP: base and lid in PA12-HP nylon (MJF), which stays firm at the
+temperatures of a fully loaded hub, light pipes in transparent resin (SLA,
+8001), which would not, but carry no load; gaps, walls and engraving follow
+their design guideline for these.
 
 Four M3 x 10 screws from below hold everything: through the base, the holes in
 the board and into M3 threaded inserts in the lid's posts. The inserts sit at
@@ -30,8 +33,11 @@ slides over it. Recesses in the walls take the plugs' overmoulds. Four
 recesses in the floor for 8 mm stick-on feet. Closed on top and below; VENTS
 adds slots above and below the hub chip.
 Lid: its posts hold the board down, and pads above the USB-A shells, which are far
-from the screws. Solid pillars above the LEDs guide their light to
-the top. Engraved: the hub's port numbers.
+from the screws. Engraved: the hub's port numbers.
+Light pipes: one round pin per LED, pushed into the lid from below. A collar
+in a pocket of the lid stops it on its way out, the LED on its way back in; a
+drop of clear glue keeps it straight. Printed on a strip with spares (single
+pins are smaller than JLC3DP accepts): cut them off, trim the stubs.
 """
 
 import math
@@ -43,7 +49,7 @@ from pathlib import Path
 from build123d import (Box, Color, Compound, Cylinder, FontStyle, Polygon, Pos, Rot, Text, export_step,
                        export_stl, extrude, import_step, Plane)
 from shapely.geometry import Point, Polygon as SPoly, box as sbox
-from shapely.ops import unary_union
+from shapely.ops import nearest_points, unary_union
 
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
@@ -77,9 +83,15 @@ PILOT = 4.0        # for M3 inserts, up to 6 mm long; 2.6: thread cut into the p
 PILOT_TOP = 8.6    # end of the hole in the posts
 LID_GAP = 0.3      # the lid stands on its posts; its walls stop this far above the base
 FEET_D, FEET_DEPTH = 8.4, 0.5
-ENGRAVE = 0.4      # depth (JLC3DP recommends 0.8); lines about 0.8 wide (bold, 6 or larger)
+ENGRAVE = 0.8      # depth (JLC3DP's minimum); lines about 0.8 wide (bold, 6 or larger)
 FONT = "DejaVu Sans"
-GUIDE_GAP = 0.4    # LED to its light guide
+# light pipes
+PIPE_D, PIPE_HOLE = 2.2, 2.7       # pin, and its hole in the lid
+COLLAR_D, COLLAR_H = 4.0, 0.8
+POCKET_D, POCKET_H = 4.6, 1.0      # for the collar, in the lid's underside
+PIPE_GAP = 0.4     # LED to its light pipe
+PIPE_WALL = 0.5    # light pipe to the walls
+PIPE_SPARES = 2
 PLAY = 0.4         # around the connectors
 THIN = 1.2         # thinner remains of the walls next to the openings are removed
 VENTS = False      # slots above and below the hub chip
@@ -362,15 +374,35 @@ def make_base(jack):
 
 
 # -------------------------------------------------------------------- lid
-def cells():
-    """Outlines of the light guides, a bit larger than the LEDs."""
-    out = []
-    leds = [b for b in boxes() if b[0].startswith("LED_")]
-    for ref in LEDS:
-        x, y = at(ref)
-        _, x0, y0, x1, y1, _, _ = next(b for b in leds if b[1] - .1 < x < b[3] + .1 and b[2] - .1 < y < b[4] + .1)
-        out.append(sbox(x0 - .5, y0 - .5, x1 + .5, y1 + .5).intersection(INNER.buffer(-GAP)))
-    return out
+def led_top():
+    return max(b[6] for b in boxes() if b[0].startswith("LED_"))
+
+
+def pipe_axes():
+    """Above the LEDs, but not too close to the walls."""
+    room = INNER.buffer(-PIPE_D / 2 - PIPE_WALL)
+    return [nearest_points(room, Point(at(ref)))[0].coords[0] for ref in LEDS]
+
+
+def make_pipe(x, y, z_ceil):
+    collar_top = z_ceil + POCKET_H
+    return kcyl(x, y, PIPE_D, led_top() + PIPE_GAP, z_ceil + TOP) + kcyl(x, y, COLLAR_D, collar_top - COLLAR_H, collar_top)
+
+
+def make_pipes(jack):
+    """The light pipes in their places."""
+    return Compound(children=[make_pipe(x, y, Z_CEIL_JACK if jack else Z_CEIL) for x, y in pipe_axes()])
+
+
+def pipe_strip(jack):
+    """The light pipes as they are printed: side by side on a bar."""
+    z_ceil, pitch, n = Z_CEIL_JACK if jack else Z_CEIL, 6.0, len(LEDS) + PIPE_SPARES
+    z = (led_top() + PIPE_GAP + z_ceil) / 2
+    strip = kbox(-1, 3.5, (n - 1) * pitch + 1, 5.5, z - 1, z + 1)
+    for i in range(n):
+        strip += make_pipe(i * pitch, 0, z_ceil)
+        strip += kbox(i * pitch - .6, PIPE_D / 2 - .3, i * pitch + .6, 3.6, z - .6, z + .6)
+    return strip
 
 
 def label(text, x, y, size, z_top):
@@ -384,9 +416,6 @@ def make_lid(jack):
     lid += prism(OUTER.difference(SKIRT_IN), Z_SKIRT + LID_GAP, Z_JOINT + LID_GAP + 0.01)
     lid -= prism(INNER, Z_JOINT - 0.01, z_ceil)
 
-    guides = unary_union(cells())
-    led_top = max(b[6] for b in boxes() if b[0].startswith("LED_"))
-    lid += prism(guides, led_top + GUIDE_GAP, z_ceil + 0.01)
     for ref in USB_A:      # pads on the USB-A shells
         x, y = at(ref, 0, 5.0)
         lid += kbox(x - 4, y - 1.5, x + 4, y + 1.5, A_SHELL + FIT, z_ceil + 0.01)
@@ -408,6 +437,9 @@ def make_lid(jack):
     lid -= label("5V", 167.5, sum(jack_box()[2:5:2]) / 2 if jack else at(CHARGER)[1], 6.4, z_top)
     lid -= label("ON", 165.5, at("D3")[1], 6, z_top)
     lid -= label("ERR", 164.0, at("D13")[1], 5.7, z_top)
+    for x, y in pipe_axes():
+        lid -= kcyl(x, y, PIPE_HOLE, z_ceil - 1, z_top + 1)
+        lid -= kcyl(x, y, POCKET_D, 0, z_ceil + POCKET_H)      # down to the edge: the collar's way in, past the wall
     return lid
 
 
@@ -482,7 +514,7 @@ def overlap(pieces, body):
     return v
 
 
-def check(base, lid, jack, i, n):
+def check(base, lid, pipes, jack, i, n):
     bodies = [("board", prism(BOARD, -PCB_T + 0.01, -0.01))]
     for name, x0, y0, x1, y1, z0, z1 in boxes():
         if name.startswith("USB") or (name.startswith("BarrelJack") and not jack):
@@ -501,7 +533,7 @@ def check(base, lid, jack, i, n):
     for r in usb_c(jack):
         p, q = at(r, -6.17, C_MOUTH), at(r, 6.17, C_MOUTH + 20)
         bodies.append((f"plug in {r}", kbox(min(p[0], q[0]), min(p[1], q[1]), max(p[0], q[0]), max(p[1], q[1]), -1.67, 4.83)))
-    jobs = [(name, body, pname, part) for name, body in bodies for pname, part in (("base", base), ("lid", lid))]
+    jobs = [(name, body, pname, part) for name, body in bodies for pname, part in (("base", base), ("lid", lid), ("light pipes", pipes))]
     # dropping the board in: the connectors on their way down into the base
     for r, m in connectors(jack):
         for dz in (1, 2, 3, 4, 5):
@@ -510,12 +542,16 @@ def check(base, lid, jack, i, n):
         _, x0, y0, x1, y1, z0, z1 = jack_box()
         jobs.append(("jack going in", kbox(x0, y0, x1, y1, 0.02, z1), "base", base))
     jobs.append(("lid", lid, "base", base))
+    jobs += [("lid", lid, "light pipes", pipes), ("base", base, "light pipes", pipes)]
+    # pushing the light pipes into the lid from below
+    jobs += [(f"light pipe lowered by {dz} mm", Pos(0, 0, -dz) * s, "lid", lid)
+             for s in pipes.solids() for dz in (0.5, 1, 2, 4, 6, 8)]
     z = Z_BOT + HEAD_DEPTH
     for k, (x, y) in enumerate(HOLES):
         jobs.append((f"screw {k + 1}", kcyl(x, y, 6.0, z - 3, z) + kcyl(x, y, 3.0, z - 1, 0), "base", base))
     assert z + SCREW_L < PILOT_TOP - 0.5, "the screws reach the end of their holes"
     bad = 0
-    cut = {"base": tiles(base), "lid": tiles(lid)}
+    cut = {"base": tiles(base), "lid": tiles(lid), "light pipes": [(s, s.bounding_box()) for s in pipes.solids()]}
     for pname, part in (("base", base), ("lid", lid)):      # the tiles are the whole part
         assert abs(sum(t.volume for t, _ in cut[pname]) - part.volume) < 0.01, "tiles"
     for name, body, pname, part in jobs[i::n]:
@@ -529,6 +565,9 @@ def check(base, lid, jack, i, n):
             if k != 1 or not part.is_valid:
                 bad += 1
                 print(f"  {pname}: {k} solids, valid {part.is_valid}")
+        if len(pipes.solids()) != len(LEDS) or len(pipe_strip(jack).solids()) != 1:
+            bad += 1
+            print("  light pipes: wrong number of solids")
     print(f"  {'jack' if jack else 'no jack'}: {len(jobs[i::n])} of {len(jobs)} pairs checked, {bad} problems")
     return bad
 
@@ -556,7 +595,7 @@ def board_model(jack):
 # gltf-transform; web/manifest.json names them and holds EXPLODE.
 WEB = HERE / "web"
 GLTF_TRANSFORM = ["npx", "--yes", "@gltf-transform/cli@4.5.1"]
-EXPLODE = {"base": 0.0, "pcb": 22.0, "lid": 44.0}      # exploded view: how far each part moves up (mm)
+EXPLODE = {"base": 0.0, "pcb": 22.0, "pipes": 36.0, "lid": 50.0}      # exploded view: how far each part moves up (mm)
 
 
 def baked(shape, label, colour):
@@ -623,14 +662,15 @@ def metallic(rgb):
     return (s < 0.12 and 0.55 < v < 0.97) or (0.08 < h < 0.17 and 0.3 < s < 0.9 and v > 0.6)
 
 
-def web(base, lid, jack):
+def web(base, lid, pipes, jack):
     """Writes the GLB files of one variant."""
     from build123d import export_gltf
     WEB.mkdir(exist_ok=True)
     suffix = "-jack" if jack else ""
     with tempfile.TemporaryDirectory() as d:
         raw = Path(d)
-        for name, part, colour in (("base", base, Color(0.22, 0.23, 0.25)), ("lid", lid, Color(0.6, 0.68, 0.72))):
+        for name, part, colour in (("base", base, Color(0.22, 0.23, 0.25)), ("lid", lid, Color(0.22, 0.23, 0.25)),
+                                   ("pipes", pipes, Color(0.75, 0.85, 0.9))):
             export_gltf(Compound(children=[baked(part, name, colour)], label=name), str(raw / f"{name}.glb"),
                         binary=True, linear_deflection=0.02, angular_deflection=0.2)
             pbr(raw / f"{name}.glb", lambda rgb: False)
@@ -639,7 +679,7 @@ def web(base, lid, jack):
                         "--include-soldermask", *fitted(jack), "-f", "-o", str(raw / "pcb.glb"),
                         str(PCB)], check=True, capture_output=True)
         pbr(raw / "pcb.glb", metallic)
-        for name in ("base", "pcb", "lid"):
+        for name in EXPLODE:
             out = WEB / f"{name}{suffix}.glb"
             subprocess.run(GLTF_TRANSFORM + ["optimize", str(raw / f"{name}.glb"), str(out), "--compress", "draco",
                                              "--simplify", "false", "--texture-compress", "false"],
@@ -660,21 +700,25 @@ def web_manifest():
 def job(jack, i, n):
     """One variant: slice 0 writes the files, every slice does 1/n of the check."""
     name = "hub-ch634x" + ("-jack" if jack else "")
-    base, lid = make_base(jack), make_lid(jack)
+    base, lid, pipes = make_base(jack), make_lid(jack), make_pipes(jack)
     if i == 0:
-        base.color, lid.color = Color(0.12, 0.12, 0.13), Color(0.85, 0.92, 0.95, 0.45)
-        for part, p in (("base", base), ("lid", lid)):
+        base.color = lid.color = Color(0.12, 0.12, 0.13)
+        strip = pipe_strip(jack)
+        strip.color = pipes.color = Color(0.85, 0.92, 0.95, 0.45)
+        pipes.label = "pipes"
+        for part, p in (("base", base), ("lid", lid), ("pipes", strip)):
             p.label = part
             export_step(p, HERE / f"{name}-{part}.step")
         export_stl(base, HERE / f"{name}-base.stl", tolerance=0.01, angular_tolerance=0.2)
         export_stl(Rot(180, 0, 0) * lid, HERE / f"{name}-lid.stl", tolerance=0.01, angular_tolerance=0.2)
+        export_stl(strip, HERE / f"{name}-pipes.stl", tolerance=0.01, angular_tolerance=0.1)
         a, b = base.bounding_box(), lid.bounding_box()
         print(f"{name}: outside {a.size.X:.1f} x {a.size.Y:.1f} x {b.max.Z - a.min.Z:.1f} mm")
         if "--web" in sys.argv:
-            web(base, lid, jack)
+            web(base, lid, pipes, jack)
         if "--assembly" in sys.argv:
-            export_step(Compound(label=name, children=[base, lid, board_model(jack)]), HERE / f"{name}-assembly.step")
-    return check(base, lid, jack, i, n) if "--check" in sys.argv else 0
+            export_step(Compound(label=name, children=[base, lid, pipes, board_model(jack)]), HERE / f"{name}-assembly.step")
+    return check(base, lid, pipes, jack, i, n) if "--check" in sys.argv else 0
 
 
 def main():

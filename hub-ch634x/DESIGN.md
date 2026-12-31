@@ -111,10 +111,10 @@ option and not fitted; check the fit before using it [PCB-05].
 - **Eject storage devices before switching their port off** [QUAL-03]. Switching off is
   like pulling the plug.
 - **Use J2 or J7, never both.** They are connected directly.
-- **Heat** [SAFE-02]: the lid's resin (8001) softens from 53 °C, and is not made for warm places
-  or sunlight. A rough estimate for 3 A (about 2 W of heat) gives 42 to 57 °C on average for the case at
-  30 °C room temperature; near hot parts it is warmer. **The present lid material is therefore not suitable for
-  continuous full load.** The base (PA12-HP, 175 °C) is not affected.
+- **Heat** [SAFE-02]: a rough estimate for 3 A (about 2 W of heat) gives 42 to 57 °C on average for the case at
+  30 °C room temperature; near hot parts it is warmer. Base and lid are therefore made of PA12-HP nylon (softens at
+  175 °C). Only the light pipes for the LEDs are made of clear resin (8001, 53 °C): they carry
+  no load. The resin does not like sunlight.
 
 ## To be measured on the first boards
 
