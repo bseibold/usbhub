@@ -1,0 +1,23 @@
+build123d 0.15.0
+board thickness 1.1412 holes [(141.6, 76.7), (170.4, 76.7), (136.7, 128.3), (170.4, 128.3)] model boxes 129
+hub-ch634x bounds bbox: 113.49999999999 <= x <= 177.5, -135.4 <= y <= -69.59999999999265, -6.5412 <= z <= 3.3500000000000005 bbox: 113.49999989999 <= x <= 177.5000001, -135.4000001 <= y <= -69.59999989999265, 0.0 <= z <= 10.0000001
+volume mm3 12975.94 11844.27
+minimum USB connector to base/lid distances in mm
+J3 0.5412 0.3
+J6 0.5412 0.3
+J5 0.5412 0.3
+J1 0.85 0.83
+J2 0.85 1.92
+J4 0.85 1.4736
+  no jack: 2354 of 2354 pairs checked, 0 problems
+reported problems 0
+hub-ch634x-jack bounds bbox: 113.49999999999 <= x <= 177.5, -135.4 <= y <= -69.59999999999265, -6.5412 <= z <= 3.3500000000000005 bbox: 113.49999989999 <= x <= 177.5000001, -135.4000001 <= y <= -69.59999989999265, 0.0 <= z <= 13.0000001
+volume mm3 13057.04 14514.04
+minimum USB connector to base/lid distances in mm
+J3 0.5412 0.3
+J6 0.5412 0.3
+J5 0.5412 0.3
+J1 0.85 0.83
+J4 0.85 1.4736
+  jack: 1878 of 1878 pairs checked, 0 problems
+reported problems 0

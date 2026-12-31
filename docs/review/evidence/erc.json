@@ -1,0 +1,70 @@
+{
+    "$schema": "https://schemas.kicad.org/erc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-31T14:37:14",
+    "ignored_checks": [
+        {
+            "description": "Global label only appears once in the schematic",
+            "key": "single_global_label"
+        },
+        {
+            "description": "Four connection points are joined together",
+            "key": "four_way_junction"
+        },
+        {
+            "description": "SPICE model issue",
+            "key": "simulation_model_issue"
+        },
+        {
+            "description": "Assigned footprint doesn't match footprint filters",
+            "key": "footprint_filter"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning"
+    ],
+    "kicad_version": "10.0.9",
+    "sheets": [
+        {
+            "path": "/",
+            "uuid_path": "/f24c7d49-c074-45ea-9088-9bfce71b7147",
+            "violations": [
+                {
+                    "description": "Pins of type Bidirectional and Power output are connected",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Pin 49 [SMBDAT/SDA, Bidirectional, Line]",
+                            "pos": {
+                                "x": 365.76,
+                                "y": 203.2
+                            },
+                            "uuid": "5ffa230a-0417-4bf2-b4ee-b33c10d6fddb"
+                        },
+                        {
+                            "description": "Symbol #FLG03 Pin 1 [Power output, Line]",
+                            "pos": {
+                                "x": 218.44,
+                                "y": 228.6
+                            },
+                            "uuid": "fb5c76f1-f4eb-40b0-9cc9-aa2d026a217f"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                }
+            ]
+        },
+        {
+            "path": "/Power/",
+            "uuid_path": "/f24c7d49-c074-45ea-9088-9bfce71b7147/45310391-e693-4ff7-9135-6d4e43b46986",
+            "violations": []
+        },
+        {
+            "path": "/Ports/",
+            "uuid_path": "/f24c7d49-c074-45ea-9088-9bfce71b7147/900c96c9-efc2-468a-aa02-db03481358d6",
+            "violations": []
+        }
+    ],
+    "source": "hub-ch634x.kicad_sch"
+}

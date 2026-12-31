@@ -1,0 +1,8 @@
+net,layer,unique_length_mm,min_width_mm,net_vias,closest_USB_segment_net,gap_mm
+/VSW,F.Cu,3.2625,0.25,0,C2_D_N,3.9821
+/XI,F.Cu,4.1627,0.2,0,/PC_TX1_P,0.5827
+/XO,F.Cu,5.1485,0.2,0,/PC_TX1_P,0.9827
+/~{RESET},B.Cu,4.8243,0.2,2,C2_D_N,14.641
+/~{RESET},F.Cu,5.3213,0.2,2,/PC_TX1_P,1.3827
+/Power/MUX_PR1,F.Cu,1.7,0.2,0,/PC_CTX1_P,6.3041
+/Power/CHG_FB,F.Cu,2.9355,0.2,0,/PC_CTX1_P,9.7474
