@@ -13464,7 +13464,7 @@
 				)
 			)
 		)
-		(property "Value" "1N4148WT"
+		(property "Value" "1N4148WS"
 			(at 50.8 317.5 0)
 			(effects
 				(font
@@ -13472,7 +13472,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SOD-523"
+		(property "Footprint" "Diode_SMD:D_SOD-323"
 			(at 50.8 314.96 0)
 			(hide yes)
 			(effects
@@ -13481,7 +13481,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2311171118_hongjiacheng-1N4148WT_C7420320.pdf"
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8579707645122699264"
 			(at 50.8 314.96 0)
 			(hide yes)
 			(effects
@@ -13517,7 +13517,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C7420320"
+		(property "LCSC" "C2128"
 			(at 50.8 314.96 0)
 			(hide yes)
 			(effects
@@ -13526,7 +13526,7 @@
 				)
 			)
 		)
-		(property "MPN" "1N4148WT"
+		(property "MPN" "1N4148WS"
 			(at 50.8 314.96 0)
 			(hide yes)
 			(effects
@@ -13535,7 +13535,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "hongjiacheng"
+		(property "Manufacturer" "Jiangsu Changjing Electronics Technology Co Ltd"
 			(at 50.8 314.96 0)
 			(hide yes)
 			(effects
@@ -13544,7 +13544,7 @@
 				)
 			)
 		)
-		(property "JLCPCB Class" "Preferred"
+		(property "JLCPCB Class" "Basic"
 			(at 50.8 314.96 0)
 			(hide yes)
 			(effects
@@ -13589,7 +13589,7 @@
 				)
 			)
 		)
-		(property "Value" "1N4148WT"
+		(property "Value" "1N4148WS"
 			(at 50.8 327.66 0)
 			(effects
 				(font
@@ -13597,7 +13597,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SOD-523"
+		(property "Footprint" "Diode_SMD:D_SOD-323"
 			(at 50.8 325.12 0)
 			(hide yes)
 			(effects
@@ -13606,7 +13606,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2311171118_hongjiacheng-1N4148WT_C7420320.pdf"
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8579707645122699264"
 			(at 50.8 325.12 0)
 			(hide yes)
 			(effects
@@ -13642,7 +13642,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C7420320"
+		(property "LCSC" "C2128"
 			(at 50.8 325.12 0)
 			(hide yes)
 			(effects
@@ -13651,7 +13651,7 @@
 				)
 			)
 		)
-		(property "MPN" "1N4148WT"
+		(property "MPN" "1N4148WS"
 			(at 50.8 325.12 0)
 			(hide yes)
 			(effects
@@ -13660,7 +13660,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "hongjiacheng"
+		(property "Manufacturer" "Jiangsu Changjing Electronics Technology Co Ltd"
 			(at 50.8 325.12 0)
 			(hide yes)
 			(effects
@@ -13669,7 +13669,7 @@
 				)
 			)
 		)
-		(property "JLCPCB Class" "Preferred"
+		(property "JLCPCB Class" "Basic"
 			(at 50.8 325.12 0)
 			(hide yes)
 			(effects
@@ -13714,7 +13714,7 @@
 				)
 			)
 		)
-		(property "Value" "1N4148WT"
+		(property "Value" "1N4148WS"
 			(at 50.8 337.82 0)
 			(effects
 				(font
@@ -13722,7 +13722,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SOD-523"
+		(property "Footprint" "Diode_SMD:D_SOD-323"
 			(at 50.8 335.28 0)
 			(hide yes)
 			(effects
@@ -13731,7 +13731,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2311171118_hongjiacheng-1N4148WT_C7420320.pdf"
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8579707645122699264"
 			(at 50.8 335.28 0)
 			(hide yes)
 			(effects
@@ -13767,7 +13767,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C7420320"
+		(property "LCSC" "C2128"
 			(at 50.8 335.28 0)
 			(hide yes)
 			(effects
@@ -13776,7 +13776,7 @@
 				)
 			)
 		)
-		(property "MPN" "1N4148WT"
+		(property "MPN" "1N4148WS"
 			(at 50.8 335.28 0)
 			(hide yes)
 			(effects
@@ -13785,7 +13785,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "hongjiacheng"
+		(property "Manufacturer" "Jiangsu Changjing Electronics Technology Co Ltd"
 			(at 50.8 335.28 0)
 			(hide yes)
 			(effects
@@ -13794,7 +13794,7 @@
 				)
 			)
 		)
-		(property "JLCPCB Class" "Preferred"
+		(property "JLCPCB Class" "Basic"
 			(at 50.8 335.28 0)
 			(hide yes)
 			(effects
@@ -13839,7 +13839,7 @@
 				)
 			)
 		)
-		(property "Value" "1N4148WT"
+		(property "Value" "1N4148WS"
 			(at 50.8 347.98 0)
 			(effects
 				(font
@@ -13847,7 +13847,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SOD-523"
+		(property "Footprint" "Diode_SMD:D_SOD-323"
 			(at 50.8 345.44 0)
 			(hide yes)
 			(effects
@@ -13856,7 +13856,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2311171118_hongjiacheng-1N4148WT_C7420320.pdf"
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8579707645122699264"
 			(at 50.8 345.44 0)
 			(hide yes)
 			(effects
@@ -13892,7 +13892,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C7420320"
+		(property "LCSC" "C2128"
 			(at 50.8 345.44 0)
 			(hide yes)
 			(effects
@@ -13901,7 +13901,7 @@
 				)
 			)
 		)
-		(property "MPN" "1N4148WT"
+		(property "MPN" "1N4148WS"
 			(at 50.8 345.44 0)
 			(hide yes)
 			(effects
@@ -13910,7 +13910,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "hongjiacheng"
+		(property "Manufacturer" "Jiangsu Changjing Electronics Technology Co Ltd"
 			(at 50.8 345.44 0)
 			(hide yes)
 			(effects
@@ -13919,7 +13919,7 @@
 				)
 			)
 		)
-		(property "JLCPCB Class" "Preferred"
+		(property "JLCPCB Class" "Basic"
 			(at 50.8 345.44 0)
 			(hide yes)
 			(effects

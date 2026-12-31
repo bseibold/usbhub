@@ -34,10 +34,10 @@
    "note": "From pad positions and pin functions of JLCPCB's own (EasyEDA) footprint compared with KiCad's; not yet seen in the order preview"
   },
   {
-   "id": "sod-523",
-   "footprint_exact": "D_SOD-523",
-   "rotation_degrees": 180,
-   "note": "From pad positions and pin functions of JLCPCB's own (EasyEDA) footprint compared with KiCad's; not yet seen in the order preview. C7420320: pad 1 is the anode there, the cathode in KiCad"
+   "id": "sod-323",
+   "footprint_exact": "D_SOD-323",
+   "rotation_degrees": 0,
+   "note": "From pad positions and pin functions of JLCPCB's own (EasyEDA) footprint compared with KiCad's; not yet seen in the order preview"
   },
   {
    "id": "led-0603",
