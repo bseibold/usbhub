@@ -113,8 +113,8 @@ option and not fitted; check the fit before using it [PCB-05].
 - **Use J2 or J7, never both.** They are connected directly.
 - **Heat** [SAFE-02]: a rough estimate for 3 A (about 2 W of heat) gives 42 to 57 °C on average for the case at
   30 °C room temperature; near hot parts it is warmer. Base and lid are therefore made of PA12-HP nylon (softens at
-  175 °C). Only the light pipes for the LEDs are made of clear resin (8001, 53 °C): they carry
-  no load. The resin does not like sunlight.
+  175 °C). The light pipes for the LEDs are bought parts made of
+  polycarbonate, which takes more heat. The clear resin (8001) first planned for the lid softens at 53 °C.
 
 ## To be measured on the first boards
 

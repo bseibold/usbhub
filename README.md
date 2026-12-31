@@ -43,7 +43,7 @@ status LED, one LED per port and red LEDs for faults.
   positive)
 - Works without firmware
 - 3D-printable [enclosure](hub-ch634x/enclosure/): base and lid in nylon
-  (PA12-HP), with clear light pipes for the LEDs
+  (PA12-HP), with bought light pipes for the LEDs
 - [Design decisions, known limits and what to measure first](hub-ch634x/DESIGN.md)
 - Eject storage devices before switching their port off
 
@@ -68,9 +68,11 @@ status LED, one LED per port and red LEDs for faults.
 
 - `lib/`: symbols, footprints and 3D models used by both projects
 - `hub-ch634x/enclosure/`: case for the board with the USB-C charger input or with
-  the barrel jack (`-jack`), as STL and STEP files. Print base and lid in PA12-HP nylon (MJF),
-  the light pipes (`-pipes`) in transparent resin (SLA); cut them off their strip and push
-  them into the lid from below, with a drop of clear glue. To regenerate them after a board change (needs
+  the barrel jack (`-jack`), as STL and STEP files. Made for PA12-HP nylon (MJF).
+  Also needed: four M3 × 10 screws, four M3 threaded inserts, and six light pipes for
+  the LEDs, Bivar PLP2-313 (with the barrel jack PLP2-10MM). Drill the small holes in
+  the lid to 2.9 mm and press the light pipes in from outside.
+  To regenerate the files after a board change (needs
   [uv](https://docs.astral.sh/uv/) and `kicad-cli`; `--web` also updates the 3D
   view and needs `npx`):
 
