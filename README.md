@@ -6,8 +6,8 @@ designed for assembly at JLCPCB, with basic and preferred parts where possible.
 
 **[Look at the CH634X hub and its enclosure in 3D](https://bseibold.github.io/usbhub/)**
 
-**Status: nothing here has been built or tested yet.** uhubctl may need changes
-to support these hub chips.
+**Status: nothing here has been built or tested yet, and nothing is certified.**
+This is a hobby project. uhubctl may need changes to support these hub chips.
 
 The schematics, component placement, routing and enclosure were done by
 [Claude](https://claude.com/claude-code), Anthropic's AI model. Bernhard Seibold
@@ -33,12 +33,19 @@ status LED, one LED per port and red LEDs for faults.
 - Every port has its own power switch with current limit: about 1.1 A for
   USB-A, about 2 A for USB-C
 - 5 V from the charger input is used when present, otherwise from the PC. The
-  input takes up to 3 A for all ports together and has no USB PD: it only
-  accepts 5 V, and switches off at higher voltages
+  input is designed for 3 A in total, the hub chip included, and has no USB PD:
+  it only accepts 5 V, and switches off at higher voltages. Use a 5 V / 3 A
+  supply: the hub neither reads the current rating of the supply nor limits the
+  total current
+- When the charger is unplugged, the enabled ports keep running from the PC,
+  which then has to supply the whole load
 - A barrel jack can be fitted instead of the USB-C charger input (5 V, centre
   positive)
 - Works without firmware
-- 3D-printable [enclosure](hub-ch634x/enclosure/)
+- 3D-printable [enclosure](hub-ch634x/enclosure/): base and lid in nylon
+  (PA12-HP), with bought light pipes for the LEDs
+- [Design decisions, known limits and what to measure first](hub-ch634x/DESIGN.md)
+- Eject storage devices before switching their port off
 
 ### TUSB8041I: with USB Power Delivery
 
@@ -63,7 +70,11 @@ status LED, one LED per port and red LEDs for faults.
 - `hub-tusb8041/simulation/`: [simulations](hub-tusb8041/simulation/) of the converters and the switchover
   between charger and PC
 - `hub-ch634x/enclosure/`: case for the board with the USB-C charger input or with
-  the barrel jack (`-jack`), as STL and STEP files. To regenerate them after a board change (needs
+  the barrel jack (`-jack`), as STL and STEP files. Made for PA12-HP nylon (MJF).
+  Also needed: four M3 × 10 screws, four M3 threaded inserts, and six light pipes for
+  the LEDs, Bivar PLP2-313 (with the barrel jack PLP2-10MM). Drill the small holes in
+  the lid to 2.9 mm and press the light pipes in from outside.
+  To regenerate the files after a board change (needs
   [uv](https://docs.astral.sh/uv/) and `kicad-cli`; `--web` also updates the 3D
   view and needs `npx`):
 

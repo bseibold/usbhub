@@ -5785,7 +5785,7 @@
 		)
 		(uuid "a2cefc9e-20a5-4ac9-8e38-10c21abe060a")
 	)
-	(text "PLACEMENT, BOARD OVERVIEW\n1. All USB connectors at the board edge. U1 in the middle, so that all SuperSpeed pairs stay short (13.75 cm maximum).\n2. Order along every SuperSpeed pair: connector, ESD array, 100nF (TX only), U1. Traces pass through the ESD pads, no stubs.\n3. Pairs on the outer layer over unbroken GND. At most 2 vias per pair, no plane splits, no test points.\n4. Power path (charger, U5, U6, bulk capacitors) on one side of the board, away from the pairs and the crystal.\n5. Stackup: JLCPCB JLC04121H-7628, 4 layers, 1.2 mm. USB pairs 90 ohm: 0.24 mm trace, 0.15 mm gap (net classes USB_SS, USB_HS)."
+	(text "PLACEMENT, BOARD OVERVIEW\n1. All USB connectors at the board edge. U1 in the middle, so that all SuperSpeed pairs stay short (13.75 cm maximum).\n2. Order along every SuperSpeed pair: connector, ESD array, 100nF (TX only), U1. Traces pass through the ESD pads, no stubs.\n3. SuperSpeed pairs on the outer layers over unbroken GND. USB 2 pairs of J1 and J4 on the bottom layer: each over a single plane (PC_VBUS, VBUS2), no plane splits. At most 2 vias per trace, no test points.\n4. Power path (charger, U5, U6, bulk capacitors) on one side of the board, away from the pairs and the crystal.\n5. Stackup: JLCPCB JLC04121H-7628, 4 layers, 1.2 mm. USB pairs 90 ohm: 0.24 mm trace, 0.15 mm gap (net classes USB_SS, USB_HS)."
 		(at 400 30 0)
 		(effects
 			(font
@@ -7217,7 +7217,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8756352776610172928"
+		(property "Datasheet" "https://jlcpcb.com/partdetail/C22355752"
 			(at 66.04 137.16 0)
 			(hide yes)
 			(effects
@@ -7235,7 +7235,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C456013"
+		(property "LCSC" "C22355752"
 			(at 66.04 137.16 0)
 			(hide yes)
 			(effects
@@ -7244,7 +7244,7 @@
 				)
 			)
 		)
-		(property "MPN" "TYPE-C 24P QCHT"
+		(property "MPN" "MC-313G"
 			(at 66.04 137.16 0)
 			(hide yes)
 			(effects
@@ -7253,7 +7253,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "SHOU HAN"
+		(property "Manufacturer" "SOFNG"
 			(at 66.04 137.16 0)
 			(hide yes)
 			(effects

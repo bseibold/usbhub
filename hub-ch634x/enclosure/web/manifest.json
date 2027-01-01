@@ -3,18 +3,21 @@
   "plain": {
    "base": "base.glb",
    "pcb": "pcb.glb",
-   "lid": "lid.glb"
+   "lid": "lid.glb",
+   "pipes": "pipes.glb"
   },
   "jack": {
    "base": "base-jack.glb",
    "pcb": "pcb-jack.glb",
-   "lid": "lid-jack.glb"
+   "lid": "lid-jack.glb",
+   "pipes": "pipes-jack.glb"
   }
  },
  "explode": {
   "base": 0.0,
   "pcb": 0.022,
-  "lid": 0.044
+  "lid": 0.044,
+  "pipes": 0.056
  },
  "shift": {
   "pcb": -0.0011412
