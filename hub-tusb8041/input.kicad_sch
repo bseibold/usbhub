@@ -6985,7 +6985,7 @@
     (effects (font (size 2.54 2.54) (bold yes)) (justify left top))
     (uuid "6cd263b4-a931-4f22-81f0-7ed9032369f4")
   )
-  (text "Starts above 13.2 V. At 28 V input it passes through (forced PWM).\n500 kHz: R25 18k. R26, R37 and L3 (4.7 uH) belong to this frequency: change all together.\nCompensation is calculated, not simulated: check at bring-up."
+  (text "Starts above 13.2 V. At 28 V input it passes through (forced PWM).\n500 kHz: R25 18k. R26, R37 and L3 (4.7 uH) belong to this frequency: change all together.\nCompensation is simulated (simulation/README.md): check at bring-up."
     (at 38 191 0)
     (effects (font (size 1.27 1.27)) (justify left top))
     (uuid "6c139ee8-e1d0-4de8-a065-577f3485fb6b")
@@ -7000,7 +7000,7 @@
     (effects (font (size 1.27 1.27)) (justify left top))
     (uuid "3d0475dc-00c4-406c-9429-0a16e11f9a84")
   )
-  (text "PLACEMENT: D1: directly at J2, before all other parts.   C31: at U8 pin 16.   C32: directly at U8 pin 5.\nR16: at U8 pin 8.   Q1, Q2: next to each other between J2 and the input capacitors, large copper areas (up to 5 A)."
+  (text "PLACEMENT: D1: directly at J2, before all other parts.   C31: at U8 pin 16.   C32: directly at U8 pin 5.\nR16: at U8 pin 8.   Q1, Q2: next to each other between J2 and the input capacitors, large copper areas (up to 5 A).\nJ2 (MC-313G) is rated 5 A / 24 V: a 28 V charger is outside the connector rating."
     (at 38 168 0)
     (effects (font (size 1.27 1.27) (color 200 80 0 1)) (justify left top))
     (uuid "ed04de85-d427-4e18-8504-d2fc7427820f")
@@ -7033,7 +7033,7 @@
 				)
 			)
 		)
-		(property "Value" "USB-C power in"
+		(property "Value" "USB_C_24P"
 			(at 50.8 76.835 0)
 			(effects
 				(font
@@ -7041,7 +7041,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_USB:USB_C_Receptacle_HRO_TYPE-C-31-M-12"
+		(property "Footprint" "usbhub:USB_C_Receptacle_SHOUHAN_TYPE-C-24P-QCHT"
 			(at 50.8 96.52 0)
 			(hide yes)
 			(effects
@@ -7050,7 +7050,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.usb.org/sites/default/files/documents/usb_type-c.zip"
+		(property "Datasheet" "https://jlcpcb.com/partdetail/C22355752"
 			(at 50.8 96.52 0)
 			(hide yes)
 			(effects
@@ -7068,7 +7068,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C165948"
+		(property "LCSC" "C22355752"
 			(at 50.8 96.52 0)
 			(hide yes)
 			(effects
@@ -7077,7 +7077,7 @@
 				)
 			)
 		)
-		(property "MPN" "TYPE-C-31-M-12"
+		(property "MPN" "MC-313G"
 			(at 50.8 96.52 0)
 			(hide yes)
 			(effects
@@ -7086,7 +7086,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Korean Hroparts Elec"
+		(property "Manufacturer" "SOFNG"
 			(at 50.8 96.52 0)
 			(hide yes)
 			(effects
@@ -10378,7 +10378,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 63.5 213.36 0)
 			(hide yes)
 			(effects
@@ -10387,7 +10387,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8579705974197633024"
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8579706359178317824"
 			(at 63.5 213.36 0)
 			(hide yes)
 			(effects
@@ -10405,7 +10405,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25762"
+		(property "LCSC" "C25810"
 			(at 63.5 213.36 0)
 			(hide yes)
 			(effects
@@ -10414,7 +10414,7 @@
 				)
 			)
 		)
-		(property "MPN" "0402WGF1802TCE"
+		(property "MPN" "0603WAF1802T5E"
 			(at 63.5 213.36 0)
 			(hide yes)
 			(effects
@@ -10441,7 +10441,7 @@
 			)
 		)
 	
-		(property "JLCPCB Class" "Preferred"
+		(property "JLCPCB Class" "Basic"
 			(at 63.5 213.36 0)
 			(hide yes)
 			(effects

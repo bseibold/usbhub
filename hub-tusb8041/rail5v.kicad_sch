@@ -2789,6 +2789,246 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "usbhub:ETA7014S2G"
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "U"
+				(at 0 10.1600 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "ETA7014S2G"
+				(at 0 -7.6200 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "Package_TO_SOT_SMD:SOT-23-6"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8590904849909432320"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "36 V overvoltage protection switch, 5 A, adjustable cutoff, SOT-23-6"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "JLCPCB Class" "Extended"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "JLCPCB PCBA" "Economic and Standard"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "LCSC" "C7465500"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "MPN" "ETA7014S2G"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Manufacturer" "ETA Solutions"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "ETA7014S2G_0_1"
+				(rectangle
+					(start -7.6200 -5.0800)
+					(end 7.6200 7.6200)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(pin input line
+					(at -10.16 -2.54 0)
+					(length 2.54)
+					(name "FB"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -10.16 0 0)
+					(length 2.54)
+					(name "EN"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -10.16 2.54 0)
+					(length 2.54)
+					(name "VCC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -10.16 5.08 0)
+					(length 2.54)
+					(name "IN"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_out line
+					(at 10.16 5.08 180)
+					(length 2.54)
+					(name "OUT"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 10.16 -2.54 180)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 	)
 	(no_connect
 		(at 93.98 68.58)
@@ -2815,6 +3055,268 @@
 			(xy 223.52 60.96) (xy 215.9 60.96)
 		)
 		(uuid "87b3e3b9-b3f9-4086-b0f9-fe31f4ae6b02")
+	)
+	(wire
+		(pts
+			(xy 152.4 196.85) (xy 152.4 199.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ed5b0d8b-c06c-48a0-8bd5-286d31c1b817")
+	)
+	(wire
+		(pts
+			(xy 152.4 232.41) (xy 152.4 234.95)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2b7762ca-1c08-41fe-b69d-d382bffa8f9a")
+	)
+	(wire
+		(pts
+			(xy 281.94 219.71) (xy 281.94 222.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cc447158-ed74-44f2-9b89-5649bd74e661")
+	)
+	(wire
+		(pts
+			(xy 307.34 219.71) (xy 307.34 222.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2d965be6-55cc-4876-8a32-2943c2946f96")
+	)
+	(wire
+		(pts
+			(xy 332.74 219.71) (xy 332.74 222.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "893fd356-b6dd-4333-9d31-c2943119048c")
+	)
+	(wire
+		(pts
+			(xy 345.44 219.71) (xy 345.44 222.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "541873ec-eaa6-491d-a079-4dd4312e4b7b")
+	)
+	(wire
+		(pts
+			(xy 314.96 193.04) (xy 317.5 193.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bf039d2d-a80c-4c5f-ac14-1a5118238d91")
+	)
+	(wire
+		(pts
+			(xy 294.64 187.96) (xy 281.94 187.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dc0cfb2c-2d2f-4821-8eea-96d746ca3b57")
+	)
+	(wire
+		(pts
+			(xy 294.64 193.04) (xy 281.94 193.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c46e0dd0-1b2c-42b0-958b-9469f0128c07")
+	)
+	(text "5 V buck"
+		(at 38 30 0)
+		(effects
+			(font
+				(size 2.54 2.54)
+				(bold yes)
+			)
+			(justify left top)
+		)
+		(uuid "eaa28e41-52f6-4204-8700-a23f538bc3fa")
+	)
+	(text "5.17 V, 3 A"
+		(at 38 36 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "49a04766-3bfc-4c8b-adc6-fd6a7d9a464b")
+	)
+	(text "3.3 V for STM32 (VDD)"
+		(at 281 30 0)
+		(effects
+			(font
+				(size 2.54 2.54)
+				(bold yes)
+			)
+			(justify left top)
+		)
+		(uuid "e48b4d60-64ea-401a-92ad-672d2ce387bf")
+	)
+	(text "Fed from +5V or from the config USB port"
+		(at 281 36 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "ffc7f69f-4365-47cf-b22c-b01531e8759a")
+	)
+	(text "Source selection: buck first, PC second"
+		(at 38 128 0)
+		(effects
+			(font
+				(size 2.54 2.54)
+				(bold yes)
+			)
+			(justify left top)
+		)
+		(uuid "ec88df10-93fe-4fde-b058-87ff5037e6b1")
+	)
+	(text "Emergency bridges: close only ONE, never both"
+		(at 125 170 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "4d9a24d8-485f-4c05-a5f9-74c4fea156e0")
+	)
+	(text "PC current sense"
+		(at 185 128 0)
+		(effects
+			(font
+				(size 2.54 2.54)
+				(bold yes)
+			)
+			(justify left top)
+		)
+		(uuid "50963b7b-d719-4f01-9128-0be4b9e9c03a")
+	)
+	(text "PLACEMENT: C57, then C55, C56: directly at U10 pins 2/1 (VIN, GND). Most important loop.   C58: at pin 6.   C59: at pins 7/8.\nL4: directly at U10 pin 8, small B5_SW area.   C60-C63: at the output end of L4, GND close to U10 GND.\nR40, R41: directly at U10 pin 5 (FB), away from L4.   Thermal vias under U10.\nPlace away from U1, Y1 and the SuperSpeed pairs."
+		(at 38 115 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 200 80 0 1)
+			)
+			(justify left top)
+		)
+		(uuid "291de3d1-56ab-418c-a924-2b7c02398bf4")
+	)
+	(text "PLACEMENT: C64: directly at U11 pin 6.   C150: directly at U11 pin 5.   C66: directly at U11 pin 2.   C65: right behind it.   U11 near L4 and C60-C63.\nR42, R43: at U11 pin 4.   R128: near R43.   Copper areas for V5_BUCK, V5_PC and +5V."
+		(at 38 211 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 200 80 0 1)
+			)
+			(justify left top)
+		)
+		(uuid "5e616171-cfa8-4d23-9413-2ac2727c29b1")
+	)
+	(text "PLACEMENT: R47: in the path between the PC connector and U11. U12 directly beside it.\nSense traces from the inner side of the R47 pads (Kelvin), as a pair.   C69: directly at U12 pin 5."
+		(at 185 170 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 200 80 0 1)
+			)
+			(justify left top)
+		)
+		(uuid "9dcd3d11-987e-4614-94a8-61bfc895c28d")
+	)
+	(text "PLACEMENT: C70, C71: directly at U13 pins 1 and 5.\nC71 is also the first capacitor of VDD."
+		(at 282 118 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 200 80 0 1)
+			)
+			(justify left top)
+		)
+		(uuid "3e5bf07a-81c1-49df-9d60-68b63ccff12b")
+	)
+	(text "PLACEMENT: C146-C149: with C65 on the +5V area. 5 x 100 uF keep about 29 uF each at 5 V."
+		(at 38.1 241.3 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "8b17b620-f454-4cbd-aa2a-4672d2c35f79")
+	)
+	(text "R124, C153: damp the voltage peak when a live PC cable is plugged in.\nBetween J1 and GND, distance not critical. U44 keeps the rest away from U11."
+		(exclude_from_sim no)
+		(at 134.62 248.92 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "2ccb1f1a-ebe1-4a8b-a0c1-03c8df9f365e")
+	)
+	(text "PC input overvoltage protection"
+		(exclude_from_sim no)
+		(at 287.02 172.72 0)
+		(effects
+			(font
+				(size 2.54 2.54)
+			)
+			(justify left bottom)
+		)
+		(uuid "f4a8bf1b-b107-4205-8c25-d16a717fa160")
+	)
+	(text "U44 switches off above 5.54 V (5.24 to 5.85 V): 1.26 V x (R126+R127)/R127.\nPC_VIN: directly from J1. PC_VBUS: protected, U11 allows 6 V at most."
+		(exclude_from_sim no)
+		(at 287.02 177.8 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "ce666253-d370-4262-bc57-853d4ffa58b0")
+	)
+	(text "PLACEMENT: U44 directly beside J1. C154: at U44 pin 4 (IN).   C156: at pin 3 (OUT).   C155, R125: at pin 5.\nR126, R127: at pin 1 (FB), away from the USB pairs.   Copper areas for PC_VIN and PC_VBUS (3 A)."
+		(exclude_from_sim no)
+		(at 280.67 233.68 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "dad5b3cd-f5c1-4ac0-a967-f8fecd2ff6f9")
 	)
 	(label "B5_EN"
 		(at 73.66 63.5 180)
@@ -3236,6 +3738,106 @@
 		)
 		(uuid "2af1b7fb-7263-474f-a5c5-d507c47895fd")
 	)
+	(label "V5_BUCK"
+		(at 152.4 189.23 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "f476613e-f478-4190-bbe1-810478e0a5e3")
+	)
+	(label "PC_SNB"
+		(at 139.7 232.41 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "080b5007-32a3-4c7a-9a97-8671e7e5a106")
+	)
+	(label "PC_SNB"
+		(at 152.4 224.79 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "ffea8ab9-36a3-4103-9cd0-cead8699c364")
+	)
+	(label "PC_OVCC"
+		(at 294.64 219.71 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "6d517f40-df86-4ff1-8a32-ae59294f81c2")
+	)
+	(label "PC_OVCC"
+		(at 307.34 212.09 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "58eaa0b0-7c06-4c72-9fd9-0a6f3a557dc4")
+	)
+	(label "PC_OVFB"
+		(at 320.04 219.71 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "9a024d39-7e0d-460f-ad40-334f5cd98a1f")
+	)
+	(label "PC_OVFB"
+		(at 332.74 212.09 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "41583ba5-e70b-4708-a708-d912fdbf3ef4")
+	)
+	(label "PC_OVCC"
+		(at 281.94 187.96 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "e432eaf6-403d-4e94-9d3b-cb539f51c116")
+	)
+	(label "PC_OVFB"
+		(at 281.94 193.04 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "88dd68f8-dd41-4f46-9ce5-e095b30c2a48")
+	)
+	(label "MUX_PR1"
+		(at 45.72 163.83 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "f826a0ba-e49a-44a8-896d-d84cc660f109")
+	)
 	(global_label "VIN"
 		(shape bidirectional)
 		(at 73.66 58.42 180)
@@ -3401,61 +4003,127 @@
 		)
 		(uuid "c5b81e4f-aedc-47c6-a458-ea03bdaed84c")
 	)
-  (text "5 V buck"
-    (at 38 30 0)
-    (effects (font (size 2.54 2.54) (bold yes)) (justify left top))
-    (uuid "eaa28e41-52f6-4204-8700-a23f538bc3fa")
-  )
-  (text "5.17 V, 3 A"
-    (at 38 36 0)
-    (effects (font (size 1.27 1.27)) (justify left top))
-    (uuid "49a04766-3bfc-4c8b-adc6-fd6a7d9a464b")
-  )
-  (text "3.3 V for STM32 (VDD)"
-    (at 281 30 0)
-    (effects (font (size 2.54 2.54) (bold yes)) (justify left top))
-    (uuid "e48b4d60-64ea-401a-92ad-672d2ce387bf")
-  )
-  (text "Fed from +5V or from the config USB port"
-    (at 281 36 0)
-    (effects (font (size 1.27 1.27)) (justify left top))
-    (uuid "ffc7f69f-4365-47cf-b22c-b01531e8759a")
-  )
-  (text "Source selection: buck first, PC second"
-    (at 38 128 0)
-    (effects (font (size 2.54 2.54) (bold yes)) (justify left top))
-    (uuid "ec88df10-93fe-4fde-b058-87ff5037e6b1")
-  )
-  (text "Emergency bridges: close only ONE, never both"
-    (at 125 170 0)
-    (effects (font (size 1.27 1.27)) (justify left top))
-    (uuid "4d9a24d8-485f-4c05-a5f9-74c4fea156e0")
-  )
-  (text "PC current sense"
-    (at 185 128 0)
-    (effects (font (size 2.54 2.54) (bold yes)) (justify left top))
-    (uuid "50963b7b-d719-4f01-9128-0be4b9e9c03a")
-  )
-  (text "PLACEMENT: C57, then C55, C56: directly at U10 pins 2/1 (VIN, GND). Most important loop.   C58: at pin 6.   C59: at pins 7/8.\nL4: directly at U10 pin 8, small B5_SW area.   C60-C63: at the output end of L4, GND close to U10 GND.\nR40, R41: directly at U10 pin 5 (FB), away from L4.   Thermal vias under U10.\nPlace away from U1, Y1 and the SuperSpeed pairs."
-    (at 38 115 0)
-    (effects (font (size 1.27 1.27) (color 200 80 0 1)) (justify left top))
-    (uuid "291de3d1-56ab-418c-a924-2b7c02398bf4")
-  )
-  (text "PLACEMENT: C64: directly at U11 pin 6.   C66: directly at U11 pin 2.   C65: right behind it.   U11 near L4 and C60-C63.\nR42, R43: at U11 pin 4.   Copper areas for V5_BUCK, V5_PC and +5V."
-    (at 38 211 0)
-    (effects (font (size 1.27 1.27) (color 200 80 0 1)) (justify left top))
-    (uuid "5e616171-cfa8-4d23-9413-2ac2727c29b1")
-  )
-  (text "PLACEMENT: R47: in the path between the PC connector and U11. U12 directly beside it.\nSense traces from the inner side of the R47 pads (Kelvin), as a pair.   C69: directly at U12 pin 5."
-    (at 185 170 0)
-    (effects (font (size 1.27 1.27) (color 200 80 0 1)) (justify left top))
-    (uuid "9dcd3d11-987e-4614-94a8-61bfc895c28d")
-  )
-  (text "PLACEMENT: C70, C71: directly at U13 pins 1 and 5.\nC71 is also the first capacitor of VDD."
-    (at 282 118 0)
-    (effects (font (size 1.27 1.27) (color 200 80 0 1)) (justify left top))
-    (uuid "3e5bf07a-81c1-49df-9d60-68b63ccff12b")
-  )
+	(global_label "PC_VIN"
+		(shape input)
+		(at 139.7 224.79 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "c4b81f68-291e-4916-9b65-dade74388bc7")
+	)
+	(global_label "PC_VIN"
+		(shape input)
+		(at 294.64 185.42 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "c67247ae-510b-498b-b1fd-ad7e7e2bd47b")
+	)
+	(global_label "PC_VIN"
+		(shape input)
+		(at 294.64 190.5 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "f3fadd6b-1f8f-496b-b2f0-cf6c4b080468")
+	)
+	(global_label "PC_VIN"
+		(shape input)
+		(at 281.94 212.09 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "2d904939-7e1e-41bd-8606-5e4b3780f7ec")
+	)
+	(global_label "PC_VIN"
+		(shape input)
+		(at 294.64 212.09 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "d5dba813-be3c-45c2-b528-43ab8a701c0d")
+	)
+	(global_label "PC_VIN"
+		(shape input)
+		(at 320.04 212.09 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "14a9dfbc-419b-4744-8db6-b1f02d58ead4")
+	)
+	(global_label "PC_VBUS"
+		(shape input)
+		(at 314.96 185.42 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "7049aa24-cb10-4fc2-903b-ff4dbc6098e5")
+	)
+	(global_label "PC_VBUS"
+		(shape input)
+		(at 345.44 212.09 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "e327efd6-489c-47a7-af5f-d077546a4a91")
+	)
+	(global_label "PC_VIN"
+		(shape input)
+		(at 238.76 223.52 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "9d07fa9f-3991-4f06-b304-e3d8559090b1")
+	)
+	(global_label "MUX_ST"
+		(shape bidirectional)
+		(at 45.72 171.45 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "b8509353-be55-4602-8874-ddea8cd767d4")
+	)
+	(text "Hysteresis by R128: U11 leaves the buck below 3.9 V and returns above 4.5 V.\nWithout it U11 may toggle when the charger is unplugged (simulation/README.md)."
+		(exclude_from_sim no)
+		(at 54 175 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "dc45f2a7-76bc-4fe5-b199-c49b175a9bde")
+	)
 	(symbol
 		(lib_id "Regulator_Switching:LMR33630ADDA")
 		(at 83.82 63.5 0)
@@ -3482,7 +4150,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_SO:Texas_HSOP-8-1EP_3.9x4.9mm_P1.27mm_ThermalVias"
+		(property "Footprint" "usbhub:Texas_HSOP-8-1EP_3.9x4.9mm_P1.27mm_ThermalVias"
 			(at 83.82 63.5 0)
 			(hide yes)
 			(effects
@@ -3536,15 +4204,6 @@
 				)
 			)
 		)
-		(instances
-			(project "hub-tusb8041"
-				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/e0601fe5-3142-4ca1-8cda-161e64bcdd5f"
-					(reference "U10")
-					(unit 1)
-				)
-			)
-		)
-	
 		(property "JLCPCB Class" "Extended"
 			(at 83.82 63.5 0)
 			(hide yes)
@@ -3562,7 +4221,16 @@
 					(size 1.27 1.27)
 				)
 			)
-		))
+		)
+		(instances
+			(project "hub-tusb8041"
+				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/e0601fe5-3142-4ca1-8cda-161e64bcdd5f"
+					(reference "U10")
+					(unit 1)
+				)
+			)
+		)
+	)
 	(symbol
 		(lib_id "Device:L")
 		(at 132.08 60.96 90)
@@ -3643,15 +4311,6 @@
 				)
 			)
 		)
-		(instances
-			(project "hub-tusb8041"
-				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/e0601fe5-3142-4ca1-8cda-161e64bcdd5f"
-					(reference "L4")
-					(unit 1)
-				)
-			)
-		)
-	
 		(property "JLCPCB Class" "Extended"
 			(at 132.08 60.96 0)
 			(hide yes)
@@ -3669,7 +4328,16 @@
 					(size 1.27 1.27)
 				)
 			)
-		))
+		)
+		(instances
+			(project "hub-tusb8041"
+				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/e0601fe5-3142-4ca1-8cda-161e64bcdd5f"
+					(reference "L4")
+					(unit 1)
+				)
+			)
+		)
+	)
 	(symbol
 		(lib_id "Device:C")
 		(at 38.1 104.14 0)
@@ -3752,15 +4420,6 @@
 				)
 			)
 		)
-		(instances
-			(project "hub-tusb8041"
-				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/e0601fe5-3142-4ca1-8cda-161e64bcdd5f"
-					(reference "C55")
-					(unit 1)
-				)
-			)
-		)
-	
 		(property "JLCPCB Class" "Basic"
 			(at 38.1 104.14 0)
 			(hide yes)
@@ -3778,7 +4437,16 @@
 					(size 1.27 1.27)
 				)
 			)
-		))
+		)
+		(instances
+			(project "hub-tusb8041"
+				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/e0601fe5-3142-4ca1-8cda-161e64bcdd5f"
+					(reference "C55")
+					(unit 1)
+				)
+			)
+		)
+	)
 	(symbol
 		(lib_id "Device:C")
 		(at 50.8 104.14 0)
@@ -3861,15 +4529,6 @@
 				)
 			)
 		)
-		(instances
-			(project "hub-tusb8041"
-				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/e0601fe5-3142-4ca1-8cda-161e64bcdd5f"
-					(reference "C56")
-					(unit 1)
-				)
-			)
-		)
-	
 		(property "JLCPCB Class" "Basic"
 			(at 50.8 104.14 0)
 			(hide yes)
@@ -3887,7 +4546,16 @@
 					(size 1.27 1.27)
 				)
 			)
-		))
+		)
+		(instances
+			(project "hub-tusb8041"
+				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/e0601fe5-3142-4ca1-8cda-161e64bcdd5f"
+					(reference "C56")
+					(unit 1)
+				)
+			)
+		)
+	)
 	(symbol
 		(lib_id "Device:C")
 		(at 63.5 104.14 0)
@@ -3916,7 +4584,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 63.5 104.14 0)
 			(hide yes)
 			(effects
@@ -3925,7 +4593,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8755242273678336000"
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8579706836175675392"
 			(at 63.5 104.14 0)
 			(hide yes)
 			(effects
@@ -3943,7 +4611,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C107083"
+		(property "LCSC" "C5378"
 			(at 63.5 104.14 0)
 			(hide yes)
 			(effects
@@ -3952,7 +4620,7 @@
 				)
 			)
 		)
-		(property "MPN" "CC0603KRX7R9BB224"
+		(property "MPN" "CL21B224KBFNNNE"
 			(at 63.5 104.14 0)
 			(hide yes)
 			(effects
@@ -3961,7 +4629,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
+		(property "Manufacturer" "Samsung Electro Mechanics"
 			(at 63.5 104.14 0)
 			(hide yes)
 			(effects
@@ -3970,16 +4638,7 @@
 				)
 			)
 		)
-		(instances
-			(project "hub-tusb8041"
-				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/e0601fe5-3142-4ca1-8cda-161e64bcdd5f"
-					(reference "C57")
-					(unit 1)
-				)
-			)
-		)
-	
-		(property "JLCPCB Class" "Extended"
+		(property "JLCPCB Class" "Basic"
 			(at 63.5 104.14 0)
 			(hide yes)
 			(effects
@@ -3996,7 +4655,16 @@
 					(size 1.27 1.27)
 				)
 			)
-		))
+		)
+		(instances
+			(project "hub-tusb8041"
+				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/e0601fe5-3142-4ca1-8cda-161e64bcdd5f"
+					(reference "C57")
+					(unit 1)
+				)
+			)
+		)
+	)
 	(symbol
 		(lib_id "Device:R")
 		(at 76.2 104.14 0)
@@ -4077,15 +4745,6 @@
 				)
 			)
 		)
-		(instances
-			(project "hub-tusb8041"
-				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/e0601fe5-3142-4ca1-8cda-161e64bcdd5f"
-					(reference "R39")
-					(unit 1)
-				)
-			)
-		)
-	
 		(property "JLCPCB Class" "Basic"
 			(at 76.2 104.14 0)
 			(hide yes)
@@ -4103,7 +4762,16 @@
 					(size 1.27 1.27)
 				)
 			)
-		))
+		)
+		(instances
+			(project "hub-tusb8041"
+				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/e0601fe5-3142-4ca1-8cda-161e64bcdd5f"
+					(reference "R39")
+					(unit 1)
+				)
+			)
+		)
+	)
 	(symbol
 		(lib_id "Device:C")
 		(at 88.9 104.14 0)
@@ -4186,15 +4854,6 @@
 				)
 			)
 		)
-		(instances
-			(project "hub-tusb8041"
-				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/e0601fe5-3142-4ca1-8cda-161e64bcdd5f"
-					(reference "C58")
-					(unit 1)
-				)
-			)
-		)
-	
 		(property "JLCPCB Class" "Basic"
 			(at 88.9 104.14 0)
 			(hide yes)
@@ -4212,7 +4871,16 @@
 					(size 1.27 1.27)
 				)
 			)
-		))
+		)
+		(instances
+			(project "hub-tusb8041"
+				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/e0601fe5-3142-4ca1-8cda-161e64bcdd5f"
+					(reference "C58")
+					(unit 1)
+				)
+			)
+		)
+	)
 	(symbol
 		(lib_id "Device:C")
 		(at 101.6 104.14 0)
@@ -4295,15 +4963,6 @@
 				)
 			)
 		)
-		(instances
-			(project "hub-tusb8041"
-				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/e0601fe5-3142-4ca1-8cda-161e64bcdd5f"
-					(reference "C59")
-					(unit 1)
-				)
-			)
-		)
-	
 		(property "JLCPCB Class" "Basic"
 			(at 101.6 104.14 0)
 			(hide yes)
@@ -4321,7 +4980,16 @@
 					(size 1.27 1.27)
 				)
 			)
-		))
+		)
+		(instances
+			(project "hub-tusb8041"
+				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/e0601fe5-3142-4ca1-8cda-161e64bcdd5f"
+					(reference "C59")
+					(unit 1)
+				)
+			)
+		)
+	)
 	(symbol
 		(lib_id "Device:C")
 		(at 114.3 104.14 0)
@@ -4404,15 +5072,6 @@
 				)
 			)
 		)
-		(instances
-			(project "hub-tusb8041"
-				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/e0601fe5-3142-4ca1-8cda-161e64bcdd5f"
-					(reference "C60")
-					(unit 1)
-				)
-			)
-		)
-	
 		(property "JLCPCB Class" "Basic"
 			(at 114.3 104.14 0)
 			(hide yes)
@@ -4430,7 +5089,16 @@
 					(size 1.27 1.27)
 				)
 			)
-		))
+		)
+		(instances
+			(project "hub-tusb8041"
+				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/e0601fe5-3142-4ca1-8cda-161e64bcdd5f"
+					(reference "C60")
+					(unit 1)
+				)
+			)
+		)
+	)
 	(symbol
 		(lib_id "Device:C")
 		(at 127 104.14 0)
@@ -4513,15 +5181,6 @@
 				)
 			)
 		)
-		(instances
-			(project "hub-tusb8041"
-				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/e0601fe5-3142-4ca1-8cda-161e64bcdd5f"
-					(reference "C61")
-					(unit 1)
-				)
-			)
-		)
-	
 		(property "JLCPCB Class" "Basic"
 			(at 127 104.14 0)
 			(hide yes)
@@ -4539,7 +5198,16 @@
 					(size 1.27 1.27)
 				)
 			)
-		))
+		)
+		(instances
+			(project "hub-tusb8041"
+				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/e0601fe5-3142-4ca1-8cda-161e64bcdd5f"
+					(reference "C61")
+					(unit 1)
+				)
+			)
+		)
+	)
 	(symbol
 		(lib_id "Device:C")
 		(at 139.7 104.14 0)
@@ -4622,15 +5290,6 @@
 				)
 			)
 		)
-		(instances
-			(project "hub-tusb8041"
-				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/e0601fe5-3142-4ca1-8cda-161e64bcdd5f"
-					(reference "C62")
-					(unit 1)
-				)
-			)
-		)
-	
 		(property "JLCPCB Class" "Basic"
 			(at 139.7 104.14 0)
 			(hide yes)
@@ -4648,7 +5307,16 @@
 					(size 1.27 1.27)
 				)
 			)
-		))
+		)
+		(instances
+			(project "hub-tusb8041"
+				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/e0601fe5-3142-4ca1-8cda-161e64bcdd5f"
+					(reference "C62")
+					(unit 1)
+				)
+			)
+		)
+	)
 	(symbol
 		(lib_id "Device:C")
 		(at 152.4 104.14 0)
@@ -4731,15 +5399,6 @@
 				)
 			)
 		)
-		(instances
-			(project "hub-tusb8041"
-				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/e0601fe5-3142-4ca1-8cda-161e64bcdd5f"
-					(reference "C63")
-					(unit 1)
-				)
-			)
-		)
-	
 		(property "JLCPCB Class" "Basic"
 			(at 152.4 104.14 0)
 			(hide yes)
@@ -4757,7 +5416,16 @@
 					(size 1.27 1.27)
 				)
 			)
-		))
+		)
+		(instances
+			(project "hub-tusb8041"
+				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/e0601fe5-3142-4ca1-8cda-161e64bcdd5f"
+					(reference "C63")
+					(unit 1)
+				)
+			)
+		)
+	)
 	(symbol
 		(lib_id "Device:R")
 		(at 165.1 104.14 0)
@@ -4838,15 +5506,6 @@
 				)
 			)
 		)
-		(instances
-			(project "hub-tusb8041"
-				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/e0601fe5-3142-4ca1-8cda-161e64bcdd5f"
-					(reference "R40")
-					(unit 1)
-				)
-			)
-		)
-	
 		(property "JLCPCB Class" "Basic"
 			(at 165.1 104.14 0)
 			(hide yes)
@@ -4864,7 +5523,16 @@
 					(size 1.27 1.27)
 				)
 			)
-		))
+		)
+		(instances
+			(project "hub-tusb8041"
+				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/e0601fe5-3142-4ca1-8cda-161e64bcdd5f"
+					(reference "R40")
+					(unit 1)
+				)
+			)
+		)
+	)
 	(symbol
 		(lib_id "Device:R")
 		(at 177.8 104.14 0)
@@ -4891,7 +5559,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 177.8 104.14 0)
 			(hide yes)
 			(effects
@@ -4900,7 +5568,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8579706000083116032"
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8579706339318288384"
 			(at 177.8 104.14 0)
 			(hide yes)
 			(effects
@@ -4918,7 +5586,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25769"
+		(property "LCSC" "C23352"
 			(at 177.8 104.14 0)
 			(hide yes)
 			(effects
@@ -4927,7 +5595,7 @@
 				)
 			)
 		)
-		(property "MPN" "0402WGF2402TCE"
+		(property "MPN" "0603WAF2402T5E"
 			(at 177.8 104.14 0)
 			(hide yes)
 			(effects
@@ -4945,16 +5613,7 @@
 				)
 			)
 		)
-		(instances
-			(project "hub-tusb8041"
-				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/e0601fe5-3142-4ca1-8cda-161e64bcdd5f"
-					(reference "R41")
-					(unit 1)
-				)
-			)
-		)
-	
-		(property "JLCPCB Class" "Preferred"
+		(property "JLCPCB Class" "Basic"
 			(at 177.8 104.14 0)
 			(hide yes)
 			(effects
@@ -4971,7 +5630,16 @@
 					(size 1.27 1.27)
 				)
 			)
-		))
+		)
+		(instances
+			(project "hub-tusb8041"
+				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/e0601fe5-3142-4ca1-8cda-161e64bcdd5f"
+					(reference "R41")
+					(unit 1)
+				)
+			)
+		)
+	)
 	(symbol
 		(lib_id "Jumper:SolderJumper_2_Open")
 		(at 172.72 60.96 0)
@@ -5115,7 +5783,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "TPS2116DRL"
+		(property "Value" "TPS2117DRL"
 			(at 89.408 163.83 0)
 			(effects
 				(font
@@ -5133,7 +5801,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tps2116.pdf"
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tps2117.pdf"
 			(at 88.9 154.94 0)
 			(hide yes)
 			(effects
@@ -5142,7 +5810,7 @@
 				)
 			)
 		)
-		(property "Description" "2 Channnels Power Mux with Manual and Priority Switchover, 1.6-5.5V Input Voltage, 2.5A Output Current, Ron 40 mOhm, SOT-583-8"
+		(property "Description" "2-channel power mux, manual and priority switchover, 1.6-5.5 V, 4 A, 20 mOhm, SOT-583-8, pin-compatible with TPS2116"
 			(at 88.9 154.94 0)
 			(hide yes)
 			(effects
@@ -5151,7 +5819,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C3235557"
+		(property "LCSC" "C22399676"
 			(at 88.9 154.94 0)
 			(hide yes)
 			(effects
@@ -5160,7 +5828,7 @@
 				)
 			)
 		)
-		(property "MPN" "TPS2116DRLR"
+		(property "MPN" "TPS2117DRLR"
 			(at 88.9 154.94 0)
 			(hide yes)
 			(effects
@@ -5178,15 +5846,6 @@
 				)
 			)
 		)
-		(instances
-			(project "hub-tusb8041"
-				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/e0601fe5-3142-4ca1-8cda-161e64bcdd5f"
-					(reference "U11")
-					(unit 1)
-				)
-			)
-		)
-	
 		(property "JLCPCB Class" "Extended"
 			(at 88.9 154.94 0)
 			(hide yes)
@@ -5204,7 +5863,16 @@
 					(size 1.27 1.27)
 				)
 			)
-		))
+		)
+		(instances
+			(project "hub-tusb8041"
+				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/e0601fe5-3142-4ca1-8cda-161e64bcdd5f"
+					(reference "U11")
+					(unit 1)
+				)
+			)
+		)
+	)
 	(symbol
 		(lib_id "Device:R")
 		(at 38.1 193.04 0)
@@ -5223,7 +5891,7 @@
 				)
 			)
 		)
-		(property "Value" "30k"
+		(property "Value" "33k"
 			(at 38.1 193.04 90)
 			(effects
 				(font
@@ -5231,7 +5899,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 38.1 193.04 0)
 			(hide yes)
 			(effects
@@ -5240,7 +5908,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8763494274153357312"
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8579706078424190976"
 			(at 38.1 193.04 0)
 			(hide yes)
 			(effects
@@ -5258,7 +5926,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C2909347"
+		(property "LCSC" "C4216"
 			(at 38.1 193.04 0)
 			(hide yes)
 			(effects
@@ -5267,7 +5935,7 @@
 				)
 			)
 		)
-		(property "MPN" "FRC0402F3002TS"
+		(property "MPN" "0603WAF3302T5E"
 			(at 38.1 193.04 0)
 			(hide yes)
 			(effects
@@ -5276,7 +5944,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "FOJAN"
+		(property "Manufacturer" "UNI ROYAL Uniroyal Elec"
 			(at 38.1 193.04 0)
 			(hide yes)
 			(effects
@@ -5285,16 +5953,7 @@
 				)
 			)
 		)
-		(instances
-			(project "hub-tusb8041"
-				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/e0601fe5-3142-4ca1-8cda-161e64bcdd5f"
-					(reference "R42")
-					(unit 1)
-				)
-			)
-		)
-	
-		(property "JLCPCB Class" "Extended"
+		(property "JLCPCB Class" "Basic"
 			(at 38.1 193.04 0)
 			(hide yes)
 			(effects
@@ -5311,7 +5970,16 @@
 					(size 1.27 1.27)
 				)
 			)
-		))
+		)
+		(instances
+			(project "hub-tusb8041"
+				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/e0601fe5-3142-4ca1-8cda-161e64bcdd5f"
+					(reference "R42")
+					(unit 1)
+				)
+			)
+		)
+	)
 	(symbol
 		(lib_id "Device:R")
 		(at 50.8 193.04 0)
@@ -5392,15 +6060,6 @@
 				)
 			)
 		)
-		(instances
-			(project "hub-tusb8041"
-				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/e0601fe5-3142-4ca1-8cda-161e64bcdd5f"
-					(reference "R43")
-					(unit 1)
-				)
-			)
-		)
-	
 		(property "JLCPCB Class" "Basic"
 			(at 50.8 193.04 0)
 			(hide yes)
@@ -5418,7 +6077,16 @@
 					(size 1.27 1.27)
 				)
 			)
-		))
+		)
+		(instances
+			(project "hub-tusb8041"
+				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/e0601fe5-3142-4ca1-8cda-161e64bcdd5f"
+					(reference "R43")
+					(unit 1)
+				)
+			)
+		)
+	)
 	(symbol
 		(lib_id "Device:R")
 		(at 63.5 193.04 0)
@@ -5499,15 +6167,6 @@
 				)
 			)
 		)
-		(instances
-			(project "hub-tusb8041"
-				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/e0601fe5-3142-4ca1-8cda-161e64bcdd5f"
-					(reference "R44")
-					(unit 1)
-				)
-			)
-		)
-	
 		(property "JLCPCB Class" "Basic"
 			(at 63.5 193.04 0)
 			(hide yes)
@@ -5525,7 +6184,16 @@
 					(size 1.27 1.27)
 				)
 			)
-		))
+		)
+		(instances
+			(project "hub-tusb8041"
+				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/e0601fe5-3142-4ca1-8cda-161e64bcdd5f"
+					(reference "R44")
+					(unit 1)
+				)
+			)
+		)
+	)
 	(symbol
 		(lib_id "Device:C")
 		(at 76.2 193.04 0)
@@ -5608,15 +6276,6 @@
 				)
 			)
 		)
-		(instances
-			(project "hub-tusb8041"
-				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/e0601fe5-3142-4ca1-8cda-161e64bcdd5f"
-					(reference "C64")
-					(unit 1)
-				)
-			)
-		)
-	
 		(property "JLCPCB Class" "Basic"
 			(at 76.2 193.04 0)
 			(hide yes)
@@ -5634,9 +6293,18 @@
 					(size 1.27 1.27)
 				)
 			)
-		))
+		)
+		(instances
+			(project "hub-tusb8041"
+				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/e0601fe5-3142-4ca1-8cda-161e64bcdd5f"
+					(reference "C64")
+					(unit 1)
+				)
+			)
+		)
+	)
 	(symbol
-		(lib_id "Device:C_Polarized")
+		(lib_id "Device:C")
 		(at 88.9 193.04 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -5654,7 +6322,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "220uF 6.3V"
+		(property "Value" "100uF"
 			(at 89.535 195.58 0)
 			(effects
 				(font
@@ -5663,7 +6331,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:CP_Elec_6.3x5.4"
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
 			(at 88.9 193.04 0)
 			(hide yes)
 			(effects
@@ -5672,7 +6340,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8757291449756983296"
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8586178582331215872"
 			(at 88.9 193.04 0)
 			(hide yes)
 			(effects
@@ -5681,7 +6349,7 @@
 				)
 			)
 		)
-		(property "Description" "Polarized capacitor"
+		(property "Description" "Unpolarized capacitor"
 			(at 88.9 193.04 0)
 			(hide yes)
 			(effects
@@ -5690,7 +6358,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C3345"
+		(property "LCSC" "C15008"
 			(at 88.9 193.04 0)
 			(hide yes)
 			(effects
@@ -5699,7 +6367,7 @@
 				)
 			)
 		)
-		(property "MPN" "RVT1A221M0605"
+		(property "MPN" "CL31A107MQHNNNE"
 			(at 88.9 193.04 0)
 			(hide yes)
 			(effects
@@ -5708,7 +6376,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Honor Elec"
+		(property "Manufacturer" "Samsung Electro Mechanics"
 			(at 88.9 193.04 0)
 			(hide yes)
 			(effects
@@ -5717,16 +6385,7 @@
 				)
 			)
 		)
-		(instances
-			(project "hub-tusb8041"
-				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/e0601fe5-3142-4ca1-8cda-161e64bcdd5f"
-					(reference "C65")
-					(unit 1)
-				)
-			)
-		)
-	
-		(property "JLCPCB Class" "Extended"
+		(property "JLCPCB Class" "Basic"
 			(at 88.9 193.04 0)
 			(hide yes)
 			(effects
@@ -5743,7 +6402,16 @@
 					(size 1.27 1.27)
 				)
 			)
-		))
+		)
+		(instances
+			(project "hub-tusb8041"
+				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/e0601fe5-3142-4ca1-8cda-161e64bcdd5f"
+					(reference "C65")
+					(unit 1)
+				)
+			)
+		)
+	)
 	(symbol
 		(lib_id "Device:C")
 		(at 101.6 193.04 0)
@@ -5826,15 +6494,6 @@
 				)
 			)
 		)
-		(instances
-			(project "hub-tusb8041"
-				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/e0601fe5-3142-4ca1-8cda-161e64bcdd5f"
-					(reference "C66")
-					(unit 1)
-				)
-			)
-		)
-	
 		(property "JLCPCB Class" "Basic"
 			(at 101.6 193.04 0)
 			(hide yes)
@@ -5852,7 +6511,16 @@
 					(size 1.27 1.27)
 				)
 			)
-		))
+		)
+		(instances
+			(project "hub-tusb8041"
+				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/e0601fe5-3142-4ca1-8cda-161e64bcdd5f"
+					(reference "C66")
+					(unit 1)
+				)
+			)
+		)
+	)
 	(symbol
 		(lib_id "Device:R")
 		(at 114.3 193.04 0)
@@ -5933,15 +6601,6 @@
 				)
 			)
 		)
-		(instances
-			(project "hub-tusb8041"
-				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/e0601fe5-3142-4ca1-8cda-161e64bcdd5f"
-					(reference "R45")
-					(unit 1)
-				)
-			)
-		)
-	
 		(property "JLCPCB Class" "Basic"
 			(at 114.3 193.04 0)
 			(hide yes)
@@ -5959,7 +6618,16 @@
 					(size 1.27 1.27)
 				)
 			)
-		))
+		)
+		(instances
+			(project "hub-tusb8041"
+				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/e0601fe5-3142-4ca1-8cda-161e64bcdd5f"
+					(reference "R45")
+					(unit 1)
+				)
+			)
+		)
+	)
 	(symbol
 		(lib_id "Device:R")
 		(at 127 193.04 0)
@@ -6040,15 +6708,6 @@
 				)
 			)
 		)
-		(instances
-			(project "hub-tusb8041"
-				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/e0601fe5-3142-4ca1-8cda-161e64bcdd5f"
-					(reference "R46")
-					(unit 1)
-				)
-			)
-		)
-	
 		(property "JLCPCB Class" "Basic"
 			(at 127 193.04 0)
 			(hide yes)
@@ -6066,7 +6725,16 @@
 					(size 1.27 1.27)
 				)
 			)
-		))
+		)
+		(instances
+			(project "hub-tusb8041"
+				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/e0601fe5-3142-4ca1-8cda-161e64bcdd5f"
+					(reference "R46")
+					(unit 1)
+				)
+			)
+		)
+	)
 	(symbol
 		(lib_id "Device:C")
 		(at 139.7 193.04 0)
@@ -6149,15 +6817,6 @@
 				)
 			)
 		)
-		(instances
-			(project "hub-tusb8041"
-				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/e0601fe5-3142-4ca1-8cda-161e64bcdd5f"
-					(reference "C67")
-					(unit 1)
-				)
-			)
-		)
-	
 		(property "JLCPCB Class" "Basic"
 			(at 139.7 193.04 0)
 			(hide yes)
@@ -6175,7 +6834,16 @@
 					(size 1.27 1.27)
 				)
 			)
-		))
+		)
+		(instances
+			(project "hub-tusb8041"
+				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/e0601fe5-3142-4ca1-8cda-161e64bcdd5f"
+					(reference "C67")
+					(unit 1)
+				)
+			)
+		)
+	)
 	(symbol
 		(lib_id "Jumper:SolderJumper_2_Open")
 		(at 137.16 147.32 0)
@@ -6380,15 +7048,6 @@
 				)
 			)
 		)
-		(instances
-			(project "hub-tusb8041"
-				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/e0601fe5-3142-4ca1-8cda-161e64bcdd5f"
-					(reference "R47")
-					(unit 1)
-				)
-			)
-		)
-	
 		(property "JLCPCB Class" "Extended"
 			(at 185.42 154.94 0)
 			(hide yes)
@@ -6406,7 +7065,16 @@
 					(size 1.27 1.27)
 				)
 			)
-		))
+		)
+		(instances
+			(project "hub-tusb8041"
+				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/e0601fe5-3142-4ca1-8cda-161e64bcdd5f"
+					(reference "R47")
+					(unit 1)
+				)
+			)
+		)
+	)
 	(symbol
 		(lib_id "Device:C")
 		(at 198.12 154.94 0)
@@ -6489,15 +7157,6 @@
 				)
 			)
 		)
-		(instances
-			(project "hub-tusb8041"
-				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/e0601fe5-3142-4ca1-8cda-161e64bcdd5f"
-					(reference "C68")
-					(unit 1)
-				)
-			)
-		)
-	
 		(property "JLCPCB Class" "Basic"
 			(at 198.12 154.94 0)
 			(hide yes)
@@ -6515,7 +7174,16 @@
 					(size 1.27 1.27)
 				)
 			)
-		))
+		)
+		(instances
+			(project "hub-tusb8041"
+				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/e0601fe5-3142-4ca1-8cda-161e64bcdd5f"
+					(reference "C68")
+					(unit 1)
+				)
+			)
+		)
+	)
 	(symbol
 		(lib_id "Device:C")
 		(at 210.82 154.94 0)
@@ -6598,15 +7266,6 @@
 				)
 			)
 		)
-		(instances
-			(project "hub-tusb8041"
-				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/e0601fe5-3142-4ca1-8cda-161e64bcdd5f"
-					(reference "C69")
-					(unit 1)
-				)
-			)
-		)
-	
 		(property "JLCPCB Class" "Basic"
 			(at 210.82 154.94 0)
 			(hide yes)
@@ -6624,7 +7283,16 @@
 					(size 1.27 1.27)
 				)
 			)
-		))
+		)
+		(instances
+			(project "hub-tusb8041"
+				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/e0601fe5-3142-4ca1-8cda-161e64bcdd5f"
+					(reference "C69")
+					(unit 1)
+				)
+			)
+		)
+	)
 	(symbol
 		(lib_id "Amplifier_Current:INA180A2")
 		(at 238.76 154.94 0)
@@ -6707,15 +7375,6 @@
 				)
 			)
 		)
-		(instances
-			(project "hub-tusb8041"
-				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/e0601fe5-3142-4ca1-8cda-161e64bcdd5f"
-					(reference "U12")
-					(unit 1)
-				)
-			)
-		)
-	
 		(property "JLCPCB Class" "Extended"
 			(at 238.76 154.94 0)
 			(hide yes)
@@ -6733,7 +7392,16 @@
 					(size 1.27 1.27)
 				)
 			)
-		))
+		)
+		(instances
+			(project "hub-tusb8041"
+				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/e0601fe5-3142-4ca1-8cda-161e64bcdd5f"
+					(reference "U12")
+					(unit 1)
+				)
+			)
+		)
+	)
 	(symbol
 		(lib_id "Regulator_Linear:AP2112K-3.3")
 		(at 317.5 60.96 0)
@@ -6816,15 +7484,6 @@
 				)
 			)
 		)
-		(instances
-			(project "hub-tusb8041"
-				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/e0601fe5-3142-4ca1-8cda-161e64bcdd5f"
-					(reference "U13")
-					(unit 1)
-				)
-			)
-		)
-	
 		(property "JLCPCB Class" "Extended"
 			(at 317.5 60.96 0)
 			(hide yes)
@@ -6842,7 +7501,16 @@
 					(size 1.27 1.27)
 				)
 			)
-		))
+		)
+		(instances
+			(project "hub-tusb8041"
+				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/e0601fe5-3142-4ca1-8cda-161e64bcdd5f"
+					(reference "U13")
+					(unit 1)
+				)
+			)
+		)
+	)
 	(symbol
 		(lib_id "Device:D_Schottky")
 		(at 281.94 104.14 90)
@@ -6923,15 +7591,6 @@
 				)
 			)
 		)
-		(instances
-			(project "hub-tusb8041"
-				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/e0601fe5-3142-4ca1-8cda-161e64bcdd5f"
-					(reference "D7")
-					(unit 1)
-				)
-			)
-		)
-	
 		(property "JLCPCB Class" "Preferred"
 			(at 281.94 104.14 0)
 			(hide yes)
@@ -6949,7 +7608,16 @@
 					(size 1.27 1.27)
 				)
 			)
-		))
+		)
+		(instances
+			(project "hub-tusb8041"
+				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/e0601fe5-3142-4ca1-8cda-161e64bcdd5f"
+					(reference "D7")
+					(unit 1)
+				)
+			)
+		)
+	)
 	(symbol
 		(lib_id "Device:D_Schottky")
 		(at 297.18 104.14 90)
@@ -7030,15 +7698,6 @@
 				)
 			)
 		)
-		(instances
-			(project "hub-tusb8041"
-				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/e0601fe5-3142-4ca1-8cda-161e64bcdd5f"
-					(reference "D8")
-					(unit 1)
-				)
-			)
-		)
-	
 		(property "JLCPCB Class" "Preferred"
 			(at 297.18 104.14 0)
 			(hide yes)
@@ -7056,7 +7715,16 @@
 					(size 1.27 1.27)
 				)
 			)
-		))
+		)
+		(instances
+			(project "hub-tusb8041"
+				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/e0601fe5-3142-4ca1-8cda-161e64bcdd5f"
+					(reference "D8")
+					(unit 1)
+				)
+			)
+		)
+	)
 	(symbol
 		(lib_id "Device:C")
 		(at 312.42 104.14 0)
@@ -7139,15 +7807,6 @@
 				)
 			)
 		)
-		(instances
-			(project "hub-tusb8041"
-				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/e0601fe5-3142-4ca1-8cda-161e64bcdd5f"
-					(reference "C70")
-					(unit 1)
-				)
-			)
-		)
-	
 		(property "JLCPCB Class" "Basic"
 			(at 312.42 104.14 0)
 			(hide yes)
@@ -7165,7 +7824,16 @@
 					(size 1.27 1.27)
 				)
 			)
-		))
+		)
+		(instances
+			(project "hub-tusb8041"
+				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/e0601fe5-3142-4ca1-8cda-161e64bcdd5f"
+					(reference "C70")
+					(unit 1)
+				)
+			)
+		)
+	)
 	(symbol
 		(lib_id "Device:C")
 		(at 327.66 104.14 0)
@@ -7248,15 +7916,6 @@
 				)
 			)
 		)
-		(instances
-			(project "hub-tusb8041"
-				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/e0601fe5-3142-4ca1-8cda-161e64bcdd5f"
-					(reference "C71")
-					(unit 1)
-				)
-			)
-		)
-	
 		(property "JLCPCB Class" "Basic"
 			(at 327.66 104.14 0)
 			(hide yes)
@@ -7274,7 +7933,16 @@
 					(size 1.27 1.27)
 				)
 			)
-		))
+		)
+		(instances
+			(project "hub-tusb8041"
+				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/e0601fe5-3142-4ca1-8cda-161e64bcdd5f"
+					(reference "C71")
+					(unit 1)
+				)
+			)
+		)
+	)
 	(symbol
 		(lib_id "Connector:TestPoint")
 		(at 185.42 193.04 0)
@@ -10537,6 +11205,2637 @@
 			(project "hub-tusb8041"
 				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/e0601fe5-3142-4ca1-8cda-161e64bcdd5f"
 					(reference "#PWR0174")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 38.1 228.6 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "5bdd4bfb-165b-40ba-9d26-4d4e7894c03c")
+		(property "Reference" "C146"
+			(at 38.735 226.06 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100uF"
+			(at 38.735 231.14 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
+			(at 38.1 228.6 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8586178582331215872"
+			(at 38.1 228.6 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 38.1 228.6 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Class" "Basic"
+			(at 38.1 228.6 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB PCBA" "Economic and Standard"
+			(at 38.1 228.6 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C15008"
+			(at 38.1 228.6 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL31A107MQHNNNE"
+			(at 38.1 228.6 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro Mechanics"
+			(at 38.1 228.6 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "hub-tusb8041"
+				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/e0601fe5-3142-4ca1-8cda-161e64bcdd5f"
+					(reference "C146")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 50.8 228.6 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "109acaf4-3e24-4a8a-8675-9aed1180e433")
+		(property "Reference" "C147"
+			(at 51.435 226.06 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100uF"
+			(at 51.435 231.14 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
+			(at 50.8 228.6 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8586178582331215872"
+			(at 50.8 228.6 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 50.8 228.6 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Class" "Basic"
+			(at 50.8 228.6 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB PCBA" "Economic and Standard"
+			(at 50.8 228.6 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C15008"
+			(at 50.8 228.6 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL31A107MQHNNNE"
+			(at 50.8 228.6 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro Mechanics"
+			(at 50.8 228.6 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "hub-tusb8041"
+				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/e0601fe5-3142-4ca1-8cda-161e64bcdd5f"
+					(reference "C147")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 63.5 228.6 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "d4dc3442-3516-4a3b-87f2-ad7e33c57333")
+		(property "Reference" "C148"
+			(at 64.135 226.06 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100uF"
+			(at 64.135 231.14 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
+			(at 63.5 228.6 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8586178582331215872"
+			(at 63.5 228.6 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 63.5 228.6 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Class" "Basic"
+			(at 63.5 228.6 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB PCBA" "Economic and Standard"
+			(at 63.5 228.6 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C15008"
+			(at 63.5 228.6 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL31A107MQHNNNE"
+			(at 63.5 228.6 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro Mechanics"
+			(at 63.5 228.6 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "hub-tusb8041"
+				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/e0601fe5-3142-4ca1-8cda-161e64bcdd5f"
+					(reference "C148")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 76.2 228.6 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "43a2f253-3150-4358-a9fc-89860c0169c8")
+		(property "Reference" "C149"
+			(at 76.835 226.06 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100uF"
+			(at 76.835 231.14 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
+			(at 76.2 228.6 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8586178582331215872"
+			(at 76.2 228.6 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 76.2 228.6 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Class" "Basic"
+			(at 76.2 228.6 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB PCBA" "Economic and Standard"
+			(at 76.2 228.6 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C15008"
+			(at 76.2 228.6 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL31A107MQHNNNE"
+			(at 76.2 228.6 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro Mechanics"
+			(at 76.2 228.6 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "hub-tusb8041"
+				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/e0601fe5-3142-4ca1-8cda-161e64bcdd5f"
+					(reference "C149")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+5V")
+		(at 38.1 224.79 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "fd940a9d-a522-49dc-bf98-4e6a178cc228")
+		(property "Reference" "#PWR0349"
+			(at 38.1 228.6 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+5V"
+			(at 38.1 221.234 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 38.1 224.79 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 38.1 224.79 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
+			(at 38.1 224.79 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "hub-tusb8041"
+				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/e0601fe5-3142-4ca1-8cda-161e64bcdd5f"
+					(reference "#PWR0349")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 38.1 232.41 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "58ecc363-c820-4985-9330-cc28f6217978")
+		(property "Reference" "#PWR0350"
+			(at 38.1 238.76 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 38.1 236.22 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 38.1 232.41 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 38.1 232.41 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 38.1 232.41 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "hub-tusb8041"
+				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/e0601fe5-3142-4ca1-8cda-161e64bcdd5f"
+					(reference "#PWR0350")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+5V")
+		(at 50.8 224.79 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "1a6fe55b-6f98-4e3f-8b07-3a48a4118e2e")
+		(property "Reference" "#PWR0377"
+			(at 50.8 228.6 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+5V"
+			(at 50.8 221.234 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 50.8 224.79 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 50.8 224.79 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
+			(at 50.8 224.79 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "hub-tusb8041"
+				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/e0601fe5-3142-4ca1-8cda-161e64bcdd5f"
+					(reference "#PWR0377")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 50.8 232.41 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "a22bd291-05ce-4783-9041-ad5a6320699e")
+		(property "Reference" "#PWR0388"
+			(at 50.8 238.76 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 50.8 236.22 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 50.8 232.41 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 50.8 232.41 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 50.8 232.41 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "hub-tusb8041"
+				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/e0601fe5-3142-4ca1-8cda-161e64bcdd5f"
+					(reference "#PWR0388")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+5V")
+		(at 63.5 224.79 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f19bf8c3-fb3b-4664-8032-cdb36967d0fd")
+		(property "Reference" "#PWR0389"
+			(at 63.5 228.6 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+5V"
+			(at 63.5 221.234 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 63.5 224.79 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 63.5 224.79 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
+			(at 63.5 224.79 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "hub-tusb8041"
+				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/e0601fe5-3142-4ca1-8cda-161e64bcdd5f"
+					(reference "#PWR0389")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 63.5 232.41 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "9b542430-d4ad-4eac-b42b-6f064f18a6d6")
+		(property "Reference" "#PWR0390"
+			(at 63.5 238.76 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 63.5 236.22 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 63.5 232.41 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 63.5 232.41 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 63.5 232.41 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "hub-tusb8041"
+				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/e0601fe5-3142-4ca1-8cda-161e64bcdd5f"
+					(reference "#PWR0390")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+5V")
+		(at 76.2 224.79 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "4d369ab6-0130-485e-86cb-53ec8546d9cb")
+		(property "Reference" "#PWR0391"
+			(at 76.2 228.6 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+5V"
+			(at 76.2 221.234 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 76.2 224.79 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 76.2 224.79 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
+			(at 76.2 224.79 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "hub-tusb8041"
+				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/e0601fe5-3142-4ca1-8cda-161e64bcdd5f"
+					(reference "#PWR0391")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 76.2 232.41 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "39821552-b9af-4b0a-90a5-ccb0773c4585")
+		(property "Reference" "#PWR0392"
+			(at 76.2 238.76 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 76.2 236.22 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 76.2 232.41 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 76.2 232.41 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 76.2 232.41 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "hub-tusb8041"
+				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/e0601fe5-3142-4ca1-8cda-161e64bcdd5f"
+					(reference "#PWR0392")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 152.4 193.04 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "a79f6038-0b1c-4987-bd8a-00110753efae")
+		(property "Reference" "C150"
+			(at 153.035 190.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "1uF"
+			(at 153.035 195.58 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(at 152.4 193.04 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8579707174974914560"
+			(at 152.4 193.04 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 152.4 193.04 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C52923"
+			(at 152.4 193.04 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL05A105KA5NQNC"
+			(at 152.4 193.04 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro Mechanics"
+			(at 152.4 193.04 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Class" "Basic"
+			(at 152.4 193.04 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB PCBA" "Economic and Standard"
+			(at 152.4 193.04 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "hub-tusb8041"
+				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/e0601fe5-3142-4ca1-8cda-161e64bcdd5f"
+					(reference "C150")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 139.7 228.6 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "81ddf100-d15e-4ee3-a272-83c07ed63bf6")
+		(property "Reference" "R124"
+			(at 141.732 228.6 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "1R"
+			(at 139.7 228.6 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+			(at 139.7 228.6 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8579706684228489216"
+			(at 139.7 228.6 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 139.7 228.6 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25271"
+			(at 139.7 228.6 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0805W8F100KT5E"
+			(at 139.7 228.6 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 139.7 228.6 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Class" "Basic"
+			(at 139.7 228.6 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB PCBA" "Economic and Standard"
+			(at 139.7 228.6 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "hub-tusb8041"
+				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/e0601fe5-3142-4ca1-8cda-161e64bcdd5f"
+					(reference "R124")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 152.4 228.6 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "2ea59fbb-fb95-455e-b8fe-ca6f5003a1d9")
+		(property "Reference" "C153"
+			(at 153.035 226.06 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "4.7uF 25V"
+			(at 153.035 231.14 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+			(at 152.4 228.6 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8556213325555400704"
+			(at 152.4 228.6 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 152.4 228.6 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C1779"
+			(at 152.4 228.6 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL21A475KAQNNNE"
+			(at 152.4 228.6 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 152.4 228.6 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Class" "Basic"
+			(at 152.4 228.6 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB PCBA" "Economic and Standard"
+			(at 152.4 228.6 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "hub-tusb8041"
+				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/e0601fe5-3142-4ca1-8cda-161e64bcdd5f"
+					(reference "C153")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 152.4 199.39 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f4cb7c8b-a95f-468d-aa7d-16000046407c")
+		(property "Reference" "#PWR0393"
+			(at 152.4 205.74 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 152.4 203.2 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 152.4 199.39 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 152.4 199.39 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 152.4 199.39 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "hub-tusb8041"
+				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/e0601fe5-3142-4ca1-8cda-161e64bcdd5f"
+					(reference "#PWR0393")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 152.4 234.95 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "a1203c6c-335b-40ee-86da-6adb43689a85")
+		(property "Reference" "#PWR0394"
+			(at 152.4 241.3 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 152.4 238.76 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 152.4 234.95 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 152.4 234.95 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 152.4 234.95 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "hub-tusb8041"
+				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/e0601fe5-3142-4ca1-8cda-161e64bcdd5f"
+					(reference "#PWR0394")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "usbhub:ETA7014S2G")
+		(at 304.8 190.5 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "1ea5c794-dcdb-45e3-abef-986af768a569")
+		(property "Reference" "U44"
+			(at 304.8 180.34 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "ETA7014S2G"
+			(at 304.8 198.12 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-6"
+			(at 304.8 190.5 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8590904849909432320"
+			(at 304.8 190.5 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "36 V overvoltage protection switch, 5 A, adjustable cutoff, SOT-23-6"
+			(at 304.8 190.5 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Class" "Extended"
+			(at 304.8 190.5 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB PCBA" "Economic and Standard"
+			(at 304.8 190.5 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C7465500"
+			(at 304.8 190.5 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "ETA7014S2G"
+			(at 304.8 190.5 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "ETA Solutions"
+			(at 304.8 190.5 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "hub-tusb8041"
+				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/e0601fe5-3142-4ca1-8cda-161e64bcdd5f"
+					(reference "U44")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 281.94 215.9 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "0487111d-14e9-4aa4-a77a-c4a0e53fe7d9")
+		(property "Reference" "C154"
+			(at 282.575 213.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "1uF 50V"
+			(at 282.575 218.44 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 281.94 215.9 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8556213788459761664"
+			(at 281.94 215.9 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 281.94 215.9 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C15849"
+			(at 281.94 215.9 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL10A105KB8NNNC"
+			(at 281.94 215.9 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro Mechanics"
+			(at 281.94 215.9 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Class" "Basic"
+			(at 281.94 215.9 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB PCBA" "Economic and Standard"
+			(at 281.94 215.9 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "hub-tusb8041"
+				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/e0601fe5-3142-4ca1-8cda-161e64bcdd5f"
+					(reference "C154")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 294.64 215.9 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "2d55f2ba-a2a4-4a5e-accd-c3c7fcd0cef5")
+		(property "Reference" "R125"
+			(at 296.672 215.9 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "100"
+			(at 294.64 215.9 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 294.64 215.9 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8579705907481001984"
+			(at 294.64 215.9 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 294.64 215.9 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25076"
+			(at 294.64 215.9 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0402WGF1000TCE"
+			(at 294.64 215.9 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI ROYAL Uniroyal Elec"
+			(at 294.64 215.9 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Class" "Basic"
+			(at 294.64 215.9 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB PCBA" "Economic and Standard"
+			(at 294.64 215.9 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "hub-tusb8041"
+				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/e0601fe5-3142-4ca1-8cda-161e64bcdd5f"
+					(reference "R125")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 307.34 215.9 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b0f6ee45-6dcb-416a-9e7c-48489736069c")
+		(property "Reference" "C155"
+			(at 307.975 213.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "1uF"
+			(at 307.975 218.44 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(at 307.34 215.9 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8579707174974914560"
+			(at 307.34 215.9 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 307.34 215.9 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C52923"
+			(at 307.34 215.9 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL05A105KA5NQNC"
+			(at 307.34 215.9 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro Mechanics"
+			(at 307.34 215.9 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Class" "Basic"
+			(at 307.34 215.9 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB PCBA" "Economic and Standard"
+			(at 307.34 215.9 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "hub-tusb8041"
+				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/e0601fe5-3142-4ca1-8cda-161e64bcdd5f"
+					(reference "C155")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 320.04 215.9 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "df3d0e55-ad73-450b-a6da-f162ee2dfeb1")
+		(property "Reference" "R126"
+			(at 322.072 215.9 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "51k"
+			(at 320.04 215.9 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 320.04 215.9 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8568525518196965376"
+			(at 320.04 215.9 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 320.04 215.9 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25794"
+			(at 320.04 215.9 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0402WGF5102TCE"
+			(at 320.04 215.9 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI ROYAL Uniroyal Elec"
+			(at 320.04 215.9 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Class" "Basic"
+			(at 320.04 215.9 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB PCBA" "Economic and Standard"
+			(at 320.04 215.9 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "hub-tusb8041"
+				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/e0601fe5-3142-4ca1-8cda-161e64bcdd5f"
+					(reference "R126")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 332.74 215.9 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "611e15db-41ef-4a34-8a69-24411d45acd6")
+		(property "Reference" "R127"
+			(at 334.772 215.9 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "15k"
+			(at 332.74 215.9 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 332.74 215.9 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8579705971410853888"
+			(at 332.74 215.9 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 332.74 215.9 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25756"
+			(at 332.74 215.9 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0402WGF1502TCE"
+			(at 332.74 215.9 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI ROYAL Uniroyal Elec"
+			(at 332.74 215.9 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Class" "Basic"
+			(at 332.74 215.9 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB PCBA" "Economic and Standard"
+			(at 332.74 215.9 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "hub-tusb8041"
+				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/e0601fe5-3142-4ca1-8cda-161e64bcdd5f"
+					(reference "R127")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 345.44 215.9 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "ee145b88-3bca-4b47-b733-a09cab17814f")
+		(property "Reference" "C156"
+			(at 346.075 213.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "1uF"
+			(at 346.075 218.44 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(at 345.44 215.9 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8579707174974914560"
+			(at 345.44 215.9 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 345.44 215.9 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C52923"
+			(at 345.44 215.9 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL05A105KA5NQNC"
+			(at 345.44 215.9 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro Mechanics"
+			(at 345.44 215.9 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Class" "Basic"
+			(at 345.44 215.9 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB PCBA" "Economic and Standard"
+			(at 345.44 215.9 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "hub-tusb8041"
+				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/e0601fe5-3142-4ca1-8cda-161e64bcdd5f"
+					(reference "C156")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 281.94 222.25 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "d5dfc9d9-20d9-4f49-9802-d3175892a807")
+		(property "Reference" "#PWR0397"
+			(at 281.94 228.6 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 281.94 226.06 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 281.94 222.25 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 281.94 222.25 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 281.94 222.25 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "hub-tusb8041"
+				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/e0601fe5-3142-4ca1-8cda-161e64bcdd5f"
+					(reference "#PWR0397")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 307.34 222.25 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "bdafffe0-003c-4d61-957b-325e7d764e64")
+		(property "Reference" "#PWR0398"
+			(at 307.34 228.6 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 307.34 226.06 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 307.34 222.25 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 307.34 222.25 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 307.34 222.25 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "hub-tusb8041"
+				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/e0601fe5-3142-4ca1-8cda-161e64bcdd5f"
+					(reference "#PWR0398")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 332.74 222.25 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "05499444-8654-4921-a86d-7c0790de2d7b")
+		(property "Reference" "#PWR0399"
+			(at 332.74 228.6 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 332.74 226.06 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 332.74 222.25 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 332.74 222.25 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 332.74 222.25 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "hub-tusb8041"
+				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/e0601fe5-3142-4ca1-8cda-161e64bcdd5f"
+					(reference "#PWR0399")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 345.44 222.25 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "de431a7b-8fe6-4ffd-928a-321365769427")
+		(property "Reference" "#PWR0400"
+			(at 345.44 228.6 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 345.44 226.06 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 345.44 222.25 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 345.44 222.25 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 345.44 222.25 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "hub-tusb8041"
+				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/e0601fe5-3142-4ca1-8cda-161e64bcdd5f"
+					(reference "#PWR0400")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 317.5 193.04 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "25458eea-bdf5-4782-9224-fd6471857f1b")
+		(property "Reference" "#PWR0401"
+			(at 317.5 199.39 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 317.5 196.85 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 317.5 193.04 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 317.5 193.04 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 317.5 193.04 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "hub-tusb8041"
+				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/e0601fe5-3142-4ca1-8cda-161e64bcdd5f"
+					(reference "#PWR0401")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 238.76 223.52 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "ffc400d4-e094-4568-9da9-2eda7028c95f")
+		(property "Reference" "#FLG010"
+			(at 238.76 221.615 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 238.76 219.71 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 238.76 223.52 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 238.76 223.52 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 238.76 223.52 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "hub-tusb8041"
+				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/e0601fe5-3142-4ca1-8cda-161e64bcdd5f"
+					(reference "#FLG010")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 45.72 167.64 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "916cd8eb-e5e3-4f1d-9a95-bb3f65c29a66")
+		(property "Reference" "R128"
+			(at 47.752 167.64 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "200k"
+			(at 45.72 167.64 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 45.72 167.64 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8579705982873886720"
+			(at 45.72 167.64 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 45.72 167.64 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25764"
+			(at 45.72 167.64 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0402WGF2003TCE"
+			(at 45.72 167.64 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI ROYAL Uniroyal Elec"
+			(at 45.72 167.64 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Class" "Basic"
+			(at 45.72 167.64 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB PCBA" "Economic and Standard"
+			(at 45.72 167.64 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "hub-tusb8041"
+				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/e0601fe5-3142-4ca1-8cda-161e64bcdd5f"
+					(reference "R128")
 					(unit 1)
 				)
 			)

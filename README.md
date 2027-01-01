@@ -60,6 +60,8 @@ status LED, one LED per port and red LEDs for faults.
 ## Files
 
 - `lib/`: symbols, footprints and 3D models used by both projects
+- `hub-tusb8041/simulation/`: [simulations](hub-tusb8041/simulation/) of the converters and the switchover
+  between charger and PC
 - `hub-ch634x/enclosure/`: case for the board with the USB-C charger input or with
   the barrel jack (`-jack`), as STL and STEP files. To regenerate them after a board change (needs
   [uv](https://docs.astral.sh/uv/) and `kicad-cli`; `--web` also updates the 3D

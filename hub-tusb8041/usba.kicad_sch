@@ -2625,6 +2625,460 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Power_Protection:SP0502BAHT"
+			(pin_names
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "D"
+				(at 5.715 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "SP0502BAHT"
+				(at 5.715 0.635 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+				(at 5.715 -1.27 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Datasheet" "http://www.littelfuse.com/~/media/files/littelfuse/technical%20resources/documents/data%20sheets/sp05xxba.pdf"
+				(at 3.175 3.175 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "TVS Diode Array, 5.5V Standoff, 2 Channels, SOT-23 package"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "usb esd protection suppression transient"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "SOT?23*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "SP0502BAHT_0_0"
+				(pin passive line
+					(at 0 -5.08 90)
+					(length 2.54)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "SP0502BAHT_0_1"
+				(rectangle
+					(start -4.445 2.54)
+					(end 4.445 -2.54)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(polyline
+					(pts
+						(xy -3.302 1.016) (xy -3.302 1.27) (xy -1.905 1.27) (xy -1.778 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.54 2.54) (xy -2.54 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.54 1.27) (xy -2.54 -1.27) (xy 2.54 -1.27) (xy 2.54 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.54 1.27) (xy -1.905 0) (xy -3.175 0) (xy -2.54 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -1.27) (xy 0 -2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 0 -1.27)
+					(radius 0.254)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.778 1.016) (xy 1.778 1.27) (xy 3.175 1.27) (xy 3.302 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 2.54) (xy 2.54 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 1.27) (xy 1.905 0) (xy 3.175 0) (xy 2.54 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "SP0502BAHT_1_1"
+				(pin passive line
+					(at -2.54 5.08 270)
+					(length 2.54)
+					(name "K"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 2.54 5.08 270)
+					(length 2.54)
+					(name "K"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Diode:1N4148WS"
+			(property "Reference" "D"
+				(at 0 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "1N4148WS"
+				(at 0 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "Diode_SMD:D_SOD-323"
+				(at 0 -4.445 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.vishay.com/docs/85751/1n4148ws.pdf"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "75V 0.15A Fast switching Diode, SOD-323"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "diode"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "D*SOD?323*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(embedded_fonts no)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Sim.Device" "D"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Sim.Pins" "1=K 2=A"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "1N4148WS_0_1"
+				(polyline
+					(pts
+						(xy -1.27 1.27) (xy -1.27 -1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 1.27) (xy 1.27 -1.27) (xy -1.27 0) (xy 1.27 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 0) (xy -1.27 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "1N4148WS_1_1"
+				(pin passive line
+					(at -3.81 0 0)
+					(length 2.54)
+					(name "K"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 3.81 0 180)
+					(length 2.54)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+		)
 	)
 	(junction
 		(at 38.1 157.48)
@@ -2756,7 +3210,93 @@
 		)
 		(uuid "e7a18e0a-3ed0-4b3d-9333-46da288a5ae8")
 	)
-	(label "A3_ILIM"
+	(wire
+		(pts
+			(xy 114.3 74.93) (xy 114.3 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "71ddbd85-b89e-4d4a-ab17-2d5ec061e4fb")
+	)
+	(text "USB-A port 1"
+		(at 38 25 0)
+		(effects
+			(font
+				(size 2.54 2.54)
+				(bold yes)
+			)
+			(justify left top)
+		)
+		(uuid "1ca8532a-7968-4b22-aeaa-c737a86771ae")
+	)
+	(text "USB-A port 2"
+		(at 178 25 0)
+		(effects
+			(font
+				(size 2.54 2.54)
+				(bold yes)
+			)
+			(justify left top)
+		)
+		(uuid "60721e47-6a8a-4b90-97ff-a17cd9b10a3b")
+	)
+	(text "24k: about 1.1 A limit. Works without STM32."
+		(at 38 31 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "ee5cafde-bfab-4265-90ae-11a6c976e82b")
+	)
+	(text "PLACEMENT: C130: directly at U34 pin 1.   R102: directly at U34 pin 5 (ILIM), short trace.\nC131, C132: directly at the VBUS pin of J7.   U34: near J7.\nD15, D16: at the board edge next to J7."
+		(at 25 106 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 200 80 0 1)
+			)
+			(justify left top)
+		)
+		(uuid "046ed81d-f7fc-4715-a191-09c66f0f5ecc")
+	)
+	(text "PLACEMENT: U35, U36: right behind J7, before anything else.\nC133, C134: next, side by side, same distance from J7."
+		(at 25 206 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 200 80 0 1)
+			)
+			(justify left top)
+		)
+		(uuid "f3f8cd90-c8c3-47f7-a275-5305838c46ec")
+	)
+	(text "PLACEMENT: C135: directly at U37 pin 1.   R106: directly at U37 pin 5 (ILIM), short trace.\nC136, C137: directly at the VBUS pin of J8.   U37: near J8.\nD17, D18: at the board edge next to J8."
+		(at 165 106 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 200 80 0 1)
+			)
+			(justify left top)
+		)
+		(uuid "150e3729-e444-4d0c-8e0d-a436e46b442b")
+	)
+	(text "PLACEMENT: U38, U39: right behind J8, before anything else.\nC138, C139: next, side by side, same distance from J8."
+		(at 165 206 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 200 80 0 1)
+			)
+			(justify left top)
+		)
+		(uuid "c1da071e-a4ff-44f3-bfc1-2a38e2e2edfa")
+	)
+	(label "A1_ILIM"
 		(at 36.83 53.34 180)
 		(effects
 			(font
@@ -2764,9 +3304,9 @@
 			)
 			(justify right bottom)
 		)
-		(uuid "2eca05cf-3bf2-4391-b770-0c068a2b63dc")
+		(uuid "ec0a59d4-f936-48b4-9ed2-0d8e5b2ed75e")
 	)
-	(label "A3_VBUS"
+	(label "A1_VBUS"
 		(at 105.41 48.26 0)
 		(effects
 			(font
@@ -2774,9 +3314,9 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "2fdafec1-080a-44aa-bd4b-d2a8045d3019")
+		(uuid "8ea723ff-73c3-4a94-a1a3-6e828cde6ba9")
 	)
-	(label "A3_ILIM"
+	(label "A1_ILIM"
 		(at 25.4 82.55 90)
 		(effects
 			(font
@@ -2784,9 +3324,9 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "cb13c8cb-6584-4e06-8e0e-754250fe1881")
+		(uuid "6f859ed1-d8ef-4606-9730-0153bb295367")
 	)
-	(label "A3_VBUS"
+	(label "A1_VBUS"
 		(at 63.5 82.55 90)
 		(effects
 			(font
@@ -2794,9 +3334,9 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "3bf5ed3b-d3c8-4265-8073-fb75d76e6a37")
+		(uuid "0548d224-b0cc-4e46-8abc-5e2c31624513")
 	)
-	(label "A3_VBUS"
+	(label "A1_VBUS"
 		(at 76.2 82.55 90)
 		(effects
 			(font
@@ -2804,9 +3344,9 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "8c915c33-b5b9-4934-a763-7f18cfbd2243")
+		(uuid "61721017-abdf-4a10-bd17-de2ad9af9ca8")
 	)
-	(label "A3_VBUS"
+	(label "A1_VBUS"
 		(at 88.9 82.55 90)
 		(effects
 			(font
@@ -2814,9 +3354,9 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "46e25a2f-3c07-4b68-930e-85709dfc52f2")
+		(uuid "aa8bad19-298b-4667-9054-6f704b4dc1e4")
 	)
-	(label "A3_LA"
+	(label "A1_LA"
 		(at 88.9 90.17 270)
 		(effects
 			(font
@@ -2824,9 +3364,9 @@
 			)
 			(justify right bottom)
 		)
-		(uuid "874808f4-eac5-45c9-9b29-2df639a16789")
+		(uuid "2ef93dd1-ca10-4877-8c50-10b19fe003a0")
 	)
-	(label "A3_LA"
+	(label "A1_LA"
 		(at 101.6 77.47 90)
 		(effects
 			(font
@@ -2834,9 +3374,9 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "f59f1fcb-7bd1-4e87-8424-74d3d1d9f482")
+		(uuid "e7f29968-d0f0-4ade-aefe-c013e7aaaf31")
 	)
-	(label "A3_LF"
+	(label "A1_LF"
 		(at 114.3 90.17 270)
 		(effects
 			(font
@@ -2844,9 +3384,9 @@
 			)
 			(justify right bottom)
 		)
-		(uuid "508f9b13-09c6-4fc5-9cee-3c1dab1e5803")
+		(uuid "6d6cf072-683d-4154-af0d-1d4de4782ff9")
 	)
-	(label "A3_LF"
+	(label "A1_LF"
 		(at 127 77.47 90)
 		(effects
 			(font
@@ -2854,9 +3394,9 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "82d75b15-9683-44dc-8ffe-8ce4bc4e6281")
+		(uuid "f433321d-d689-4c82-a984-14bee7cbf6c0")
 	)
-	(label "A3_VBUS"
+	(label "A1_VBUS"
 		(at 53.34 127 0)
 		(effects
 			(font
@@ -2864,9 +3404,9 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "6822d5e2-6069-4186-afa0-7940035cfaa8")
+		(uuid "dfb436bc-e1de-4d21-bfcb-f175a51e1118")
 	)
-	(label "A3_CTX_N"
+	(label "A1_CTX_N"
 		(at 53.34 147.32 0)
 		(effects
 			(font
@@ -2874,9 +3414,9 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "43a2c95e-2719-415c-8673-44f329c2adfc")
+		(uuid "3f00e967-b21a-42d2-9acb-420ccfb46744")
 	)
-	(label "A3_CTX_P"
+	(label "A1_CTX_P"
 		(at 53.34 149.86 0)
 		(effects
 			(font
@@ -2884,9 +3424,9 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "b9e2a089-6c41-4314-a4a5-6ffd75f399e1")
+		(uuid "398cfb10-41c9-43b2-9556-fa952083da4a")
 	)
-	(label "A3_CTX_P"
+	(label "A1_CTX_P"
 		(at 111.76 160.02 180)
 		(effects
 			(font
@@ -2894,9 +3434,9 @@
 			)
 			(justify right bottom)
 		)
-		(uuid "08e6f789-b3a9-445d-9b9f-46826bb3adcd")
+		(uuid "fcdb9c59-e777-4588-afbe-5556a27f3837")
 	)
-	(label "A3_CTX_P"
+	(label "A1_CTX_P"
 		(at 111.76 162.56 180)
 		(effects
 			(font
@@ -2904,9 +3444,9 @@
 			)
 			(justify right bottom)
 		)
-		(uuid "d94af853-fa49-4203-ba7a-83442347b4bd")
+		(uuid "3d5eea04-7cf0-4f98-bd73-4bfa377b3328")
 	)
-	(label "A3_CTX_N"
+	(label "A1_CTX_N"
 		(at 111.76 165.1 180)
 		(effects
 			(font
@@ -2914,9 +3454,9 @@
 			)
 			(justify right bottom)
 		)
-		(uuid "1d61a563-21a1-41d4-8e41-df8360d70cbf")
+		(uuid "87339d1e-eafd-4e4d-9d20-cb715f081a2b")
 	)
-	(label "A3_CTX_N"
+	(label "A1_CTX_N"
 		(at 111.76 167.64 180)
 		(effects
 			(font
@@ -2924,9 +3464,9 @@
 			)
 			(justify right bottom)
 		)
-		(uuid "a190c6f6-e312-48f9-8943-50b567b1eaf5")
+		(uuid "d4d69c5f-54f1-4ef2-8550-3f199c229c67")
 	)
-	(label "A3_CTX_P"
+	(label "A1_CTX_P"
 		(at 57.15 182.88 180)
 		(effects
 			(font
@@ -2934,9 +3474,9 @@
 			)
 			(justify right bottom)
 		)
-		(uuid "a7ab76a5-b397-4685-885c-02680fe00cef")
+		(uuid "709c6ecd-fd5f-4baa-aaab-847be5f43b5c")
 	)
-	(label "A3_CTX_N"
+	(label "A1_CTX_N"
 		(at 57.15 193.04 180)
 		(effects
 			(font
@@ -2944,9 +3484,9 @@
 			)
 			(justify right bottom)
 		)
-		(uuid "bafca79e-3b66-495d-bcce-080e73e9b247")
+		(uuid "432c0d9e-7155-464a-b7fd-32bda5f14fff")
 	)
-	(label "A4_ILIM"
+	(label "A2_ILIM"
 		(at 176.53 53.34 180)
 		(effects
 			(font
@@ -2954,9 +3494,9 @@
 			)
 			(justify right bottom)
 		)
-		(uuid "8a62becf-2316-4a73-968d-5a374aeb69bd")
+		(uuid "22f4aa17-33d7-4916-9166-c593b4585ed4")
 	)
-	(label "A4_VBUS"
+	(label "A2_VBUS"
 		(at 245.11 48.26 0)
 		(effects
 			(font
@@ -2964,9 +3504,9 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "9ddf47d0-fe88-42c4-8749-55758930009e")
+		(uuid "a6262c98-9a6d-4c0e-be29-40924c7525b0")
 	)
-	(label "A4_ILIM"
+	(label "A2_ILIM"
 		(at 165.1 82.55 90)
 		(effects
 			(font
@@ -2974,9 +3514,9 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "f3fda417-7dfd-4ebb-9e8d-ab43fc259ddc")
+		(uuid "3fe90680-6359-4acf-ae7a-74541a3fd10f")
 	)
-	(label "A4_VBUS"
+	(label "A2_VBUS"
 		(at 203.2 82.55 90)
 		(effects
 			(font
@@ -2984,9 +3524,9 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "5ef9e9da-c152-4aa3-9161-a42cd381d11d")
+		(uuid "b6ac12e7-0b8e-446f-9309-7a316e7d1ffb")
 	)
-	(label "A4_VBUS"
+	(label "A2_VBUS"
 		(at 215.9 82.55 90)
 		(effects
 			(font
@@ -2994,9 +3534,9 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "d1fe9bc1-be54-4f1f-a73c-282711cca8f7")
+		(uuid "f75766a6-c280-4a52-bc25-b756000ead60")
 	)
-	(label "A4_VBUS"
+	(label "A2_VBUS"
 		(at 228.6 82.55 90)
 		(effects
 			(font
@@ -3004,9 +3544,9 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "4f314499-99f6-44f2-a7e9-406a78f17e54")
+		(uuid "a0e0709f-6807-48b9-9ea5-eb23deedc2a7")
 	)
-	(label "A4_LA"
+	(label "A2_LA"
 		(at 228.6 90.17 270)
 		(effects
 			(font
@@ -3014,9 +3554,9 @@
 			)
 			(justify right bottom)
 		)
-		(uuid "45b6bf6b-027b-4ba8-9af8-d50f13cdc7a5")
+		(uuid "3b2c950e-580b-4925-9006-8a9e1636c282")
 	)
-	(label "A4_LA"
+	(label "A2_LA"
 		(at 241.3 77.47 90)
 		(effects
 			(font
@@ -3024,9 +3564,9 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "12a9170d-7709-4839-8144-f2ce4057e3ca")
+		(uuid "dbf04b04-0824-4003-b7d3-3ec9061907a8")
 	)
-	(label "A4_LF"
+	(label "A2_LF"
 		(at 254 90.17 270)
 		(effects
 			(font
@@ -3034,9 +3574,9 @@
 			)
 			(justify right bottom)
 		)
-		(uuid "f778877b-a7e3-4303-bfd7-f938fa79fac3")
+		(uuid "5daabb82-34b8-4ee1-b272-58da06ae8f0c")
 	)
-	(label "A4_LF"
+	(label "A2_LF"
 		(at 266.7 77.47 90)
 		(effects
 			(font
@@ -3044,9 +3584,9 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "1b5c882d-84a9-49c0-ac1f-ca4a9be5ab43")
+		(uuid "355b619a-ad7b-458e-9a14-9fbed5c25bc1")
 	)
-	(label "A4_VBUS"
+	(label "A2_VBUS"
 		(at 193.04 127 0)
 		(effects
 			(font
@@ -3054,9 +3594,9 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "e1f2fc24-4600-4cf0-b56f-53bfcc95f23f")
+		(uuid "54c8d626-0dac-47dd-ab8e-7f6ffb9f2694")
 	)
-	(label "A4_CTX_N"
+	(label "A2_CTX_N"
 		(at 193.04 147.32 0)
 		(effects
 			(font
@@ -3064,9 +3604,9 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "3575f031-6028-436d-8a69-532995299b74")
+		(uuid "06256de8-0ae9-4028-8c57-2f8932a280ec")
 	)
-	(label "A4_CTX_P"
+	(label "A2_CTX_P"
 		(at 193.04 149.86 0)
 		(effects
 			(font
@@ -3074,9 +3614,9 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "e5ca942c-4fae-4680-b11e-771570396fdd")
+		(uuid "15dfcc86-8b0b-4fae-82a2-87935c34b766")
 	)
-	(label "A4_CTX_P"
+	(label "A2_CTX_P"
 		(at 251.46 160.02 180)
 		(effects
 			(font
@@ -3084,9 +3624,9 @@
 			)
 			(justify right bottom)
 		)
-		(uuid "409c2692-de67-42e9-8b74-e5039ba620db")
+		(uuid "3fbb0b0f-729b-46f5-9f1c-bbf570bc417e")
 	)
-	(label "A4_CTX_P"
+	(label "A2_CTX_P"
 		(at 251.46 162.56 180)
 		(effects
 			(font
@@ -3094,9 +3634,9 @@
 			)
 			(justify right bottom)
 		)
-		(uuid "ca53dcb9-9690-48cf-9968-099c0c0661a6")
+		(uuid "155271d9-e6c8-4c61-88d1-c72160d81995")
 	)
-	(label "A4_CTX_N"
+	(label "A2_CTX_N"
 		(at 251.46 165.1 180)
 		(effects
 			(font
@@ -3104,9 +3644,9 @@
 			)
 			(justify right bottom)
 		)
-		(uuid "67fe8bc7-87e0-4113-bd04-aeb02e2af767")
+		(uuid "e626211e-a01c-42f3-8893-547e826c2333")
 	)
-	(label "A4_CTX_N"
+	(label "A2_CTX_N"
 		(at 251.46 167.64 180)
 		(effects
 			(font
@@ -3114,9 +3654,9 @@
 			)
 			(justify right bottom)
 		)
-		(uuid "10a3aef5-99c5-435c-bbf1-5946b2550b55")
+		(uuid "a065ccf7-8f04-4e8d-a3df-5b1c255b9600")
 	)
-	(label "A4_CTX_P"
+	(label "A2_CTX_P"
 		(at 196.85 182.88 180)
 		(effects
 			(font
@@ -3124,9 +3664,9 @@
 			)
 			(justify right bottom)
 		)
-		(uuid "b4c54e26-aa54-403f-9220-5dcf4cd27e7e")
+		(uuid "4e64546a-a4e6-41dc-b9e0-9ed9e2828b5f")
 	)
-	(label "A4_CTX_N"
+	(label "A2_CTX_N"
 		(at 196.85 193.04 180)
 		(effects
 			(font
@@ -3134,10 +3674,10 @@
 			)
 			(justify right bottom)
 		)
-		(uuid "1e053728-87ab-4e61-b003-bf2701dd072a")
+		(uuid "4d2c21a7-0cf9-49b7-94dc-916ca5d5af75")
 	)
-	(global_label "PWRCTL3"
-		(shape bidirectional)
+	(global_label "PWRCTL1"
+		(shape input)
 		(at 50.8 50.8 180)
 		(effects
 			(font
@@ -3145,10 +3685,10 @@
 			)
 			(justify right)
 		)
-		(uuid "7672f0b7-a92f-4b31-bbf3-fa3dd654f040")
+		(uuid "697691e4-744d-4f02-bd91-c9c06de2e08a")
 	)
-	(global_label "~{OVC3}"
-		(shape bidirectional)
+	(global_label "~{OVC1}"
+		(shape input)
 		(at 83.82 50.8 0)
 		(effects
 			(font
@@ -3156,10 +3696,10 @@
 			)
 			(justify left)
 		)
-		(uuid "00af99bb-d71a-4f8d-8226-9b763596576d")
+		(uuid "9ccb2cd0-6eae-4052-a1b1-afeab0f92bfe")
 	)
-	(global_label "~{OVC3}"
-		(shape bidirectional)
+	(global_label "~{OVC1}"
+		(shape input)
 		(at 38.1 90.17 270)
 		(effects
 			(font
@@ -3167,10 +3707,10 @@
 			)
 			(justify right)
 		)
-		(uuid "036ffb57-07bc-4fe8-87f1-b262980fa2c5")
+		(uuid "dde30ac1-943d-4485-8bd3-c6b95cf6b72f")
 	)
-	(global_label "~{OVC3}"
-		(shape bidirectional)
+	(global_label "~{OVC1}"
+		(shape input)
 		(at 127 95.25 270)
 		(effects
 			(font
@@ -3178,10 +3718,10 @@
 			)
 			(justify right)
 		)
-		(uuid "2fa51ad4-b7fb-4298-8487-b28c7f202a24")
+		(uuid "2ce5c6df-e460-48ba-bacc-9fbdd0f76976")
 	)
-	(global_label "A3_D_N"
-		(shape bidirectional)
+	(global_label "A1_D_N"
+		(shape input)
 		(at 53.34 132.08 0)
 		(effects
 			(font
@@ -3189,10 +3729,10 @@
 			)
 			(justify left)
 		)
-		(uuid "512b8327-0aa1-4657-b7ad-05f453bab9a2")
+		(uuid "b4b49a65-bdfb-44b1-b140-016628db8701")
 	)
-	(global_label "A3_D_P"
-		(shape bidirectional)
+	(global_label "A1_D_P"
+		(shape input)
 		(at 53.34 134.62 0)
 		(effects
 			(font
@@ -3200,10 +3740,10 @@
 			)
 			(justify left)
 		)
-		(uuid "3578e989-01af-44bf-bc9b-73eb230a638b")
+		(uuid "e7eb0d4a-4962-45b1-890a-1a8abc92c3ad")
 	)
-	(global_label "A3_RX_N"
-		(shape bidirectional)
+	(global_label "A1_RX_N"
+		(shape input)
 		(at 53.34 139.7 0)
 		(effects
 			(font
@@ -3211,10 +3751,10 @@
 			)
 			(justify left)
 		)
-		(uuid "ca1c61ba-50ec-4fb7-8e79-7915147bb62e")
+		(uuid "64b44508-0136-4378-ac9c-0e4083fd1ed8")
 	)
-	(global_label "A3_RX_P"
-		(shape bidirectional)
+	(global_label "A1_RX_P"
+		(shape input)
 		(at 53.34 142.24 0)
 		(effects
 			(font
@@ -3222,54 +3762,10 @@
 			)
 			(justify left)
 		)
-		(uuid "6d96e924-06b5-4162-841c-f63cc9eb0d59")
+		(uuid "e5df8a0b-5fe9-46ad-b39f-b9e077094cd8")
 	)
-	(global_label "A3_D_P"
-		(shape bidirectional)
-		(at 106.68 129.54 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "6346f220-da8b-480a-8cc5-810f1854cb57")
-	)
-	(global_label "A3_D_P"
-		(shape bidirectional)
-		(at 116.84 129.54 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "9cc911f0-a366-4040-b125-4b5f98e52d2a")
-	)
-	(global_label "A3_D_N"
-		(shape bidirectional)
-		(at 106.68 132.08 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "6a0b39c1-e34c-4b3d-b7fe-420132b18ab1")
-	)
-	(global_label "A3_D_N"
-		(shape bidirectional)
-		(at 116.84 132.08 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "91956580-2bbb-49c0-aa28-26d34b3c62ff")
-	)
-	(global_label "A3_RX_P"
-		(shape bidirectional)
+	(global_label "A1_RX_P"
+		(shape input)
 		(at 111.76 172.72 180)
 		(effects
 			(font
@@ -3277,10 +3773,10 @@
 			)
 			(justify right)
 		)
-		(uuid "6a16d455-fa3e-4ce2-99a5-42d7602f940d")
+		(uuid "5e2cfd05-f964-436e-b9c8-f1c796374ca5")
 	)
-	(global_label "A3_RX_P"
-		(shape bidirectional)
+	(global_label "A1_RX_P"
+		(shape input)
 		(at 111.76 175.26 180)
 		(effects
 			(font
@@ -3288,10 +3784,10 @@
 			)
 			(justify right)
 		)
-		(uuid "27489468-2681-4b9e-bfd5-33d923907e26")
+		(uuid "3dd24c63-8d15-4896-8144-9bc19aae4b8b")
 	)
-	(global_label "A3_RX_N"
-		(shape bidirectional)
+	(global_label "A1_RX_N"
+		(shape input)
 		(at 111.76 177.8 180)
 		(effects
 			(font
@@ -3299,10 +3795,10 @@
 			)
 			(justify right)
 		)
-		(uuid "bbf14861-2b40-49aa-9fae-b251e09e943b")
+		(uuid "c41b36fd-0930-4210-a7ef-2bebf482e56b")
 	)
-	(global_label "A3_RX_N"
-		(shape bidirectional)
+	(global_label "A1_RX_N"
+		(shape input)
 		(at 111.76 180.34 180)
 		(effects
 			(font
@@ -3310,10 +3806,10 @@
 			)
 			(justify right)
 		)
-		(uuid "cdc096bd-dabf-4b79-a6b0-e540c215b19f")
+		(uuid "8d574f49-f013-4d26-b769-0640896b3885")
 	)
-	(global_label "A3_TX_P"
-		(shape bidirectional)
+	(global_label "A1_TX_P"
+		(shape input)
 		(at 64.77 182.88 0)
 		(effects
 			(font
@@ -3321,10 +3817,10 @@
 			)
 			(justify left)
 		)
-		(uuid "b045834f-da69-4966-8047-636389a4cd6c")
+		(uuid "6c024ec9-c463-454f-baaa-119c04da15ac")
 	)
-	(global_label "A3_TX_N"
-		(shape bidirectional)
+	(global_label "A1_TX_N"
+		(shape input)
 		(at 64.77 193.04 0)
 		(effects
 			(font
@@ -3332,10 +3828,10 @@
 			)
 			(justify left)
 		)
-		(uuid "6a9e926b-e5ff-43b8-b054-82d41f44d357")
+		(uuid "eba848ec-2536-4d67-a051-11d37097c44a")
 	)
-	(global_label "PWRCTL4"
-		(shape bidirectional)
+	(global_label "PWRCTL2"
+		(shape input)
 		(at 190.5 50.8 180)
 		(effects
 			(font
@@ -3343,10 +3839,10 @@
 			)
 			(justify right)
 		)
-		(uuid "acc337f1-6bea-45f5-967b-54b8bbb3e6e4")
+		(uuid "6560f14b-7f7c-4d5c-9d09-2b28e0b077c1")
 	)
-	(global_label "~{OVC4}"
-		(shape bidirectional)
+	(global_label "~{OVC2}"
+		(shape input)
 		(at 223.52 50.8 0)
 		(effects
 			(font
@@ -3354,10 +3850,10 @@
 			)
 			(justify left)
 		)
-		(uuid "9476589a-6840-448c-a493-e98bc5294b05")
+		(uuid "a2473425-b5a3-4a50-bf72-4cf6869ba54f")
 	)
-	(global_label "~{OVC4}"
-		(shape bidirectional)
+	(global_label "~{OVC2}"
+		(shape input)
 		(at 177.8 90.17 270)
 		(effects
 			(font
@@ -3365,10 +3861,10 @@
 			)
 			(justify right)
 		)
-		(uuid "0612c4f2-409d-4c57-a80d-2c3118b014c9")
+		(uuid "a4a73c64-af68-43bd-ac59-f45da129e576")
 	)
-	(global_label "~{OVC4}"
-		(shape bidirectional)
+	(global_label "~{OVC2}"
+		(shape input)
 		(at 266.7 95.25 270)
 		(effects
 			(font
@@ -3376,10 +3872,10 @@
 			)
 			(justify right)
 		)
-		(uuid "afc501cd-84c2-4aba-98a7-a0d18677f557")
+		(uuid "23604b8c-f5f5-48bb-9547-85b47300ff1e")
 	)
-	(global_label "A4_D_N"
-		(shape bidirectional)
+	(global_label "A2_D_N"
+		(shape input)
 		(at 193.04 132.08 0)
 		(effects
 			(font
@@ -3387,10 +3883,10 @@
 			)
 			(justify left)
 		)
-		(uuid "60f39bfc-f885-45d3-ad2c-eee819211d2f")
+		(uuid "b8365abf-c6d5-4e8c-85cd-b2bce79c7913")
 	)
-	(global_label "A4_D_P"
-		(shape bidirectional)
+	(global_label "A2_D_P"
+		(shape input)
 		(at 193.04 134.62 0)
 		(effects
 			(font
@@ -3398,10 +3894,10 @@
 			)
 			(justify left)
 		)
-		(uuid "0807d801-f999-477a-a8ef-355e248b19ec")
+		(uuid "8ba74036-ad4e-4df7-9419-fc2f914e84d4")
 	)
-	(global_label "A4_RX_N"
-		(shape bidirectional)
+	(global_label "A2_RX_N"
+		(shape input)
 		(at 193.04 139.7 0)
 		(effects
 			(font
@@ -3409,10 +3905,10 @@
 			)
 			(justify left)
 		)
-		(uuid "07ad718e-c207-493b-b0da-c54cda92a0ba")
+		(uuid "262d9bab-7ca1-4680-9d19-60b95b847b6a")
 	)
-	(global_label "A4_RX_P"
-		(shape bidirectional)
+	(global_label "A2_RX_P"
+		(shape input)
 		(at 193.04 142.24 0)
 		(effects
 			(font
@@ -3420,54 +3916,10 @@
 			)
 			(justify left)
 		)
-		(uuid "b53b292f-6f8b-4ee7-9d2b-24738ae751c9")
+		(uuid "4c47dacd-11c5-424a-81d2-728c38eba0e3")
 	)
-	(global_label "A4_D_P"
-		(shape bidirectional)
-		(at 246.38 129.54 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "b3dac199-d110-4603-aec9-c8cbaee57e7a")
-	)
-	(global_label "A4_D_P"
-		(shape bidirectional)
-		(at 256.54 129.54 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "81d50ef5-811c-49fa-ade5-41e860d97078")
-	)
-	(global_label "A4_D_N"
-		(shape bidirectional)
-		(at 246.38 132.08 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "9cffe6b5-3a49-43c3-9788-d66953b0d750")
-	)
-	(global_label "A4_D_N"
-		(shape bidirectional)
-		(at 256.54 132.08 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "870df278-0c7e-4653-8ca4-ba92fe730dff")
-	)
-	(global_label "A4_RX_P"
-		(shape bidirectional)
+	(global_label "A2_RX_P"
+		(shape input)
 		(at 251.46 172.72 180)
 		(effects
 			(font
@@ -3475,10 +3927,10 @@
 			)
 			(justify right)
 		)
-		(uuid "c4f3b652-b63f-4e8c-b32a-6bd8f767d28b")
+		(uuid "fbb4763d-dd70-4b93-9af3-c4bda9e8d06d")
 	)
-	(global_label "A4_RX_P"
-		(shape bidirectional)
+	(global_label "A2_RX_P"
+		(shape input)
 		(at 251.46 175.26 180)
 		(effects
 			(font
@@ -3486,10 +3938,10 @@
 			)
 			(justify right)
 		)
-		(uuid "4040efa3-9523-4d66-b60d-2be4829fd702")
+		(uuid "7dee1d07-6910-471d-905a-a14a22452d67")
 	)
-	(global_label "A4_RX_N"
-		(shape bidirectional)
+	(global_label "A2_RX_N"
+		(shape input)
 		(at 251.46 177.8 180)
 		(effects
 			(font
@@ -3497,10 +3949,10 @@
 			)
 			(justify right)
 		)
-		(uuid "ceccfbb3-102b-4fc0-8c72-63298319ed17")
+		(uuid "91beba13-b4a6-481c-a9b3-9d2f1abfca6b")
 	)
-	(global_label "A4_RX_N"
-		(shape bidirectional)
+	(global_label "A2_RX_N"
+		(shape input)
 		(at 251.46 180.34 180)
 		(effects
 			(font
@@ -3508,10 +3960,10 @@
 			)
 			(justify right)
 		)
-		(uuid "46878d67-bde2-4c31-9f94-ea12ae5fa5bb")
+		(uuid "2f773fbe-8939-41ac-97cc-a78257019a00")
 	)
-	(global_label "A4_TX_P"
-		(shape bidirectional)
+	(global_label "A2_TX_P"
+		(shape input)
 		(at 204.47 182.88 0)
 		(effects
 			(font
@@ -3519,10 +3971,10 @@
 			)
 			(justify left)
 		)
-		(uuid "9ccd6bdf-01b4-4e31-a825-9a1e872db5c4")
+		(uuid "d7fae0ac-1d6f-4247-a47a-d968ede40dc3")
 	)
-	(global_label "A4_TX_N"
-		(shape bidirectional)
+	(global_label "A2_TX_N"
+		(shape input)
 		(at 204.47 193.04 0)
 		(effects
 			(font
@@ -3530,43 +3982,63 @@
 			)
 			(justify left)
 		)
-		(uuid "14e5e1fc-28c8-4381-b610-b63c3b91499c")
+		(uuid "90fadfa9-1a99-462b-8de9-fbe52f7928ae")
 	)
-  (text "USB-A port 3"
-    (at 38 25 0)
-    (effects (font (size 2.54 2.54) (bold yes)) (justify left top))
-    (uuid "1ca8532a-7968-4b22-aeaa-c737a86771ae")
-  )
-  (text "USB-A port 4"
-    (at 178 25 0)
-    (effects (font (size 2.54 2.54) (bold yes)) (justify left top))
-    (uuid "60721e47-6a8a-4b90-97ff-a17cd9b10a3b")
-  )
-  (text "24k: about 1.1 A limit. Works without STM32."
-    (at 38 31 0)
-    (effects (font (size 1.27 1.27)) (justify left top))
-    (uuid "ee5cafde-bfab-4265-90ae-11a6c976e82b")
-  )
-  (text "PLACEMENT: C130: directly at U34 pin 1.   R102: directly at U34 pin 5 (ILIM), short trace.\nC131, C132: directly at the VBUS pin of J7.   U34: near J7.\nD15, D16: at the board edge next to J7."
-    (at 25 106 0)
-    (effects (font (size 1.27 1.27) (color 200 80 0 1)) (justify left top))
-    (uuid "046ed81d-f7fc-4715-a191-09c66f0f5ecc")
-  )
-  (text "PLACEMENT: U35, U36: right behind J7, before anything else.\nC133, C134: next, side by side, same distance from J7."
-    (at 25 206 0)
-    (effects (font (size 1.27 1.27) (color 200 80 0 1)) (justify left top))
-    (uuid "f3f8cd90-c8c3-47f7-a275-5305838c46ec")
-  )
-  (text "PLACEMENT: C135: directly at U37 pin 1.   R106: directly at U37 pin 5 (ILIM), short trace.\nC136, C137: directly at the VBUS pin of J8.   U37: near J8.\nD17, D18: at the board edge next to J8."
-    (at 165 106 0)
-    (effects (font (size 1.27 1.27) (color 200 80 0 1)) (justify left top))
-    (uuid "150e3729-e444-4d0c-8e0d-a436e46b442b")
-  )
-  (text "PLACEMENT: U38, U39: right behind J8, before anything else.\nC138, C139: next, side by side, same distance from J8."
-    (at 165 206 0)
-    (effects (font (size 1.27 1.27) (color 200 80 0 1)) (justify left top))
-    (uuid "c1da071e-a4ff-44f3-bfc1-2a38e2e2edfa")
-  )
+	(global_label "A1_D_P"
+		(shape input)
+		(at 109.22 124.46 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "d43de8de-18ec-4a63-acce-ca7127d3c567")
+	)
+	(global_label "A1_D_N"
+		(shape input)
+		(at 114.3 124.46 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "0bec0785-5e2f-478e-8ca3-7f00032fccb8")
+	)
+	(global_label "A2_D_P"
+		(shape input)
+		(at 248.92 124.46 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "80439416-504f-4b65-bb15-5d38268da455")
+	)
+	(global_label "A2_D_N"
+		(shape input)
+		(at 254 124.46 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "5be9b651-816d-464a-9f90-808edea055c7")
+	)
+	(text "D21 keeps the LED current\nfrom lifting OVC1 above 3.3 V."
+		(exclude_from_sim no)
+		(at 131 74 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "dba279a9-e9b8-4eeb-9f80-965c2cb11aa0")
+	)
 	(symbol
 		(lib_id "usbhub:TPS2553DBV")
 		(at 71.12 50.8 0)
@@ -3647,15 +4119,6 @@
 				)
 			)
 		)
-		(instances
-			(project "hub-tusb8041"
-				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/707b9f96-77e4-4eb7-8594-852123765952"
-					(reference "U34")
-					(unit 1)
-				)
-			)
-		)
-	
 		(property "JLCPCB Class" "Extended"
 			(at 71.12 50.8 0)
 			(hide yes)
@@ -3673,7 +4136,16 @@
 					(size 1.27 1.27)
 				)
 			)
-		))
+		)
+		(instances
+			(project "hub-tusb8041"
+				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/707b9f96-77e4-4eb7-8594-852123765952"
+					(reference "U34")
+					(unit 1)
+				)
+			)
+		)
+	)
 	(symbol
 		(lib_id "Device:R")
 		(at 25.4 86.36 0)
@@ -3700,7 +4172,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 25.4 86.36 0)
 			(hide yes)
 			(effects
@@ -3709,7 +4181,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8579706000083116032"
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8579706339318288384"
 			(at 25.4 86.36 0)
 			(hide yes)
 			(effects
@@ -3727,7 +4199,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25769"
+		(property "LCSC" "C23352"
 			(at 25.4 86.36 0)
 			(hide yes)
 			(effects
@@ -3736,7 +4208,7 @@
 				)
 			)
 		)
-		(property "MPN" "0402WGF2402TCE"
+		(property "MPN" "0603WAF2402T5E"
 			(at 25.4 86.36 0)
 			(hide yes)
 			(effects
@@ -3754,16 +4226,7 @@
 				)
 			)
 		)
-		(instances
-			(project "hub-tusb8041"
-				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/707b9f96-77e4-4eb7-8594-852123765952"
-					(reference "R102")
-					(unit 1)
-				)
-			)
-		)
-	
-		(property "JLCPCB Class" "Preferred"
+		(property "JLCPCB Class" "Basic"
 			(at 25.4 86.36 0)
 			(hide yes)
 			(effects
@@ -3780,7 +4243,16 @@
 					(size 1.27 1.27)
 				)
 			)
-		))
+		)
+		(instances
+			(project "hub-tusb8041"
+				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/707b9f96-77e4-4eb7-8594-852123765952"
+					(reference "R102")
+					(unit 1)
+				)
+			)
+		)
+	)
 	(symbol
 		(lib_id "Device:R")
 		(at 38.1 86.36 0)
@@ -3861,15 +4333,6 @@
 				)
 			)
 		)
-		(instances
-			(project "hub-tusb8041"
-				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/707b9f96-77e4-4eb7-8594-852123765952"
-					(reference "R103")
-					(unit 1)
-				)
-			)
-		)
-	
 		(property "JLCPCB Class" "Basic"
 			(at 38.1 86.36 0)
 			(hide yes)
@@ -3887,7 +4350,16 @@
 					(size 1.27 1.27)
 				)
 			)
-		))
+		)
+		(instances
+			(project "hub-tusb8041"
+				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/707b9f96-77e4-4eb7-8594-852123765952"
+					(reference "R103")
+					(unit 1)
+				)
+			)
+		)
+	)
 	(symbol
 		(lib_id "Device:C")
 		(at 50.8 86.36 0)
@@ -3970,15 +4442,6 @@
 				)
 			)
 		)
-		(instances
-			(project "hub-tusb8041"
-				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/707b9f96-77e4-4eb7-8594-852123765952"
-					(reference "C130")
-					(unit 1)
-				)
-			)
-		)
-	
 		(property "JLCPCB Class" "Basic"
 			(at 50.8 86.36 0)
 			(hide yes)
@@ -3996,7 +4459,16 @@
 					(size 1.27 1.27)
 				)
 			)
-		))
+		)
+		(instances
+			(project "hub-tusb8041"
+				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/707b9f96-77e4-4eb7-8594-852123765952"
+					(reference "C130")
+					(unit 1)
+				)
+			)
+		)
+	)
 	(symbol
 		(lib_id "Device:C")
 		(at 63.5 86.36 0)
@@ -4079,15 +4551,6 @@
 				)
 			)
 		)
-		(instances
-			(project "hub-tusb8041"
-				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/707b9f96-77e4-4eb7-8594-852123765952"
-					(reference "C131")
-					(unit 1)
-				)
-			)
-		)
-	
 		(property "JLCPCB Class" "Basic"
 			(at 63.5 86.36 0)
 			(hide yes)
@@ -4105,7 +4568,16 @@
 					(size 1.27 1.27)
 				)
 			)
-		))
+		)
+		(instances
+			(project "hub-tusb8041"
+				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/707b9f96-77e4-4eb7-8594-852123765952"
+					(reference "C131")
+					(unit 1)
+				)
+			)
+		)
+	)
 	(symbol
 		(lib_id "Device:C")
 		(at 76.2 86.36 0)
@@ -4188,15 +4660,6 @@
 				)
 			)
 		)
-		(instances
-			(project "hub-tusb8041"
-				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/707b9f96-77e4-4eb7-8594-852123765952"
-					(reference "C132")
-					(unit 1)
-				)
-			)
-		)
-	
 		(property "JLCPCB Class" "Basic"
 			(at 76.2 86.36 0)
 			(hide yes)
@@ -4214,7 +4677,16 @@
 					(size 1.27 1.27)
 				)
 			)
-		))
+		)
+		(instances
+			(project "hub-tusb8041"
+				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/707b9f96-77e4-4eb7-8594-852123765952"
+					(reference "C132")
+					(unit 1)
+				)
+			)
+		)
+	)
 	(symbol
 		(lib_id "Device:R")
 		(at 88.9 86.36 0)
@@ -4295,15 +4767,6 @@
 				)
 			)
 		)
-		(instances
-			(project "hub-tusb8041"
-				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/707b9f96-77e4-4eb7-8594-852123765952"
-					(reference "R104")
-					(unit 1)
-				)
-			)
-		)
-	
 		(property "JLCPCB Class" "Basic"
 			(at 88.9 86.36 0)
 			(hide yes)
@@ -4321,7 +4784,16 @@
 					(size 1.27 1.27)
 				)
 			)
-		))
+		)
+		(instances
+			(project "hub-tusb8041"
+				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/707b9f96-77e4-4eb7-8594-852123765952"
+					(reference "R104")
+					(unit 1)
+				)
+			)
+		)
+	)
 	(symbol
 		(lib_id "Device:LED")
 		(at 101.6 86.36 90)
@@ -4411,15 +4883,6 @@
 				)
 			)
 		)
-		(instances
-			(project "hub-tusb8041"
-				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/707b9f96-77e4-4eb7-8594-852123765952"
-					(reference "D15")
-					(unit 1)
-				)
-			)
-		)
-	
 		(property "JLCPCB Class" "Basic"
 			(at 101.6 86.36 0)
 			(hide yes)
@@ -4437,7 +4900,16 @@
 					(size 1.27 1.27)
 				)
 			)
-		))
+		)
+		(instances
+			(project "hub-tusb8041"
+				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/707b9f96-77e4-4eb7-8594-852123765952"
+					(reference "D15")
+					(unit 1)
+				)
+			)
+		)
+	)
 	(symbol
 		(lib_id "Device:R")
 		(at 114.3 86.36 0)
@@ -4456,7 +4928,7 @@
 				)
 			)
 		)
-		(property "Value" "1k"
+		(property "Value" "2.2k"
 			(at 114.3 86.36 90)
 			(effects
 				(font
@@ -4473,7 +4945,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8579705924167974912"
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8579705935700279296"
 			(at 114.3 86.36 0)
 			(hide yes)
 			(effects
@@ -4491,7 +4963,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C11702"
+		(property "LCSC" "C25879"
 			(at 114.3 86.36 0)
 			(hide yes)
 			(effects
@@ -4500,7 +4972,7 @@
 				)
 			)
 		)
-		(property "MPN" "0402WGF1001TCE"
+		(property "MPN" "0402WGF2201TCE"
 			(at 114.3 86.36 0)
 			(hide yes)
 			(effects
@@ -4518,15 +4990,6 @@
 				)
 			)
 		)
-		(instances
-			(project "hub-tusb8041"
-				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/707b9f96-77e4-4eb7-8594-852123765952"
-					(reference "R105")
-					(unit 1)
-				)
-			)
-		)
-	
 		(property "JLCPCB Class" "Basic"
 			(at 114.3 86.36 0)
 			(hide yes)
@@ -4544,7 +5007,16 @@
 					(size 1.27 1.27)
 				)
 			)
-		))
+		)
+		(instances
+			(project "hub-tusb8041"
+				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/707b9f96-77e4-4eb7-8594-852123765952"
+					(reference "R105")
+					(unit 1)
+				)
+			)
+		)
+	)
 	(symbol
 		(lib_id "Device:LED")
 		(at 127 86.36 90)
@@ -4634,15 +5106,6 @@
 				)
 			)
 		)
-		(instances
-			(project "hub-tusb8041"
-				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/707b9f96-77e4-4eb7-8594-852123765952"
-					(reference "D16")
-					(unit 1)
-				)
-			)
-		)
-	
 		(property "JLCPCB Class" "Basic"
 			(at 127 86.36 0)
 			(hide yes)
@@ -4660,7 +5123,16 @@
 					(size 1.27 1.27)
 				)
 			)
-		))
+		)
+		(instances
+			(project "hub-tusb8041"
+				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/707b9f96-77e4-4eb7-8594-852123765952"
+					(reference "D16")
+					(unit 1)
+				)
+			)
+		)
+	)
 	(symbol
 		(lib_id "Connector:USB3_A")
 		(at 40.64 137.16 0)
@@ -4743,15 +5215,6 @@
 				)
 			)
 		)
-		(instances
-			(project "hub-tusb8041"
-				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/707b9f96-77e4-4eb7-8594-852123765952"
-					(reference "J7")
-					(unit 1)
-				)
-			)
-		)
-	
 		(property "JLCPCB Class" "Extended"
 			(at 40.64 137.16 0)
 			(hide yes)
@@ -4763,88 +5226,6 @@
 		)
 		(property "JLCPCB PCBA" "Economic and Standard"
 			(at 40.64 137.16 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		))
-	(symbol
-		(lib_id "Power_Protection:USBLC6-2SC6")
-		(at 111.76 129.54 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "7f5090e5-73b9-43ca-a904-32563d0414c2")
-		(property "Reference" "U35"
-			(at 112.395 123.825 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "USBLC6-2P6"
-			(at 112.395 125.73 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-666"
-			(at 111.76 129.54 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8588950597685432320"
-			(at 111.76 129.54 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Very low capacitance ESD protection diode, 2 data-line, SOT-23-6"
-			(at 111.76 129.54 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C2827693"
-			(at 111.76 129.54 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "USBLC6-2P6"
-			(at 111.76 129.54 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "TECH PUBLIC"
-			(at 111.76 129.54 0)
 			(hide yes)
 			(effects
 				(font
@@ -4855,30 +5236,12 @@
 		(instances
 			(project "hub-tusb8041"
 				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/707b9f96-77e4-4eb7-8594-852123765952"
-					(reference "U35")
+					(reference "J7")
 					(unit 1)
 				)
 			)
 		)
-	
-		(property "JLCPCB Class" "Extended"
-			(at 111.76 129.54 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "JLCPCB PCBA" "Economic and Standard"
-			(at 111.76 129.54 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		))
+	)
 	(symbol
 		(lib_id "Power_Protection:TPD4E02B04DQA")
 		(at 119.38 170.18 0)
@@ -4961,15 +5324,6 @@
 				)
 			)
 		)
-		(instances
-			(project "hub-tusb8041"
-				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/707b9f96-77e4-4eb7-8594-852123765952"
-					(reference "U36")
-					(unit 1)
-				)
-			)
-		)
-	
 		(property "JLCPCB Class" "Extended"
 			(at 119.38 170.18 0)
 			(hide yes)
@@ -4987,7 +5341,16 @@
 					(size 1.27 1.27)
 				)
 			)
-		))
+		)
+		(instances
+			(project "hub-tusb8041"
+				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/707b9f96-77e4-4eb7-8594-852123765952"
+					(reference "U36")
+					(unit 1)
+				)
+			)
+		)
+	)
 	(symbol
 		(lib_id "Device:C")
 		(at 60.96 182.88 90)
@@ -5070,15 +5433,6 @@
 				)
 			)
 		)
-		(instances
-			(project "hub-tusb8041"
-				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/707b9f96-77e4-4eb7-8594-852123765952"
-					(reference "C133")
-					(unit 1)
-				)
-			)
-		)
-	
 		(property "JLCPCB Class" "Basic"
 			(at 60.96 182.88 0)
 			(hide yes)
@@ -5096,7 +5450,16 @@
 					(size 1.27 1.27)
 				)
 			)
-		))
+		)
+		(instances
+			(project "hub-tusb8041"
+				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/707b9f96-77e4-4eb7-8594-852123765952"
+					(reference "C133")
+					(unit 1)
+				)
+			)
+		)
+	)
 	(symbol
 		(lib_id "Device:C")
 		(at 60.96 193.04 90)
@@ -5179,15 +5542,6 @@
 				)
 			)
 		)
-		(instances
-			(project "hub-tusb8041"
-				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/707b9f96-77e4-4eb7-8594-852123765952"
-					(reference "C134")
-					(unit 1)
-				)
-			)
-		)
-	
 		(property "JLCPCB Class" "Basic"
 			(at 60.96 193.04 0)
 			(hide yes)
@@ -5205,7 +5559,16 @@
 					(size 1.27 1.27)
 				)
 			)
-		))
+		)
+		(instances
+			(project "hub-tusb8041"
+				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/707b9f96-77e4-4eb7-8594-852123765952"
+					(reference "C134")
+					(unit 1)
+				)
+			)
+		)
+	)
 	(symbol
 		(lib_id "usbhub:TPS2553DBV")
 		(at 210.82 50.8 0)
@@ -5286,15 +5649,6 @@
 				)
 			)
 		)
-		(instances
-			(project "hub-tusb8041"
-				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/707b9f96-77e4-4eb7-8594-852123765952"
-					(reference "U37")
-					(unit 1)
-				)
-			)
-		)
-	
 		(property "JLCPCB Class" "Extended"
 			(at 210.82 50.8 0)
 			(hide yes)
@@ -5312,7 +5666,16 @@
 					(size 1.27 1.27)
 				)
 			)
-		))
+		)
+		(instances
+			(project "hub-tusb8041"
+				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/707b9f96-77e4-4eb7-8594-852123765952"
+					(reference "U37")
+					(unit 1)
+				)
+			)
+		)
+	)
 	(symbol
 		(lib_id "Device:R")
 		(at 165.1 86.36 0)
@@ -5339,7 +5702,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 165.1 86.36 0)
 			(hide yes)
 			(effects
@@ -5348,7 +5711,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8579706000083116032"
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8579706339318288384"
 			(at 165.1 86.36 0)
 			(hide yes)
 			(effects
@@ -5366,7 +5729,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25769"
+		(property "LCSC" "C23352"
 			(at 165.1 86.36 0)
 			(hide yes)
 			(effects
@@ -5375,7 +5738,7 @@
 				)
 			)
 		)
-		(property "MPN" "0402WGF2402TCE"
+		(property "MPN" "0603WAF2402T5E"
 			(at 165.1 86.36 0)
 			(hide yes)
 			(effects
@@ -5393,16 +5756,7 @@
 				)
 			)
 		)
-		(instances
-			(project "hub-tusb8041"
-				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/707b9f96-77e4-4eb7-8594-852123765952"
-					(reference "R106")
-					(unit 1)
-				)
-			)
-		)
-	
-		(property "JLCPCB Class" "Preferred"
+		(property "JLCPCB Class" "Basic"
 			(at 165.1 86.36 0)
 			(hide yes)
 			(effects
@@ -5419,7 +5773,16 @@
 					(size 1.27 1.27)
 				)
 			)
-		))
+		)
+		(instances
+			(project "hub-tusb8041"
+				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/707b9f96-77e4-4eb7-8594-852123765952"
+					(reference "R106")
+					(unit 1)
+				)
+			)
+		)
+	)
 	(symbol
 		(lib_id "Device:R")
 		(at 177.8 86.36 0)
@@ -5500,15 +5863,6 @@
 				)
 			)
 		)
-		(instances
-			(project "hub-tusb8041"
-				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/707b9f96-77e4-4eb7-8594-852123765952"
-					(reference "R107")
-					(unit 1)
-				)
-			)
-		)
-	
 		(property "JLCPCB Class" "Basic"
 			(at 177.8 86.36 0)
 			(hide yes)
@@ -5526,7 +5880,16 @@
 					(size 1.27 1.27)
 				)
 			)
-		))
+		)
+		(instances
+			(project "hub-tusb8041"
+				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/707b9f96-77e4-4eb7-8594-852123765952"
+					(reference "R107")
+					(unit 1)
+				)
+			)
+		)
+	)
 	(symbol
 		(lib_id "Device:C")
 		(at 190.5 86.36 0)
@@ -5609,15 +5972,6 @@
 				)
 			)
 		)
-		(instances
-			(project "hub-tusb8041"
-				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/707b9f96-77e4-4eb7-8594-852123765952"
-					(reference "C135")
-					(unit 1)
-				)
-			)
-		)
-	
 		(property "JLCPCB Class" "Basic"
 			(at 190.5 86.36 0)
 			(hide yes)
@@ -5635,7 +5989,16 @@
 					(size 1.27 1.27)
 				)
 			)
-		))
+		)
+		(instances
+			(project "hub-tusb8041"
+				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/707b9f96-77e4-4eb7-8594-852123765952"
+					(reference "C135")
+					(unit 1)
+				)
+			)
+		)
+	)
 	(symbol
 		(lib_id "Device:C")
 		(at 203.2 86.36 0)
@@ -5718,15 +6081,6 @@
 				)
 			)
 		)
-		(instances
-			(project "hub-tusb8041"
-				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/707b9f96-77e4-4eb7-8594-852123765952"
-					(reference "C136")
-					(unit 1)
-				)
-			)
-		)
-	
 		(property "JLCPCB Class" "Basic"
 			(at 203.2 86.36 0)
 			(hide yes)
@@ -5744,7 +6098,16 @@
 					(size 1.27 1.27)
 				)
 			)
-		))
+		)
+		(instances
+			(project "hub-tusb8041"
+				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/707b9f96-77e4-4eb7-8594-852123765952"
+					(reference "C136")
+					(unit 1)
+				)
+			)
+		)
+	)
 	(symbol
 		(lib_id "Device:C")
 		(at 215.9 86.36 0)
@@ -5827,15 +6190,6 @@
 				)
 			)
 		)
-		(instances
-			(project "hub-tusb8041"
-				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/707b9f96-77e4-4eb7-8594-852123765952"
-					(reference "C137")
-					(unit 1)
-				)
-			)
-		)
-	
 		(property "JLCPCB Class" "Basic"
 			(at 215.9 86.36 0)
 			(hide yes)
@@ -5853,7 +6207,16 @@
 					(size 1.27 1.27)
 				)
 			)
-		))
+		)
+		(instances
+			(project "hub-tusb8041"
+				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/707b9f96-77e4-4eb7-8594-852123765952"
+					(reference "C137")
+					(unit 1)
+				)
+			)
+		)
+	)
 	(symbol
 		(lib_id "Device:R")
 		(at 228.6 86.36 0)
@@ -5934,15 +6297,6 @@
 				)
 			)
 		)
-		(instances
-			(project "hub-tusb8041"
-				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/707b9f96-77e4-4eb7-8594-852123765952"
-					(reference "R108")
-					(unit 1)
-				)
-			)
-		)
-	
 		(property "JLCPCB Class" "Basic"
 			(at 228.6 86.36 0)
 			(hide yes)
@@ -5960,7 +6314,16 @@
 					(size 1.27 1.27)
 				)
 			)
-		))
+		)
+		(instances
+			(project "hub-tusb8041"
+				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/707b9f96-77e4-4eb7-8594-852123765952"
+					(reference "R108")
+					(unit 1)
+				)
+			)
+		)
+	)
 	(symbol
 		(lib_id "Device:LED")
 		(at 241.3 86.36 90)
@@ -6050,15 +6413,6 @@
 				)
 			)
 		)
-		(instances
-			(project "hub-tusb8041"
-				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/707b9f96-77e4-4eb7-8594-852123765952"
-					(reference "D17")
-					(unit 1)
-				)
-			)
-		)
-	
 		(property "JLCPCB Class" "Basic"
 			(at 241.3 86.36 0)
 			(hide yes)
@@ -6076,7 +6430,16 @@
 					(size 1.27 1.27)
 				)
 			)
-		))
+		)
+		(instances
+			(project "hub-tusb8041"
+				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/707b9f96-77e4-4eb7-8594-852123765952"
+					(reference "D17")
+					(unit 1)
+				)
+			)
+		)
+	)
 	(symbol
 		(lib_id "Device:R")
 		(at 254 86.36 0)
@@ -6157,15 +6520,6 @@
 				)
 			)
 		)
-		(instances
-			(project "hub-tusb8041"
-				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/707b9f96-77e4-4eb7-8594-852123765952"
-					(reference "R109")
-					(unit 1)
-				)
-			)
-		)
-	
 		(property "JLCPCB Class" "Basic"
 			(at 254 86.36 0)
 			(hide yes)
@@ -6183,7 +6537,16 @@
 					(size 1.27 1.27)
 				)
 			)
-		))
+		)
+		(instances
+			(project "hub-tusb8041"
+				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/707b9f96-77e4-4eb7-8594-852123765952"
+					(reference "R109")
+					(unit 1)
+				)
+			)
+		)
+	)
 	(symbol
 		(lib_id "Device:LED")
 		(at 266.7 86.36 90)
@@ -6273,15 +6636,6 @@
 				)
 			)
 		)
-		(instances
-			(project "hub-tusb8041"
-				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/707b9f96-77e4-4eb7-8594-852123765952"
-					(reference "D18")
-					(unit 1)
-				)
-			)
-		)
-	
 		(property "JLCPCB Class" "Basic"
 			(at 266.7 86.36 0)
 			(hide yes)
@@ -6299,7 +6653,16 @@
 					(size 1.27 1.27)
 				)
 			)
-		))
+		)
+		(instances
+			(project "hub-tusb8041"
+				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/707b9f96-77e4-4eb7-8594-852123765952"
+					(reference "D18")
+					(unit 1)
+				)
+			)
+		)
+	)
 	(symbol
 		(lib_id "Connector:USB3_A")
 		(at 180.34 137.16 0)
@@ -6382,15 +6745,6 @@
 				)
 			)
 		)
-		(instances
-			(project "hub-tusb8041"
-				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/707b9f96-77e4-4eb7-8594-852123765952"
-					(reference "J8")
-					(unit 1)
-				)
-			)
-		)
-	
 		(property "JLCPCB Class" "Extended"
 			(at 180.34 137.16 0)
 			(hide yes)
@@ -6402,88 +6756,6 @@
 		)
 		(property "JLCPCB PCBA" "Economic and Standard"
 			(at 180.34 137.16 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		))
-	(symbol
-		(lib_id "Power_Protection:USBLC6-2SC6")
-		(at 251.46 129.54 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "7b9fb76a-ad1f-4439-8cf3-e61eb318fd78")
-		(property "Reference" "U38"
-			(at 252.095 123.825 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "USBLC6-2P6"
-			(at 252.095 125.73 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-666"
-			(at 251.46 129.54 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8588950597685432320"
-			(at 251.46 129.54 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Very low capacitance ESD protection diode, 2 data-line, SOT-23-6"
-			(at 251.46 129.54 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C2827693"
-			(at 251.46 129.54 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "USBLC6-2P6"
-			(at 251.46 129.54 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "TECH PUBLIC"
-			(at 251.46 129.54 0)
 			(hide yes)
 			(effects
 				(font
@@ -6494,30 +6766,12 @@
 		(instances
 			(project "hub-tusb8041"
 				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/707b9f96-77e4-4eb7-8594-852123765952"
-					(reference "U38")
+					(reference "J8")
 					(unit 1)
 				)
 			)
 		)
-	
-		(property "JLCPCB Class" "Extended"
-			(at 251.46 129.54 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "JLCPCB PCBA" "Economic and Standard"
-			(at 251.46 129.54 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		))
+	)
 	(symbol
 		(lib_id "Power_Protection:TPD4E02B04DQA")
 		(at 259.08 170.18 0)
@@ -6600,15 +6854,6 @@
 				)
 			)
 		)
-		(instances
-			(project "hub-tusb8041"
-				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/707b9f96-77e4-4eb7-8594-852123765952"
-					(reference "U39")
-					(unit 1)
-				)
-			)
-		)
-	
 		(property "JLCPCB Class" "Extended"
 			(at 259.08 170.18 0)
 			(hide yes)
@@ -6626,7 +6871,16 @@
 					(size 1.27 1.27)
 				)
 			)
-		))
+		)
+		(instances
+			(project "hub-tusb8041"
+				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/707b9f96-77e4-4eb7-8594-852123765952"
+					(reference "U39")
+					(unit 1)
+				)
+			)
+		)
+	)
 	(symbol
 		(lib_id "Device:C")
 		(at 200.66 182.88 90)
@@ -6709,15 +6963,6 @@
 				)
 			)
 		)
-		(instances
-			(project "hub-tusb8041"
-				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/707b9f96-77e4-4eb7-8594-852123765952"
-					(reference "C138")
-					(unit 1)
-				)
-			)
-		)
-	
 		(property "JLCPCB Class" "Basic"
 			(at 200.66 182.88 0)
 			(hide yes)
@@ -6735,7 +6980,16 @@
 					(size 1.27 1.27)
 				)
 			)
-		))
+		)
+		(instances
+			(project "hub-tusb8041"
+				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/707b9f96-77e4-4eb7-8594-852123765952"
+					(reference "C138")
+					(unit 1)
+				)
+			)
+		)
+	)
 	(symbol
 		(lib_id "Device:C")
 		(at 200.66 193.04 90)
@@ -6818,15 +7072,6 @@
 				)
 			)
 		)
-		(instances
-			(project "hub-tusb8041"
-				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/707b9f96-77e4-4eb7-8594-852123765952"
-					(reference "C139")
-					(unit 1)
-				)
-			)
-		)
-	
 		(property "JLCPCB Class" "Basic"
 			(at 200.66 193.04 0)
 			(hide yes)
@@ -6844,7 +7089,16 @@
 					(size 1.27 1.27)
 				)
 			)
-		))
+		)
+		(instances
+			(project "hub-tusb8041"
+				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/707b9f96-77e4-4eb7-8594-852123765952"
+					(reference "C139")
+					(unit 1)
+				)
+			)
+		)
+	)
 	(symbol
 		(lib_id "power:+5V")
 		(at 58.42 48.26 90)
@@ -7029,132 +7283,6 @@
 			(project "hub-tusb8041"
 				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/707b9f96-77e4-4eb7-8594-852123765952"
 					(reference "#PWR0331")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+5V")
-		(at 111.76 124.46 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "ed6eb085-a4ee-4f5c-b190-ff7f03a92e39")
-		(property "Reference" "#PWR0332"
-			(at 111.76 128.27 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+5V"
-			(at 111.76 120.904 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 111.76 124.46 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 111.76 124.46 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 111.76 124.46 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(instances
-			(project "hub-tusb8041"
-				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/707b9f96-77e4-4eb7-8594-852123765952"
-					(reference "#PWR0332")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+5V")
-		(at 251.46 124.46 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "5eb635e0-315d-4491-b035-4f4d94b8e688")
-		(property "Reference" "#PWR0333"
-			(at 251.46 128.27 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+5V"
-			(at 251.46 120.904 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 251.46 124.46 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 251.46 124.46 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 251.46 124.46 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(instances
-			(project "hub-tusb8041"
-				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/707b9f96-77e4-4eb7-8594-852123765952"
-					(reference "#PWR0333")
 					(unit 1)
 				)
 			)
@@ -8107,132 +8235,6 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 111.76 137.16 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "59f003b4-5fba-4e15-9dbd-66cfe03024b1")
-		(property "Reference" "#PWR0349"
-			(at 111.76 143.51 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 111.76 140.97 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 111.76 137.16 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 111.76 137.16 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 111.76 137.16 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(instances
-			(project "hub-tusb8041"
-				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/707b9f96-77e4-4eb7-8594-852123765952"
-					(reference "#PWR0349")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 251.46 137.16 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "11cb72a1-3469-40de-a8a1-4d46af881b48")
-		(property "Reference" "#PWR0350"
-			(at 251.46 143.51 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 251.46 140.97 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 251.46 137.16 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 251.46 137.16 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 251.46 137.16 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(instances
-			(project "hub-tusb8041"
-				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/707b9f96-77e4-4eb7-8594-852123765952"
-					(reference "#PWR0350")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
 		(at 121.92 185.42 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -8422,69 +8424,6 @@
 	)
 	(symbol
 		(lib_id "power:+3V3")
-		(at 114.3 82.55 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "4885df62-865d-4c16-926f-f95a3bcdcf57")
-		(property "Reference" "#PWR0354"
-			(at 114.3 86.36 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+3V3"
-			(at 114.3 78.994 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 114.3 82.55 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 114.3 82.55 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 114.3 82.55 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(instances
-			(project "hub-tusb8041"
-				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/707b9f96-77e4-4eb7-8594-852123765952"
-					(reference "#PWR0354")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+3V3")
 		(at 177.8 82.55 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -8604,6 +8543,538 @@
 			(project "hub-tusb8041"
 				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/707b9f96-77e4-4eb7-8594-852123765952"
 					(reference "#PWR0356")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Power_Protection:SP0502BAHT")
+		(at 111.76 129.54 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "974272d8-c9ac-402e-89a5-efb00dc48d48")
+		(property "Reference" "U35"
+			(at 117.475 127 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "H5VUT2U"
+			(at 117.475 128.905 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+			(at 111.76 129.54 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8756315245982175232"
+			(at 111.76 129.54 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Dual ESD protection, 5 V, 0.6 pF, SOT-23"
+			(at 111.76 129.54 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Class" "Preferred"
+			(at 111.76 129.54 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB PCBA" "Economic and Standard"
+			(at 111.76 129.54 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C20615824"
+			(at 111.76 129.54 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "H5VUT2U"
+			(at 111.76 129.54 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "hongjiacheng"
+			(at 111.76 129.54 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "hub-tusb8041"
+				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/707b9f96-77e4-4eb7-8594-852123765952"
+					(reference "U35")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 111.76 134.62 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "440d5521-440f-4c68-ac6c-b01284c4cdae")
+		(property "Reference" "#PWR0126"
+			(at 111.76 140.97 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 111.76 138.43 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 111.76 134.62 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 111.76 134.62 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 111.76 134.62 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "hub-tusb8041"
+				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/707b9f96-77e4-4eb7-8594-852123765952"
+					(reference "#PWR0126")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Power_Protection:SP0502BAHT")
+		(at 251.46 129.54 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "8bc2fa73-ad65-418b-aac9-a876f1309c3e")
+		(property "Reference" "U38"
+			(at 257.175 127 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "H5VUT2U"
+			(at 257.175 128.905 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+			(at 251.46 129.54 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8756315245982175232"
+			(at 251.46 129.54 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Dual ESD protection, 5 V, 0.6 pF, SOT-23"
+			(at 251.46 129.54 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Class" "Preferred"
+			(at 251.46 129.54 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB PCBA" "Economic and Standard"
+			(at 251.46 129.54 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C20615824"
+			(at 251.46 129.54 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "H5VUT2U"
+			(at 251.46 129.54 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "hongjiacheng"
+			(at 251.46 129.54 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "hub-tusb8041"
+				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/707b9f96-77e4-4eb7-8594-852123765952"
+					(reference "U38")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 251.46 134.62 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "6ff2b091-11ad-4985-b606-b755506229b1")
+		(property "Reference" "#PWR0332"
+			(at 251.46 140.97 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 251.46 138.43 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 251.46 134.62 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 251.46 134.62 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 251.46 134.62 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "hub-tusb8041"
+				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/707b9f96-77e4-4eb7-8594-852123765952"
+					(reference "#PWR0332")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Diode:1N4148WS")
+		(at 114.3 78.74 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "ecc334c4-a138-4ee3-89ba-6b321359fe93")
+		(property "Reference" "D21"
+			(at 111.76 78.74 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "1N4148WS"
+			(at 116.84 78.74 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Diode_SMD:D_SOD-323"
+			(at 114.3 78.74 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8579707645122699264"
+			(at 114.3 78.74 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "75V 0.15A Fast switching Diode, SOD-323"
+			(at 114.3 78.74 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "D"
+			(at 114.3 78.74 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 114.3 78.74 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C2128"
+			(at 114.3 78.74 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "1N4148WS"
+			(at 114.3 78.74 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Jiangsu Changjing Electronics Technology Co Ltd"
+			(at 114.3 78.74 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Class" "Basic"
+			(at 114.3 78.74 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB PCBA" "Economic and Standard"
+			(at 114.3 78.74 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "hub-tusb8041"
+				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/707b9f96-77e4-4eb7-8594-852123765952"
+					(reference "D21")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+5V")
+		(at 114.3 72.39 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "fbefdc13-b9de-4558-82a3-fe1553f4c432")
+		(property "Reference" "#PWR0354"
+			(at 114.3 76.2 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+5V"
+			(at 114.3 68.834 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 114.3 72.39 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 114.3 72.39 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
+			(at 114.3 72.39 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "hub-tusb8041"
+				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/707b9f96-77e4-4eb7-8594-852123765952"
+					(reference "#PWR0354")
 					(unit 1)
 				)
 			)

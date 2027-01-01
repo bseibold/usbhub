@@ -6705,7 +6705,222 @@
 		)
 		(uuid "3afca852-389c-4b59-be0e-3f9111cd4243")
 	)
-	(label "P1_FB"
+	(wire
+		(pts
+			(xy 299.72 107.95) (xy 299.72 110.49)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "eca3a896-5c3b-445c-b87e-c52e0ccbbe10")
+	)
+	(text "PD buck, 2.8..23 V set by DAC"
+		(at 38 25 0)
+		(effects
+			(font
+				(size 2.54 2.54)
+				(bold yes)
+			)
+			(justify left top)
+		)
+		(uuid "c0acbd55-c86b-485f-9610-4b6fdc03f771")
+	)
+	(text "Vout = 23.4 V - 6.25 x Vdac. DAC 0 V = maximum: set the DAC BEFORE raising SEL.\nBuck runs only while SEL is high. L >= 14 uH needed for 20 V out."
+		(at 38 31 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "28d6a5f0-340f-4b4e-9b1e-df9c6667b8b0")
+	)
+	(text "VBUS switches: PD path / 5 V path"
+		(at 236 25 0)
+		(effects
+			(font
+				(size 2.54 2.54)
+				(bold yes)
+			)
+			(justify left top)
+		)
+		(uuid "d1a26788-046c-4438-932b-c852294a694d")
+	)
+	(text "OVP: 20k = 24 V, 300k = 6.4 V. Limit: 47k + 10 mOhm = 3.4 A.\nEN pull-downs 10k because of up to 10 uA EN bias current."
+		(at 236 31 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "adce5693-fc0c-4fd1-bf47-856c7e849bd6")
+	)
+	(text "VBUS, discharge, sense"
+		(at 400 25 0)
+		(effects
+			(font
+				(size 2.54 2.54)
+				(bold yes)
+			)
+			(justify left top)
+		)
+		(uuid "eabc0b36-ee4c-44c0-b8df-34683694d1a8")
+	)
+	(text "Enable interlock"
+		(at 38 133 0)
+		(effects
+			(font
+				(size 2.54 2.54)
+				(bold yes)
+			)
+			(justify left top)
+		)
+		(uuid "0aa65460-0fe0-4b4d-bf54-a836b7bc9f16")
+	)
+	(text "GO = PWRCTL (hub) AND ON (STM32). SEL low: 5 V switch, SEL high: PD switch.\nOnly one of the two can be on. Everything is off without firmware."
+		(at 38 139 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "c25ce488-c94a-448b-b444-67c7fcd030a4")
+	)
+	(text "CC / D+/D- protection"
+		(at 225 133 0)
+		(effects
+			(font
+				(size 2.54 2.54)
+				(bold yes)
+			)
+			(justify left top)
+		)
+		(uuid "478e385b-e327-4ec4-b030-ac47e0e232c7")
+	)
+	(text "VCONN"
+		(at 310 133 0)
+		(effects
+			(font
+				(size 2.54 2.54)
+				(bold yes)
+			)
+			(justify left top)
+		)
+		(uuid "b3083fe5-35f0-461e-9926-5a3eb739a813")
+	)
+	(text "USB-C connector"
+		(at 38 235 0)
+		(effects
+			(font
+				(size 2.54 2.54)
+				(bold yes)
+			)
+			(justify left top)
+		)
+		(uuid "1cbc3aa6-2a43-48bf-bab8-9c5a71fd2ab1")
+	)
+	(text "SuperSpeed orientation mux"
+		(at 250 255 0)
+		(effects
+			(font
+				(size 2.54 2.54)
+				(bold yes)
+			)
+			(justify left top)
+		)
+		(uuid "0b337411-f5f9-4f78-9f77-e6789ab8ec0a")
+	)
+	(text "POL low: TX2/RX2 (CC2). POL high: TX1/RX1 (CC1).\nLanes, TX/RX channel and P/N at the mux are swapped for routing."
+		(at 250 261 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "248e6fd5-ed31-4166-8355-31676d7ad5ee")
+	)
+	(text "PLACEMENT: C74, then C72, C73: directly at U14 pins 2/1 (VIN, GND). Most important loop.   C75: at pin 6.   C76: at pins 7/8.\nL5: directly at U14 pin 8, small P3_SW area.   C77-C80: at the output end of L5, GND close to U14 GND.\nR48, R49, R50: directly at U14 pin 5 (FB), away from L5.   R51, C81: next to R50.   Thermal vias under U14."
+		(at 38 118.5 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 200 80 0 1)
+			)
+			(justify left top)
+		)
+		(uuid "0484658e-b616-4c99-a939-3ab021513799")
+	)
+	(text "PLACEMENT: R52: between C77-C80 and U15. R55: between +5V and U16. U17 directly beside R52.\nCSP/CSN and U17 traces from the inner side of the resistor pads (Kelvin), as a pair.\nC151: directly at U15 pins 10-12.   C83: near R52.   C84: at the +5V end of R55.   C86: directly at U16 pins 10-12.\nR53, R54, C82 at U15. R56, R57, C85 at U16. Thermal vias under both, wide copper (3 A)."
+		(at 236 119 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 200 80 0 1)
+			)
+			(justify left top)
+		)
+		(uuid "c6d62efa-05dd-4bfd-9a54-ba09c9ebd39c")
+	)
+	(text "PLACEMENT: D9: directly at the VBUS pins of J5.   C87, C88: at U15/U16 pins 1/2.\nR60, R61: some distance from other parts, they get hot while discharging.\nR58, R59, C89: next to the STM32."
+		(at 401 119 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 200 80 0 1)
+			)
+			(justify left top)
+		)
+		(uuid "f8ec64ef-ee64-485c-94fb-59d9f0c133c5")
+	)
+	(text "PLACEMENT: U20: as close to J5 as possible. Unprotected traces short and away from protected ones.\nC93: directly at U20 pin 10.   C94: directly at U20 pin 3.   C95, C96: at U20."
+		(at 195 224 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 200 80 0 1)
+			)
+			(justify left top)
+		)
+		(uuid "0561465a-8cc4-45fd-ac4f-de7b580d307e")
+	)
+	(text "PLACEMENT: Q9, Q11, F2: near U20. Traces for VCONN at least 0.3 mm wide."
+		(at 330 215 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 200 80 0 1)
+			)
+			(justify left top)
+		)
+		(uuid "63e15c42-b89b-4269-b8f3-a4dae271566f")
+	)
+	(text "PLACEMENT: U21, U22: right behind J5, before anything else. Pairs pass straight through the pads."
+		(at 38 356 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 200 80 0 1)
+			)
+			(justify left top)
+		)
+		(uuid "bda56d3b-5816-4d84-9e23-b4e08c32328a")
+	)
+	(text "PLACEMENT: U23: close to J5, connector side pins (12-19) facing J5.\nC97, C98: side by side between U23 and the hub chip, close to U23.\nC99, C100: directly at U23 pin 6."
+		(at 250 326 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 200 80 0 1)
+			)
+			(justify left top)
+		)
+		(uuid "b5a9098e-cbe3-45c2-b0c4-173ce1d136ca")
+	)
+	(label "P3_FB"
 		(at 93.98 66.04 0)
 		(effects
 			(font
@@ -6713,9 +6928,9 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "b2095720-60e3-4482-ac1c-8fd63abafed7")
+		(uuid "fecfdb99-b5d2-4db4-9351-b4954544cc66")
 	)
-	(label "P1_VCC"
+	(label "P3_VCC"
 		(at 73.66 68.58 180)
 		(effects
 			(font
@@ -6723,9 +6938,9 @@
 			)
 			(justify right bottom)
 		)
-		(uuid "e9ddaaff-75de-4e5e-bb49-92fa94f14171")
+		(uuid "ec62f03a-0b19-431d-b778-c3f68dc62730")
 	)
-	(label "P1_BOOT"
+	(label "P3_BOOT"
 		(at 93.98 58.42 0)
 		(effects
 			(font
@@ -6733,9 +6948,9 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "9c1e5e4a-f215-4201-965f-5d854a111f7d")
+		(uuid "d3ad5bb0-0aee-4aa1-923b-0a0dcd56b6dd")
 	)
-	(label "P1_SW"
+	(label "P3_SW"
 		(at 93.98 60.96 0)
 		(effects
 			(font
@@ -6743,9 +6958,9 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "654831fe-9f3d-436c-aebc-02e84945e924")
+		(uuid "70b19dc6-aef7-4ade-b9b4-c300601d0f03")
 	)
-	(label "P1_SW"
+	(label "P3_SW"
 		(at 123.19 60.96 180)
 		(effects
 			(font
@@ -6753,9 +6968,9 @@
 			)
 			(justify right bottom)
 		)
-		(uuid "7cc208df-f0dd-4e5f-99be-997aa021cb41")
+		(uuid "c01a1193-bf9b-4fb5-961a-ea85d178ecd5")
 	)
-	(label "P1_BUCK"
+	(label "P3_BUCK"
 		(at 140.97 60.96 0)
 		(effects
 			(font
@@ -6763,9 +6978,9 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "46029c70-05c8-4f84-abd0-6bc6efd09de7")
+		(uuid "777e1672-5de1-4122-859e-9f9740dff3bb")
 	)
-	(label "P1_VCC"
+	(label "P3_VCC"
 		(at 76.2 100.33 90)
 		(effects
 			(font
@@ -6773,9 +6988,9 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "dee907c7-8f4c-44ab-b47c-42c0d6221d21")
+		(uuid "3309a54b-45a4-43d2-b5e7-aac0955d0ab1")
 	)
-	(label "P1_BOOT"
+	(label "P3_BOOT"
 		(at 88.9 100.33 90)
 		(effects
 			(font
@@ -6783,9 +6998,9 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "7bac7538-acd2-49a7-aa6b-0d512ee554b4")
+		(uuid "42516513-8855-4aef-8ea1-af58fd8e4ff0")
 	)
-	(label "P1_SW"
+	(label "P3_SW"
 		(at 88.9 107.95 270)
 		(effects
 			(font
@@ -6793,9 +7008,9 @@
 			)
 			(justify right bottom)
 		)
-		(uuid "e3f1fde7-fd24-4a6a-aab9-5b957b51cfa4")
+		(uuid "c93db919-aa78-4a57-8198-6048d1747f02")
 	)
-	(label "P1_BUCK"
+	(label "P3_BUCK"
 		(at 101.6 100.33 90)
 		(effects
 			(font
@@ -6803,9 +7018,9 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "0c4de3d4-e42f-4b8a-bad3-922cd4b11676")
+		(uuid "f0108baf-fcfc-4845-a53f-1f1c64eba8c8")
 	)
-	(label "P1_BUCK"
+	(label "P3_BUCK"
 		(at 114.3 100.33 90)
 		(effects
 			(font
@@ -6813,9 +7028,9 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "1fe5c521-6cfe-4cf0-a2b5-d856985df012")
+		(uuid "64251a4f-17e4-44bf-9344-287625f9d487")
 	)
-	(label "P1_BUCK"
+	(label "P3_BUCK"
 		(at 127 100.33 90)
 		(effects
 			(font
@@ -6823,9 +7038,9 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "87793a32-ec12-4394-9c4b-b5982744ef89")
+		(uuid "a91c3de3-337d-446c-a035-37b7aee90093")
 	)
-	(label "P1_BUCK"
+	(label "P3_BUCK"
 		(at 139.7 100.33 90)
 		(effects
 			(font
@@ -6833,9 +7048,9 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "f3329514-5b19-4881-8bfd-493423f75de8")
+		(uuid "bc21c1a0-cca6-421f-8b8d-130f0b3a1905")
 	)
-	(label "P1_BUCK"
+	(label "P3_BUCK"
 		(at 152.4 100.33 90)
 		(effects
 			(font
@@ -6843,9 +7058,9 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "2ce4ebee-f555-4d8e-a3b4-e606eaaa8144")
+		(uuid "5fbcb79e-f181-4ea0-9eac-d681d081387e")
 	)
-	(label "P1_FB"
+	(label "P3_FB"
 		(at 152.4 107.95 270)
 		(effects
 			(font
@@ -6853,9 +7068,9 @@
 			)
 			(justify right bottom)
 		)
-		(uuid "bbecbdb3-837c-43c0-8066-2b62518fade2")
+		(uuid "8479a1bf-c9a3-4ba3-8af6-feb5ec9499cb")
 	)
-	(label "P1_FB"
+	(label "P3_FB"
 		(at 165.1 100.33 90)
 		(effects
 			(font
@@ -6863,9 +7078,9 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "563eb0d7-0b2f-4413-93c9-6b4b52c00812")
+		(uuid "9b034291-77ef-4750-b946-8d0e9b942520")
 	)
-	(label "P1_FB"
+	(label "P3_FB"
 		(at 177.8 100.33 90)
 		(effects
 			(font
@@ -6873,9 +7088,9 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "f0e374fb-cc27-4c7e-94fb-c2b7e2843ca6")
+		(uuid "35d79e9d-8f04-4789-8e9e-f866c6ebdef3")
 	)
-	(label "P1_DACF"
+	(label "P3_DACF"
 		(at 177.8 107.95 270)
 		(effects
 			(font
@@ -6883,9 +7098,9 @@
 			)
 			(justify right bottom)
 		)
-		(uuid "ce22b4d5-769b-4fc8-852d-bd1f08eb42bc")
+		(uuid "aa6a861b-d9a1-4566-8645-f80626777272")
 	)
-	(label "P1_DACF"
+	(label "P3_DACF"
 		(at 190.5 107.95 270)
 		(effects
 			(font
@@ -6893,9 +7108,9 @@
 			)
 			(justify right bottom)
 		)
-		(uuid "c721bb15-2748-455b-adf2-7fe686f08166")
+		(uuid "2bc99cc0-03e3-4a38-ad37-f0f06277a67b")
 	)
-	(label "P1_DACF"
+	(label "P3_DACF"
 		(at 203.2 100.33 90)
 		(effects
 			(font
@@ -6903,9 +7118,9 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "9c4c637c-b631-46ec-8921-7ccf024ede03")
+		(uuid "0f506fc7-5af6-4520-b3e9-e4001c0220c5")
 	)
-	(label "P1_VBUS"
+	(label "P3_VBUS"
 		(at 269.24 55.88 0)
 		(effects
 			(font
@@ -6913,9 +7128,9 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "15fafb68-01ae-4edb-9422-2b33014feaab")
+		(uuid "c38429dc-b74b-4db0-a599-d6888145f38d")
 	)
-	(label "P1_VBUS"
+	(label "P3_VBUS"
 		(at 269.24 58.42 0)
 		(effects
 			(font
@@ -6923,9 +7138,9 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "0aceea55-36e4-4021-b21e-9274977abb30")
+		(uuid "43f3cbb0-69e2-48f1-8be4-9228cc787974")
 	)
-	(label "P1_OV1"
+	(label "P3_OV1"
 		(at 269.24 60.96 0)
 		(effects
 			(font
@@ -6933,9 +7148,9 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "c7f77f3b-39ff-4cb4-82d2-71c5f75f8858")
+		(uuid "8e499f96-30c8-4300-bb29-faf6b9d57b8c")
 	)
-	(label "P1_EN_HV"
+	(label "P3_EN_HV"
 		(at 238.76 66.04 180)
 		(effects
 			(font
@@ -6943,9 +7158,9 @@
 			)
 			(justify right bottom)
 		)
-		(uuid "72ceda16-447a-4c14-a1f9-1bc64f091ca8")
+		(uuid "30277a58-ce82-4bd7-997f-bb6313e354ef")
 	)
-	(label "P1_SS1"
+	(label "P3_SS1"
 		(at 238.76 68.58 180)
 		(effects
 			(font
@@ -6953,9 +7168,9 @@
 			)
 			(justify right bottom)
 		)
-		(uuid "6ff2c254-688d-4506-a204-a3e7b5741fb5")
+		(uuid "b269dca0-f80b-4290-9f22-dcc86b5a5648")
 	)
-	(label "P1_IL1"
+	(label "P3_IL1"
 		(at 290.83 63.5 0)
 		(effects
 			(font
@@ -6963,9 +7178,9 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "4e800d2a-8129-44c0-a623-4ba1e3bcb788")
+		(uuid "0be39841-767c-4690-9938-54a96c3d11e7")
 	)
-	(label "P1_BUCK"
+	(label "P3_BUCK"
 		(at 238.76 63.5 180)
 		(effects
 			(font
@@ -6973,9 +7188,9 @@
 			)
 			(justify right bottom)
 		)
-		(uuid "6e987ce4-94cd-4836-8df8-3d72b93dc351")
+		(uuid "8b7ae490-2e46-4dfa-bb5e-bfe286352ea9")
 	)
-	(label "P1_VINT"
+	(label "P3_VINT"
 		(at 238.76 60.96 180)
 		(effects
 			(font
@@ -6983,9 +7198,9 @@
 			)
 			(justify right bottom)
 		)
-		(uuid "80db6421-d280-43ec-9218-2aaec112b1f8")
+		(uuid "c7353a0b-d221-4d0b-8b63-bd06d5796cfe")
 	)
-	(label "P1_VINT"
+	(label "P3_VINT"
 		(at 238.76 55.88 180)
 		(effects
 			(font
@@ -6993,9 +7208,9 @@
 			)
 			(justify right bottom)
 		)
-		(uuid "ac426132-7f8f-4e4a-a912-43c19c064793")
+		(uuid "213e81b1-f9ba-47c8-916b-08823da745b8")
 	)
-	(label "P1_VINT"
+	(label "P3_VINT"
 		(at 238.76 58.42 180)
 		(effects
 			(font
@@ -7003,9 +7218,9 @@
 			)
 			(justify right bottom)
 		)
-		(uuid "5a401c15-d904-44f6-b505-d40a027f4922")
+		(uuid "075e9663-58d6-46d5-a0db-58e4e386c80d")
 	)
-	(label "P1_VBUS"
+	(label "P3_VBUS"
 		(at 360.68 55.88 0)
 		(effects
 			(font
@@ -7013,9 +7228,9 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "4c549d13-6432-455d-b719-2a3607e17fd2")
+		(uuid "f5efb6b8-c780-4770-886e-0ab168f591d7")
 	)
-	(label "P1_VBUS"
+	(label "P3_VBUS"
 		(at 360.68 58.42 0)
 		(effects
 			(font
@@ -7023,9 +7238,9 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "042b39e4-7253-45cc-bd04-9f004201a548")
+		(uuid "9a79c6d9-6c11-402c-a4fa-5e2e80cc11c8")
 	)
-	(label "P1_OV2"
+	(label "P3_OV2"
 		(at 360.68 60.96 0)
 		(effects
 			(font
@@ -7033,9 +7248,9 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "c84db607-3ad8-4758-8e47-405f0d771d10")
+		(uuid "843027c6-44d0-4bb2-9f6a-ce96a085038e")
 	)
-	(label "P1_EN_5V"
+	(label "P3_EN_5V"
 		(at 322.58 66.04 180)
 		(effects
 			(font
@@ -7043,9 +7258,9 @@
 			)
 			(justify right bottom)
 		)
-		(uuid "e512cfe2-0227-42aa-8d89-3f3f30915395")
+		(uuid "938c2c87-baa8-4329-8ef9-edad6c68f286")
 	)
-	(label "P1_SS2"
+	(label "P3_SS2"
 		(at 330.2 68.58 180)
 		(effects
 			(font
@@ -7053,9 +7268,9 @@
 			)
 			(justify right bottom)
 		)
-		(uuid "976b8fd8-289d-46c6-b9cb-b9c5c93dedb5")
+		(uuid "32bf9696-2aac-4cfd-8078-a0d1a279b4bc")
 	)
-	(label "P1_IL2"
+	(label "P3_IL2"
 		(at 382.27 63.5 0)
 		(effects
 			(font
@@ -7063,9 +7278,9 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "a26f26e0-29ae-4920-bccc-0190dee17c51")
+		(uuid "b0725e63-16eb-40cb-8d72-215ad7368d0a")
 	)
-	(label "P1_V5INT"
+	(label "P3_V5INT"
 		(at 322.58 60.96 180)
 		(effects
 			(font
@@ -7073,9 +7288,9 @@
 			)
 			(justify right bottom)
 		)
-		(uuid "ef1c983f-8c96-4cde-bdf6-31fc17eefb08")
+		(uuid "f837208c-8cdb-4361-ba7b-0985e9c063cd")
 	)
-	(label "P1_V5INT"
+	(label "P3_V5INT"
 		(at 330.2 55.88 180)
 		(effects
 			(font
@@ -7083,9 +7298,9 @@
 			)
 			(justify right bottom)
 		)
-		(uuid "816e26e5-b886-46ff-97a9-356f5a837fcd")
+		(uuid "08e0017a-899c-40c8-811e-a506fb90c037")
 	)
-	(label "P1_V5INT"
+	(label "P3_V5INT"
 		(at 330.2 58.42 180)
 		(effects
 			(font
@@ -7093,9 +7308,9 @@
 			)
 			(justify right bottom)
 		)
-		(uuid "be2cf536-aa19-4687-bfc0-d3822d3f1f1a")
+		(uuid "732500ab-c94c-4d4f-841b-6aab03e8a506")
 	)
-	(label "P1_BUCK"
+	(label "P3_BUCK"
 		(at 236.22 100.33 90)
 		(effects
 			(font
@@ -7103,9 +7318,9 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "78ef32db-3526-4265-852a-e9a1cadfbc66")
+		(uuid "213f32bf-3fd2-4c4b-b6b7-2ba7e83382c6")
 	)
-	(label "P1_VINT"
+	(label "P3_VINT"
 		(at 236.22 107.95 270)
 		(effects
 			(font
@@ -7113,9 +7328,9 @@
 			)
 			(justify right bottom)
 		)
-		(uuid "444676bd-ae7b-4708-a374-98bf55d1ee1a")
+		(uuid "5c1417c5-b673-4a9f-9880-7cd7de4de33a")
 	)
-	(label "P1_SS1"
+	(label "P3_SS1"
 		(at 248.92 100.33 90)
 		(effects
 			(font
@@ -7123,9 +7338,9 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "a24db7fe-93f1-4281-96ef-f9f66b4c3fc9")
+		(uuid "b0e842f2-5c38-42b8-9da1-21ee14423457")
 	)
-	(label "P1_OV1"
+	(label "P3_OV1"
 		(at 261.62 100.33 90)
 		(effects
 			(font
@@ -7133,9 +7348,9 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "4285c9c5-d8a4-48ab-9c32-95cb75ab51bb")
+		(uuid "fbccb699-1b17-4878-8dee-555fad77f20d")
 	)
-	(label "P1_IL1"
+	(label "P3_IL1"
 		(at 274.32 100.33 90)
 		(effects
 			(font
@@ -7143,9 +7358,9 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "8f9c12a5-0942-4126-91d5-ea67d590dd43")
+		(uuid "630dda82-4a56-4202-8986-d247f893bc51")
 	)
-	(label "P1_VINT"
+	(label "P3_VINT"
 		(at 287.02 100.33 90)
 		(effects
 			(font
@@ -7153,9 +7368,9 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "d4994a60-4e64-49fc-a434-e59160184c52")
+		(uuid "87c79099-d8e9-4287-b18a-fa71135b885d")
 	)
-	(label "P1_V5INT"
+	(label "P3_V5INT"
 		(at 312.42 107.95 270)
 		(effects
 			(font
@@ -7163,9 +7378,9 @@
 			)
 			(justify right bottom)
 		)
-		(uuid "2c529162-3190-4d2b-85fb-6757c8d1e8d8")
+		(uuid "b92cc05f-6547-474d-8bc2-2521498d01ed")
 	)
-	(label "P1_SS2"
+	(label "P3_SS2"
 		(at 337.82 100.33 90)
 		(effects
 			(font
@@ -7173,9 +7388,9 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "77a1e43a-31bc-4f70-ade5-c195ec4ca09d")
+		(uuid "047166e1-0797-4f71-9e69-9643d614f1e4")
 	)
-	(label "P1_OV2"
+	(label "P3_OV2"
 		(at 350.52 100.33 90)
 		(effects
 			(font
@@ -7183,9 +7398,9 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "eb3480b1-62ec-419c-b981-1472d2ae343d")
+		(uuid "edc6d1e1-e68c-48a8-a52f-c5424add7315")
 	)
-	(label "P1_IL2"
+	(label "P3_IL2"
 		(at 363.22 100.33 90)
 		(effects
 			(font
@@ -7193,9 +7408,9 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "e4a4a2ca-6373-425f-9607-4fda763aa09c")
+		(uuid "f8d6ce62-a6a8-435d-bfff-578d6629a6c3")
 	)
-	(label "P1_V5INT"
+	(label "P3_V5INT"
 		(at 375.92 100.33 90)
 		(effects
 			(font
@@ -7203,9 +7418,9 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "1e6ecd95-0d44-4c4c-8e03-6474da842b55")
+		(uuid "1bfe1f4b-33ab-48a8-a439-740ab190642c")
 	)
-	(label "P1_BUCK"
+	(label "P3_BUCK"
 		(at 187.96 60.96 180)
 		(effects
 			(font
@@ -7213,9 +7428,9 @@
 			)
 			(justify right bottom)
 		)
-		(uuid "933edb63-3292-40b4-8a11-214f391fee86")
+		(uuid "37a25958-402e-4c32-a4f3-fe6277bb0126")
 	)
-	(label "P1_VINT"
+	(label "P3_VINT"
 		(at 187.96 66.04 180)
 		(effects
 			(font
@@ -7223,9 +7438,9 @@
 			)
 			(justify right bottom)
 		)
-		(uuid "c51e308a-3377-4b42-b448-ff69eaa8d944")
+		(uuid "cf50f7fe-dc37-4f32-9256-5ae73956a999")
 	)
-	(label "P1_VBUS"
+	(label "P3_VBUS"
 		(at 401.32 59.69 90)
 		(effects
 			(font
@@ -7233,9 +7448,9 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "fec067d5-f94e-4bec-b31f-9c8bdfd710c8")
+		(uuid "0f61815e-0137-4c7f-ba13-6730a2aaf302")
 	)
-	(label "P1_VBUS"
+	(label "P3_VBUS"
 		(at 414.02 59.69 90)
 		(effects
 			(font
@@ -7243,9 +7458,9 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "8601dd94-581b-4d2f-b9ae-f2e75e98b687")
+		(uuid "814ae4ca-ae41-4a57-8427-d19fd78154e3")
 	)
-	(label "P1_VBUS"
+	(label "P3_VBUS"
 		(at 426.72 59.69 90)
 		(effects
 			(font
@@ -7253,9 +7468,9 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "a2600720-d69b-4697-bcd9-6b36fef19e7f")
+		(uuid "1b22dd0e-8f67-46e5-9025-0b4fcc221350")
 	)
-	(label "P1_VBUS"
+	(label "P3_VBUS"
 		(at 439.42 59.69 90)
 		(effects
 			(font
@@ -7263,9 +7478,9 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "deaacf6c-167d-468b-b981-cf78c8ce6639")
+		(uuid "a24e3287-3040-443f-b8f4-b89378d5eb7d")
 	)
-	(label "P1_VBUS"
+	(label "P3_VBUS"
 		(at 477.52 59.69 90)
 		(effects
 			(font
@@ -7273,9 +7488,9 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "a3eb36e4-bc86-4c75-b047-bd1032c9ff59")
+		(uuid "0e22f411-f275-44cc-8ab5-d5386267d782")
 	)
-	(label "P1_DISR"
+	(label "P3_DISR"
 		(at 477.52 67.31 270)
 		(effects
 			(font
@@ -7283,9 +7498,9 @@
 			)
 			(justify right bottom)
 		)
-		(uuid "371a0c8f-fe41-4f96-a612-d87ecb354dc1")
+		(uuid "af6de37d-a0a1-4c64-b007-1bf21224ef16")
 	)
-	(label "P1_VBUS"
+	(label "P3_VBUS"
 		(at 490.22 59.69 90)
 		(effects
 			(font
@@ -7293,9 +7508,9 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "79a11db7-1cbb-4bf9-8ee4-26fbef63622f")
+		(uuid "2afcd4f4-9bbd-4de8-80c4-1651c59a7d72")
 	)
-	(label "P1_DISR"
+	(label "P3_DISR"
 		(at 490.22 67.31 270)
 		(effects
 			(font
@@ -7303,9 +7518,9 @@
 			)
 			(justify right bottom)
 		)
-		(uuid "736d6954-72c5-4b9e-b70e-562c9a7f0973")
+		(uuid "0fa7e914-322d-4740-91bf-e237874d0378")
 	)
-	(label "P1_DISR"
+	(label "P3_DISR"
 		(at 403.86 99.06 90)
 		(effects
 			(font
@@ -7313,9 +7528,9 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "d221aefe-a6e4-4a39-b630-042c287817d0")
+		(uuid "86b6d289-7173-416b-9e89-01cccc55e2a4")
 	)
-	(label "P1_VBUS"
+	(label "P3_VBUS"
 		(at 477.52 104.14 270)
 		(effects
 			(font
@@ -7323,9 +7538,9 @@
 			)
 			(justify right bottom)
 		)
-		(uuid "291d72b5-9a70-4a6c-a19d-4c6421ceb4b3")
+		(uuid "f977cef2-40c2-4a9d-923e-be22730ed115")
 	)
-	(label "P1_BUCK"
+	(label "P3_BUCK"
 		(at 497.84 104.14 270)
 		(effects
 			(font
@@ -7333,9 +7548,9 @@
 			)
 			(justify right bottom)
 		)
-		(uuid "41ef8e23-3c4a-46bf-bf62-79fc7cb6ef73")
+		(uuid "8e57dbac-86fe-4780-b7d6-0eb9612a70ca")
 	)
-	(label "P1_GO"
+	(label "P3_GO"
 		(at 78.74 162.56 0)
 		(effects
 			(font
@@ -7343,9 +7558,9 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "74a1252a-d0be-4f01-9640-a0054ff62b56")
+		(uuid "1ed42813-e40f-4abb-8058-87950ef0d139")
 	)
-	(label "P1_GO"
+	(label "P3_GO"
 		(at 114.3 162.56 180)
 		(effects
 			(font
@@ -7353,9 +7568,9 @@
 			)
 			(justify right bottom)
 		)
-		(uuid "34807e39-af0c-4271-801e-06e5ff18a6ee")
+		(uuid "184ea705-2470-451a-abea-eca6eec6aab3")
 	)
-	(label "P1_EN_HV"
+	(label "P3_EN_HV"
 		(at 134.62 165.1 0)
 		(effects
 			(font
@@ -7363,9 +7578,9 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "b07262a7-49e4-4ef5-aefd-07b9c8154570")
+		(uuid "59726853-8e4b-4d96-b813-b9f5401fa1be")
 	)
-	(label "P1_EN_5V"
+	(label "P3_EN_5V"
 		(at 134.62 160.02 0)
 		(effects
 			(font
@@ -7373,9 +7588,9 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "8f4f5171-6feb-482e-b519-a028a5d2b685")
+		(uuid "5054420a-0553-4870-87bd-2f09d18743fc")
 	)
-	(label "P1_EN_HV"
+	(label "P3_EN_HV"
 		(at 63.5 196.85 90)
 		(effects
 			(font
@@ -7383,9 +7598,9 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "f357fe0a-e33e-4f2b-abdc-ce2ccb6afdf0")
+		(uuid "baf74b81-b4d8-49c5-b338-d9c2b8c1493f")
 	)
-	(label "P1_EN_5V"
+	(label "P3_EN_5V"
 		(at 76.2 196.85 90)
 		(effects
 			(font
@@ -7393,9 +7608,9 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "d330ff88-a034-45fb-9a9c-ae0ab63257cd")
+		(uuid "86384242-a2c2-436c-a487-2f87bbbd7d08")
 	)
-	(label "P1_LA"
+	(label "P3_LA"
 		(at 114.3 204.47 270)
 		(effects
 			(font
@@ -7403,9 +7618,9 @@
 			)
 			(justify right bottom)
 		)
-		(uuid "1f5bc5eb-0493-4d8f-89d4-4b1306aac1a6")
+		(uuid "0ac3b43e-9f27-4f8b-8532-a8647cdf33bc")
 	)
-	(label "P1_LK"
+	(label "P3_LK"
 		(at 127 209.55 270)
 		(effects
 			(font
@@ -7413,9 +7628,9 @@
 			)
 			(justify right bottom)
 		)
-		(uuid "43a313bf-b061-4c77-b09e-2c7d0b7e3569")
+		(uuid "0e82b0c7-b40f-4e60-8c99-9bf92ad9173c")
 	)
-	(label "P1_LA"
+	(label "P3_LA"
 		(at 127 191.77 90)
 		(effects
 			(font
@@ -7423,9 +7638,9 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "35d79448-5420-422e-bb19-a196efe052df")
+		(uuid "c103c5fe-aff8-4e7f-af98-fe45746bbc06")
 	)
-	(label "P1_LF"
+	(label "P3_LF"
 		(at 139.7 204.47 270)
 		(effects
 			(font
@@ -7433,9 +7648,9 @@
 			)
 			(justify right bottom)
 		)
-		(uuid "8236fa98-c0c3-4700-b0e6-4f0a50cb61ed")
+		(uuid "e72f3abc-9b9d-4755-8776-d35adc602023")
 	)
-	(label "P1_LF"
+	(label "P3_LF"
 		(at 152.4 191.77 90)
 		(effects
 			(font
@@ -7443,9 +7658,9 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "11ef18b3-1f08-42de-80c1-ab519ee6a0d2")
+		(uuid "2d03b6dc-4002-4469-8246-64f6d51972c5")
 	)
-	(label "P1_GO"
+	(label "P3_GO"
 		(at 170.18 162.56 180)
 		(effects
 			(font
@@ -7453,9 +7668,9 @@
 			)
 			(justify right bottom)
 		)
-		(uuid "f1d0f9bf-00c8-4417-9517-4588fbaf6d61")
+		(uuid "e636f0f2-73c0-419b-ab60-b43932440271")
 	)
-	(label "P1_LK"
+	(label "P3_LK"
 		(at 177.8 157.48 90)
 		(effects
 			(font
@@ -7463,9 +7678,9 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "dee431e5-3895-4da4-8e76-fbf9df854de3")
+		(uuid "c4dd890a-caeb-48ab-9cf1-f2c4ed0570bc")
 	)
-	(label "P1_CD_P"
+	(label "P3_CD_P"
 		(at 238.76 177.8 180)
 		(effects
 			(font
@@ -7473,9 +7688,9 @@
 			)
 			(justify right bottom)
 		)
-		(uuid "263e791e-851e-4d24-9380-5a278edd06be")
+		(uuid "dddc5679-1818-4902-a3a2-37799bbd8f8a")
 	)
-	(label "P1_CD_N"
+	(label "P3_CD_N"
 		(at 238.76 180.34 180)
 		(effects
 			(font
@@ -7483,9 +7698,9 @@
 			)
 			(justify right bottom)
 		)
-		(uuid "e86d4827-2548-4bce-b600-c848f7ab4f13")
+		(uuid "5cabe54e-1657-4d45-a9b5-4178e80e77a3")
 	)
-	(label "P1_VBIAS"
+	(label "P3_VBIAS"
 		(at 264.16 180.34 0)
 		(effects
 			(font
@@ -7493,9 +7708,9 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "d36fdcb2-88d8-42f5-b23d-1ae8906eb60a")
+		(uuid "acf9133b-bcc8-4b67-b903-d6f5b37cd68f")
 	)
-	(label "P1_CC1"
+	(label "P3_CC1"
 		(at 238.76 160.02 180)
 		(effects
 			(font
@@ -7503,9 +7718,9 @@
 			)
 			(justify right bottom)
 		)
-		(uuid "877efe29-7e1d-4782-b9f0-0d1b2e4cee36")
+		(uuid "bd4d10dd-0598-4099-b638-19defb9b2eda")
 	)
-	(label "P1_CC2"
+	(label "P3_CC2"
 		(at 231.14 162.56 180)
 		(effects
 			(font
@@ -7513,9 +7728,9 @@
 			)
 			(justify right bottom)
 		)
-		(uuid "b0096eba-de82-47a8-a37b-99b364cf9e09")
+		(uuid "d09ae7df-75cc-4efd-97d2-e4b5b90c5bb8")
 	)
-	(label "P1_VBIAS"
+	(label "P3_VBIAS"
 		(at 208.28 209.55 90)
 		(effects
 			(font
@@ -7523,9 +7738,9 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "a986b617-91a1-4fce-9a52-955a054549d4")
+		(uuid "84608f16-a3a6-4717-b74f-e3d1b33a68c0")
 	)
-	(label "P1_VCN"
+	(label "P3_VCN"
 		(at 312.42 166.37 270)
 		(effects
 			(font
@@ -7533,9 +7748,9 @@
 			)
 			(justify right bottom)
 		)
-		(uuid "f1bddcfe-e81d-479a-9384-a2cdad1d22a3")
+		(uuid "627a70b7-474c-4850-b2a9-dd66fa1b97a2")
 	)
-	(label "P1_VG1"
+	(label "P3_VG1"
 		(at 342.9 162.56 180)
 		(effects
 			(font
@@ -7543,9 +7758,9 @@
 			)
 			(justify right bottom)
 		)
-		(uuid "068c7245-df4e-4f0e-9918-1813ce43a29c")
+		(uuid "f2f7d95d-af7e-4a75-90fe-93709d036478")
 	)
-	(label "P1_VCN"
+	(label "P3_VCN"
 		(at 350.52 167.64 270)
 		(effects
 			(font
@@ -7553,9 +7768,9 @@
 			)
 			(justify right bottom)
 		)
-		(uuid "d22560fc-1870-4ef5-a651-d2e44d072266")
+		(uuid "60f45053-ebd4-495f-ba05-dc81201a7da6")
 	)
-	(label "P1_VCN"
+	(label "P3_VCN"
 		(at 365.76 158.75 90)
 		(effects
 			(font
@@ -7563,9 +7778,9 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "db27d6f2-8708-4903-b55f-c934d9273e74")
+		(uuid "c0bac5e0-ebb2-4455-9aea-a79c1c838a71")
 	)
-	(label "P1_VG1"
+	(label "P3_VG1"
 		(at 365.76 166.37 270)
 		(effects
 			(font
@@ -7573,9 +7788,9 @@
 			)
 			(justify right bottom)
 		)
-		(uuid "01e8e7da-b3d9-4238-8bb4-8d10f7e8fe5d")
+		(uuid "2ce22232-2af7-4194-93fa-2e9423ec9df1")
 	)
-	(label "P1_VG1"
+	(label "P3_VG1"
 		(at 386.08 157.48 90)
 		(effects
 			(font
@@ -7583,9 +7798,9 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "fbb96498-3658-4f20-bdda-9a3f08fbcae8")
+		(uuid "1ee24921-bb0f-4e56-a445-b4e11d861d38")
 	)
-	(label "P1_VG2"
+	(label "P3_VG2"
 		(at 419.1 162.56 180)
 		(effects
 			(font
@@ -7593,9 +7808,9 @@
 			)
 			(justify right bottom)
 		)
-		(uuid "ce3ca495-9b4a-4a7e-95a9-ccb16e3cbc7d")
+		(uuid "f510befb-4cc7-4921-8df2-3a3d18ba0e33")
 	)
-	(label "P1_VCN"
+	(label "P3_VCN"
 		(at 426.72 167.64 270)
 		(effects
 			(font
@@ -7603,9 +7818,9 @@
 			)
 			(justify right bottom)
 		)
-		(uuid "54529245-6624-46db-a919-ce90c0cefe4d")
+		(uuid "02992ea5-54fb-4be0-b0dc-fd0c24a8984f")
 	)
-	(label "P1_VCN"
+	(label "P3_VCN"
 		(at 441.96 158.75 90)
 		(effects
 			(font
@@ -7613,9 +7828,9 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "c8399d73-4bb1-4dcf-8fff-b7f944c1154d")
+		(uuid "53a59b7e-f1d7-4dfd-becf-55563510562f")
 	)
-	(label "P1_VG2"
+	(label "P3_VG2"
 		(at 441.96 166.37 270)
 		(effects
 			(font
@@ -7623,9 +7838,9 @@
 			)
 			(justify right bottom)
 		)
-		(uuid "e7813579-50c2-4418-a4ba-1aabe4795d3b")
+		(uuid "7b979d63-27d7-4415-a220-3e10c1d91064")
 	)
-	(label "P1_VG2"
+	(label "P3_VG2"
 		(at 462.28 157.48 90)
 		(effects
 			(font
@@ -7633,9 +7848,9 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "b0b92596-d2b5-4ee6-9a0a-1fb40dd16098")
+		(uuid "28fbd90d-71c1-447f-a334-e4d2ae6159fe")
 	)
-	(label "P1_VBUS"
+	(label "P3_VBUS"
 		(at 81.28 276.86 0)
 		(effects
 			(font
@@ -7643,9 +7858,9 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "5963b757-a7b7-4a30-81be-7bb91bd71494")
+		(uuid "638b02ab-82c0-41f3-bf1d-94a310b5a0e5")
 	)
-	(label "P1_CC1"
+	(label "P3_CC1"
 		(at 81.28 281.94 0)
 		(effects
 			(font
@@ -7653,9 +7868,9 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "24e05e92-5126-4588-9c24-ddef7a898fb9")
+		(uuid "9a0cfa2f-2168-408d-a8e8-0b23de5d8607")
 	)
-	(label "P1_CC2"
+	(label "P3_CC2"
 		(at 81.28 284.48 0)
 		(effects
 			(font
@@ -7663,9 +7878,9 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "d73d745f-cde8-4829-bed4-c5a99498c72b")
+		(uuid "3514dcf2-7b58-47ec-a367-f3cab2a034ec")
 	)
-	(label "P1_CD_P"
+	(label "P3_CD_P"
 		(at 81.28 294.64 0)
 		(effects
 			(font
@@ -7673,9 +7888,9 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "cd9201c1-e7c5-464c-9375-f17073be06d0")
+		(uuid "67027ec8-b7e8-43e2-9535-7d4cee040dfd")
 	)
-	(label "P1_CD_P"
+	(label "P3_CD_P"
 		(at 81.28 297.18 0)
 		(effects
 			(font
@@ -7683,9 +7898,9 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "2b67798f-ce43-4a97-8c78-931800bfa422")
+		(uuid "47f7194d-d62e-405d-8c83-f4e184457a76")
 	)
-	(label "P1_CD_N"
+	(label "P3_CD_N"
 		(at 81.28 289.56 0)
 		(effects
 			(font
@@ -7693,9 +7908,9 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "0845e8e6-2981-4279-89ac-49c62a814a19")
+		(uuid "09d1e55b-99b5-4086-8b90-2c8f94a5d6d7")
 	)
-	(label "P1_CD_N"
+	(label "P3_CD_N"
 		(at 81.28 292.1 0)
 		(effects
 			(font
@@ -7703,9 +7918,9 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "8b025cd0-f837-483c-b29a-145ef1bc2edc")
+		(uuid "b681443a-7605-4c63-8829-7064091b2b4a")
 	)
-	(label "P1_CTX1_P"
+	(label "P3_CTX1_P"
 		(at 81.28 312.42 0)
 		(effects
 			(font
@@ -7713,9 +7928,9 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "33bdee95-6543-4783-b3fe-db47455a9cc1")
+		(uuid "04b3a1f7-7c76-4143-863d-1ebb68f55cb4")
 	)
-	(label "P1_CTX1_N"
+	(label "P3_CTX1_N"
 		(at 81.28 309.88 0)
 		(effects
 			(font
@@ -7723,9 +7938,9 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "37131a5d-60f6-4eb4-a513-0ded18f7f797")
+		(uuid "8da13010-237e-44b1-8013-2a2af3067f53")
 	)
-	(label "P1_CRX1_P"
+	(label "P3_CRX1_P"
 		(at 81.28 304.8 0)
 		(effects
 			(font
@@ -7733,9 +7948,9 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "bde66204-fc94-4a3b-8829-c7ee60ad3e37")
+		(uuid "6d6ffaa7-be1c-4f0a-8e2f-b00389e3a813")
 	)
-	(label "P1_CRX1_N"
+	(label "P3_CRX1_N"
 		(at 81.28 302.26 0)
 		(effects
 			(font
@@ -7743,9 +7958,9 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "aaae7cfd-980a-465c-b2c3-c3965117635a")
+		(uuid "7eeca086-6efa-4806-8a91-11cc9b94300c")
 	)
-	(label "P1_CTX2_P"
+	(label "P3_CTX2_P"
 		(at 81.28 327.66 0)
 		(effects
 			(font
@@ -7753,9 +7968,9 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "6c27e7ed-9489-40b7-9f50-5db5cdd976b1")
+		(uuid "8a42fd20-7920-4338-9e4e-763598975957")
 	)
-	(label "P1_CTX2_N"
+	(label "P3_CTX2_N"
 		(at 81.28 325.12 0)
 		(effects
 			(font
@@ -7763,9 +7978,9 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "73f99908-8bd9-4cdc-b304-8257a833f10b")
+		(uuid "b7e38464-01a1-491a-958f-3d73c2e77a64")
 	)
-	(label "P1_CRX2_P"
+	(label "P3_CRX2_P"
 		(at 81.28 320.04 0)
 		(effects
 			(font
@@ -7773,9 +7988,9 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "8c045d8c-1085-4aa9-9802-6febd7c46533")
+		(uuid "2f40a410-d642-4c41-9735-274162ce4d7c")
 	)
-	(label "P1_CRX2_N"
+	(label "P3_CRX2_N"
 		(at 81.28 317.5 0)
 		(effects
 			(font
@@ -7783,269 +7998,9 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "35495a86-d316-4eef-ba87-5ee9dab023c1")
+		(uuid "68022ec4-b9d9-48d0-b260-4d3484d13577")
 	)
-	(label "P1_CTX1_P"
-		(at 149.86 266.7 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "497c0c52-d81d-4886-ac77-512b8607bd3e")
-	)
-	(label "P1_CTX1_P"
-		(at 149.86 269.24 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "cfdf16ed-2d08-48af-82fa-6ca78c3d2434")
-	)
-	(label "P1_CTX1_N"
-		(at 149.86 271.78 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "124341ab-6b43-4114-a0fa-f82f2ac9ac60")
-	)
-	(label "P1_CTX1_N"
-		(at 149.86 274.32 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "c0aa5631-f9e6-4a3f-aaf8-804fbe357d0c")
-	)
-	(label "P1_CRX1_N"
-		(at 149.86 279.4 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "fa2d0417-c272-467e-bfca-816ba357a9ce")
-	)
-	(label "P1_CRX1_N"
-		(at 149.86 281.94 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "d7fd6033-df33-4734-a749-5bc4ece980bd")
-	)
-	(label "P1_CRX1_P"
-		(at 149.86 284.48 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "8e01b847-9c74-429a-84d0-72adb8790918")
-	)
-	(label "P1_CRX1_P"
-		(at 149.86 287.02 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "bfee198f-462d-4e3d-8968-79068086460a")
-	)
-	(label "P1_CTX2_P"
-		(at 149.86 307.34 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "ba7ccca6-7736-4799-8992-08d384ce8c33")
-	)
-	(label "P1_CTX2_P"
-		(at 149.86 309.88 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "7f60ce3a-518f-4d12-a73f-b2d03fa50eec")
-	)
-	(label "P1_CTX2_N"
-		(at 149.86 312.42 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "0bcca750-c245-45d3-b7fa-6835918cc296")
-	)
-	(label "P1_CTX2_N"
-		(at 149.86 314.96 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "b0627f13-5aec-4ffa-b965-f171591d8385")
-	)
-	(label "P1_CRX2_N"
-		(at 149.86 320.04 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "6a840656-3a5e-4db7-a8a3-3ba3112ff5b0")
-	)
-	(label "P1_CRX2_N"
-		(at 149.86 322.58 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "da6f3b8d-d5ba-4644-b485-1489be611398")
-	)
-	(label "P1_CRX2_P"
-		(at 149.86 325.12 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "b6c6df2b-babb-484b-a90d-630c150aedd6")
-	)
-	(label "P1_CRX2_P"
-		(at 149.86 327.66 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "7595e59b-7444-4b1a-9692-7ee06a3f1b79")
-	)
-	(label "P1_MTX_P"
-		(at 252.73 287.02 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "b94c421a-f1a7-447c-a45d-228854179be3")
-	)
-	(label "P1_MTX_N"
-		(at 231.14 289.56 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "048a3891-aaa2-4932-bce6-f7da298d2dc9")
-	)
-	(label "P1_CTX1_P"
-		(at 285.75 287.02 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "581a3574-97fc-46d4-9fa4-bc81a5e62ecb")
-	)
-	(label "P1_CTX1_N"
-		(at 285.75 289.56 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "1711c9a5-59b9-4209-8667-66eb75ee809c")
-	)
-	(label "P1_CRX1_P"
-		(at 285.75 292.1 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "b13df6f3-ba9c-4db5-ab77-846f5beb6723")
-	)
-	(label "P1_CRX1_N"
-		(at 285.75 294.64 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "d79c0b10-dd2c-4689-9874-8bf617c6a373")
-	)
-	(label "P1_CTX2_P"
-		(at 285.75 297.18 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "1e5ae076-754a-4523-9217-73aee55d46e1")
-	)
-	(label "P1_CTX2_N"
-		(at 285.75 299.72 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "d72df080-a894-432d-a8d2-04ce1741dffc")
-	)
-	(label "P1_CRX2_P"
-		(at 285.75 302.26 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "7f2a91cc-1d5b-43a3-ad8c-2cb9e8ee03b6")
-	)
-	(label "P1_CRX2_N"
-		(at 285.75 304.8 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "3d254bc5-0bc4-483b-abd5-17401324da27")
-	)
-	(label "P1_MTX_P"
+	(label "P3_MTX_P"
 		(at 346.71 287.02 0)
 		(effects
 			(font
@@ -8053,9 +8008,9 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "827397e9-b206-4641-b74e-bd0eb6a11561")
+		(uuid "ed13d3fc-ef15-44fe-9d42-f968ad2ac4a0")
 	)
-	(label "P1_MTX_N"
+	(label "P3_MTX_N"
 		(at 346.71 297.18 0)
 		(effects
 			(font
@@ -8063,7 +8018,277 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "11e6742a-d70b-4cda-adb2-df44ef4f63a9")
+		(uuid "810b2742-6cdd-40da-96a1-2028be39cb04")
+	)
+	(label "P3_CRX1_N"
+		(at 149.86 266.7 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "09f2f446-e77d-4df8-802b-6fc143ca8526")
+	)
+	(label "P3_CRX1_N"
+		(at 149.86 269.24 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "d6f3197b-056e-4f7b-b9be-ef844ce57704")
+	)
+	(label "P3_CRX1_P"
+		(at 149.86 271.78 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "b1e1aa9a-92c8-4039-8b33-b722e1737909")
+	)
+	(label "P3_CRX1_P"
+		(at 149.86 274.32 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "9f4edc21-36e1-44d9-a36c-bb4926f4336b")
+	)
+	(label "P3_CTX1_N"
+		(at 149.86 279.4 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "20f0bc2d-75c9-4e95-87b8-83bdaa51ae53")
+	)
+	(label "P3_CTX1_N"
+		(at 149.86 281.94 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "f1690f1b-179a-4b1e-ae12-f55ffeb8d973")
+	)
+	(label "P3_CTX1_P"
+		(at 149.86 284.48 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "fe864eea-ae8c-4740-86b7-d399bc9415f5")
+	)
+	(label "P3_CTX1_P"
+		(at 149.86 287.02 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "3ec3ac93-f49f-4f3d-82af-43f0b64f56bb")
+	)
+	(label "P3_CRX2_P"
+		(at 149.86 307.34 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "f154788f-e9e3-442a-a132-85b239bd4a02")
+	)
+	(label "P3_CRX2_P"
+		(at 149.86 309.88 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "22ccff4f-158f-4699-a92e-74d7d5392416")
+	)
+	(label "P3_CRX2_N"
+		(at 149.86 312.42 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "a328c1b6-823e-41d9-958a-92e6e4eb4701")
+	)
+	(label "P3_CRX2_N"
+		(at 149.86 314.96 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "974e57f6-d883-45c4-ab10-6bd028755e97")
+	)
+	(label "P3_CTX2_P"
+		(at 149.86 320.04 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "3fed9f00-6c52-4b21-822c-f3a4357ef07d")
+	)
+	(label "P3_CTX2_P"
+		(at 149.86 322.58 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "394aa88c-7408-4941-a882-d303c6ad3f58")
+	)
+	(label "P3_CTX2_N"
+		(at 149.86 325.12 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "60767cf7-f93c-412b-b9f2-f61c79d63075")
+	)
+	(label "P3_CTX2_N"
+		(at 149.86 327.66 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "b31625f9-7552-4acb-b275-6a6552767f51")
+	)
+	(label "P3_MTX_N"
+		(at 252.73 292.1 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "31ab7c41-3525-436c-ab8f-1431bdeddd73")
+	)
+	(label "P3_MTX_P"
+		(at 252.73 294.64 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "abe490e9-cc6d-4aff-b936-b94644c04460")
+	)
+	(label "P3_CTX1_P"
+		(at 285.75 304.8 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "082a0b21-cd92-4c1d-a832-b45194922cb3")
+	)
+	(label "P3_CTX1_N"
+		(at 285.75 302.26 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "68be3b68-ff5e-4e6a-b2eb-aa9e096fac13")
+	)
+	(label "P3_CRX1_P"
+		(at 285.75 299.72 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "066e6cf7-b889-4576-aaea-9e1fdfb2a66d")
+	)
+	(label "P3_CRX1_N"
+		(at 285.75 297.18 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "342606eb-58cd-484c-aa6d-197adf111717")
+	)
+	(label "P3_CTX2_N"
+		(at 285.75 294.64 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "d1cd77aa-f5c7-435e-bd6b-777c5db4a2dd")
+	)
+	(label "P3_CTX2_P"
+		(at 285.75 292.1 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "910177c0-51b5-46fd-a9e1-f02566a41b6f")
+	)
+	(label "P3_CRX2_N"
+		(at 285.75 289.56 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "a77df27c-efd3-411c-bad0-46248fc60018")
+	)
+	(label "P3_CRX2_P"
+		(at 285.75 287.02 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "ce491de7-a98f-4026-886e-0e0bdbef40b2")
+	)
+	(label "P3_VINT"
+		(at 299.72 100.33 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "e2b88e74-7024-41e1-b859-bce26ce5dedf")
 	)
 	(global_label "VBST"
 		(shape bidirectional)
@@ -8075,17 +8300,6 @@
 			(justify right)
 		)
 		(uuid "f1928858-2136-40e7-9d80-d13611e5f252")
-	)
-	(global_label "P1_SEL"
-		(shape bidirectional)
-		(at 73.66 63.5 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "09a7223b-d2f7-40bd-9c17-d4072fd95a59")
 	)
 	(global_label "VBST"
 		(shape bidirectional)
@@ -8131,8 +8345,19 @@
 		)
 		(uuid "af2db3de-408a-4244-ab7b-0c6c34de7277")
 	)
-	(global_label "~{OVC1}"
-		(shape bidirectional)
+	(global_label "P3_SEL"
+		(shape input)
+		(at 73.66 63.5 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "7a20e2ba-2101-4d6a-be13-606021a7ad40")
+	)
+	(global_label "~{OVC3}"
+		(shape input)
 		(at 269.24 66.04 0)
 		(effects
 			(font
@@ -8140,10 +8365,10 @@
 			)
 			(justify left)
 		)
-		(uuid "83f2ef2b-c2f1-4321-a1b0-e6573d7f6c10")
+		(uuid "4a21edc4-5cca-4b28-a94c-8269335c6aa9")
 	)
-	(global_label "~{OVC1}"
-		(shape bidirectional)
+	(global_label "~{OVC3}"
+		(shape input)
 		(at 360.68 66.04 0)
 		(effects
 			(font
@@ -8151,10 +8376,10 @@
 			)
 			(justify left)
 		)
-		(uuid "357df321-1e58-42eb-b970-d5237dd48d20")
+		(uuid "25b0acc2-6f4c-4f38-a66c-59ef2f9486cc")
 	)
-	(global_label "I_P1"
-		(shape bidirectional)
+	(global_label "I_P3"
+		(shape input)
 		(at 203.2 63.5 0)
 		(effects
 			(font
@@ -8162,10 +8387,10 @@
 			)
 			(justify left)
 		)
-		(uuid "265ec362-29ea-4903-a366-242f7a35c94d")
+		(uuid "0d23bfd4-4f58-47c3-a55a-0ee56926bf46")
 	)
-	(global_label "VBUS1_SNS"
-		(shape bidirectional)
+	(global_label "VBUS3_SNS"
+		(shape input)
 		(at 439.42 67.31 270)
 		(effects
 			(font
@@ -8173,10 +8398,10 @@
 			)
 			(justify right)
 		)
-		(uuid "3c0d1688-4698-498f-9b7b-ebab5571344f")
+		(uuid "c7c5419e-e1a0-4916-87c8-8c2097026880")
 	)
-	(global_label "VBUS1_SNS"
-		(shape bidirectional)
+	(global_label "VBUS3_SNS"
+		(shape input)
 		(at 452.12 59.69 90)
 		(effects
 			(font
@@ -8184,10 +8409,10 @@
 			)
 			(justify left)
 		)
-		(uuid "a9429cd3-0218-4ea2-9806-3d07b6d9c079")
+		(uuid "d7c4102b-1de7-41f8-b4b8-7b69567fd419")
 	)
-	(global_label "VBUS1_SNS"
-		(shape bidirectional)
+	(global_label "VBUS3_SNS"
+		(shape input)
 		(at 464.82 59.69 90)
 		(effects
 			(font
@@ -8195,10 +8420,10 @@
 			)
 			(justify left)
 		)
-		(uuid "218557f8-0383-4efd-a2ba-b566dc76f3c8")
+		(uuid "8c51a775-c03f-40ea-8a74-9f54a7dc48f6")
 	)
-	(global_label "P1_DIS"
-		(shape bidirectional)
+	(global_label "P3_DIS"
+		(shape input)
 		(at 396.24 104.14 180)
 		(effects
 			(font
@@ -8206,10 +8431,10 @@
 			)
 			(justify right)
 		)
-		(uuid "f885d658-1b5a-4267-8218-d524b28b3c25")
+		(uuid "44ffe1b5-2571-4865-93c3-891b4b9c38d9")
 	)
-	(global_label "P1_DIS"
-		(shape bidirectional)
+	(global_label "P3_DIS"
+		(shape input)
 		(at 426.72 100.33 90)
 		(effects
 			(font
@@ -8217,10 +8442,10 @@
 			)
 			(justify left)
 		)
-		(uuid "266098e4-91af-48e2-b699-1a972047ceea")
+		(uuid "801ff6a1-51f6-4773-a63c-caf9364d570e")
 	)
-	(global_label "~{OVC1}"
-		(shape bidirectional)
+	(global_label "~{OVC3}"
+		(shape input)
 		(at 452.12 107.95 270)
 		(effects
 			(font
@@ -8228,10 +8453,10 @@
 			)
 			(justify right)
 		)
-		(uuid "0cd2fdb2-63c7-4587-896c-c212db01e169")
+		(uuid "e0d6e9cf-65d8-4abf-9578-b773b15ddfdc")
 	)
-	(global_label "PWRCTL1"
-		(shape bidirectional)
+	(global_label "PWRCTL3"
+		(shape input)
 		(at 50.8 160.02 180)
 		(effects
 			(font
@@ -8239,10 +8464,10 @@
 			)
 			(justify right)
 		)
-		(uuid "44dc07b4-ef8b-4697-ad5c-dda53826b2c9")
+		(uuid "3b14977c-edf0-48e8-b7b7-35e9e67ac2e2")
 	)
-	(global_label "P1_ON"
-		(shape bidirectional)
+	(global_label "P3_ON"
+		(shape input)
 		(at 50.8 165.1 180)
 		(effects
 			(font
@@ -8250,10 +8475,10 @@
 			)
 			(justify right)
 		)
-		(uuid "d4ba412f-23d8-41fc-acab-5894c8f44ad1")
+		(uuid "ae2e4d78-e0cc-427c-9aa7-2ff0e9357732")
 	)
-	(global_label "P1_SEL"
-		(shape bidirectional)
+	(global_label "P3_SEL"
+		(shape input)
 		(at 114.3 170.18 180)
 		(effects
 			(font
@@ -8261,10 +8486,10 @@
 			)
 			(justify right)
 		)
-		(uuid "08b4e21c-fb85-4bc7-971e-26e28787821d")
+		(uuid "7ff8a39c-d162-45d2-86cf-56086ee0e1a2")
 	)
-	(global_label "P1_ON"
-		(shape bidirectional)
+	(global_label "P3_ON"
+		(shape input)
 		(at 38.1 196.85 90)
 		(effects
 			(font
@@ -8272,10 +8497,10 @@
 			)
 			(justify left)
 		)
-		(uuid "d4b1dae8-f051-47db-b333-0a413593995f")
+		(uuid "a9639f02-1e81-4033-916e-567795fedfb3")
 	)
-	(global_label "P1_SEL"
-		(shape bidirectional)
+	(global_label "P3_SEL"
+		(shape input)
 		(at 50.8 196.85 90)
 		(effects
 			(font
@@ -8283,10 +8508,10 @@
 			)
 			(justify left)
 		)
-		(uuid "e1560040-e681-4e01-874a-26f13b09d54a")
+		(uuid "be0657b3-ec2a-49e2-a32e-85308bdbc181")
 	)
-	(global_label "~{OVC1}"
-		(shape bidirectional)
+	(global_label "~{OVC3}"
+		(shape input)
 		(at 152.4 209.55 270)
 		(effects
 			(font
@@ -8294,10 +8519,10 @@
 			)
 			(justify right)
 		)
-		(uuid "895d8654-349c-4b13-99e4-005279e1d353")
+		(uuid "7a4159c4-96f2-4f76-a738-b27a54a095eb")
 	)
-	(global_label "~{OVC1}"
-		(shape bidirectional)
+	(global_label "~{OVC3}"
+		(shape input)
 		(at 264.16 160.02 0)
 		(effects
 			(font
@@ -8305,10 +8530,10 @@
 			)
 			(justify left)
 		)
-		(uuid "1d4b7a32-3a30-4a32-b6f9-fdfac431b0d7")
+		(uuid "c10074af-7a72-4b6c-a4a8-2dbc645fb042")
 	)
-	(global_label "P1_MCC2"
-		(shape bidirectional)
+	(global_label "P3_MCC2"
+		(shape input)
 		(at 264.16 167.64 0)
 		(effects
 			(font
@@ -8316,10 +8541,10 @@
 			)
 			(justify left)
 		)
-		(uuid "1ae786e4-62e7-45fd-b7cc-05eab01dfcef")
+		(uuid "595e52e2-269c-405a-a1ed-e9a90b611cf1")
 	)
-	(global_label "P1_MCC1"
-		(shape bidirectional)
+	(global_label "P3_MCC1"
+		(shape input)
 		(at 264.16 165.1 0)
 		(effects
 			(font
@@ -8327,10 +8552,10 @@
 			)
 			(justify left)
 		)
-		(uuid "f17ba92d-9e05-4357-8f35-b86685dab748")
+		(uuid "177771d8-61df-4de0-acc9-4643e0b588ed")
 	)
-	(global_label "P1_D_N"
-		(shape bidirectional)
+	(global_label "P3_D_N"
+		(shape input)
 		(at 264.16 175.26 0)
 		(effects
 			(font
@@ -8338,10 +8563,10 @@
 			)
 			(justify left)
 		)
-		(uuid "29cc2064-1a51-4ad5-8d81-385fa9b9ce64")
+		(uuid "c813a1b3-7476-4eec-b28d-9f2921235e78")
 	)
-	(global_label "P1_D_P"
-		(shape bidirectional)
+	(global_label "P3_D_P"
+		(shape input)
 		(at 264.16 172.72 0)
 		(effects
 			(font
@@ -8349,10 +8574,10 @@
 			)
 			(justify left)
 		)
-		(uuid "add1a94c-7f54-4dd8-bd60-6a9238ae0762")
+		(uuid "c475beae-eade-41de-982f-9c0e6af4d175")
 	)
-	(global_label "P1_MCC1"
-		(shape bidirectional)
+	(global_label "P3_MCC1"
+		(shape input)
 		(at 220.98 209.55 90)
 		(effects
 			(font
@@ -8360,10 +8585,10 @@
 			)
 			(justify left)
 		)
-		(uuid "063d26d4-acdf-4ade-b273-1ed992662b36")
+		(uuid "26b37781-b1c5-4205-88ef-ded55bd01783")
 	)
-	(global_label "P1_MCC2"
-		(shape bidirectional)
+	(global_label "P3_MCC2"
+		(shape input)
 		(at 233.68 209.55 90)
 		(effects
 			(font
@@ -8371,10 +8596,10 @@
 			)
 			(justify left)
 		)
-		(uuid "1a1eb8cf-fb77-41a3-9766-9a03f0063e8a")
+		(uuid "aea1144f-8b56-4bc8-9f94-87f931f95681")
 	)
-	(global_label "P1_MCC1"
-		(shape bidirectional)
+	(global_label "P3_MCC1"
+		(shape input)
 		(at 350.52 157.48 90)
 		(effects
 			(font
@@ -8382,10 +8607,10 @@
 			)
 			(justify left)
 		)
-		(uuid "5c4e2206-fc17-40af-bc6e-f666548166ea")
+		(uuid "b7b0fcc3-a58c-49ef-a2b6-67f34d886cc0")
 	)
-	(global_label "P1_VC1"
-		(shape bidirectional)
+	(global_label "P3_VC1"
+		(shape input)
 		(at 378.46 162.56 180)
 		(effects
 			(font
@@ -8393,10 +8618,10 @@
 			)
 			(justify right)
 		)
-		(uuid "ac2c0eda-bae0-478c-b804-a25fa9a18e5c")
+		(uuid "1c7a289d-e830-40a1-81fb-d5e0efd78f53")
 	)
-	(global_label "P1_VC1"
-		(shape bidirectional)
+	(global_label "P3_VC1"
+		(shape input)
 		(at 347.98 196.85 90)
 		(effects
 			(font
@@ -8404,10 +8629,10 @@
 			)
 			(justify left)
 		)
-		(uuid "9ea3d908-c7de-4fa1-af28-f04869db5d15")
+		(uuid "6507e722-eb4d-4cf0-b861-f15b39fe931d")
 	)
-	(global_label "P1_MCC2"
-		(shape bidirectional)
+	(global_label "P3_MCC2"
+		(shape input)
 		(at 426.72 157.48 90)
 		(effects
 			(font
@@ -8415,10 +8640,10 @@
 			)
 			(justify left)
 		)
-		(uuid "275dd3a5-963c-4819-987e-3ead8dd83f5c")
+		(uuid "a2484d3f-9864-422c-bf5a-896a29383bf0")
 	)
-	(global_label "P1_VC2"
-		(shape bidirectional)
+	(global_label "P3_VC2"
+		(shape input)
 		(at 454.66 162.56 180)
 		(effects
 			(font
@@ -8426,10 +8651,10 @@
 			)
 			(justify right)
 		)
-		(uuid "b50523d2-cdbd-4170-8821-5cdb53f28240")
+		(uuid "9ef1982d-d6d5-482d-a7ce-e807d1847f03")
 	)
-	(global_label "P1_VC2"
-		(shape bidirectional)
+	(global_label "P3_VC2"
+		(shape input)
 		(at 424.18 196.85 90)
 		(effects
 			(font
@@ -8437,32 +8662,10 @@
 			)
 			(justify left)
 		)
-		(uuid "8aac2671-3a62-4841-b8ab-fc04d8178ec6")
+		(uuid "cffdbb09-0230-4bce-b29f-2c742d33f025")
 	)
-	(global_label "P1_RX_P"
-		(shape bidirectional)
-		(at 252.73 292.1 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "5425fdc1-a5ce-483d-b64c-aad5800d8de4")
-	)
-	(global_label "P1_RX_N"
-		(shape bidirectional)
-		(at 252.73 294.64 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "f4559014-9d03-4b8a-8bd9-3b2fffc00fae")
-	)
-	(global_label "P1_POL"
-		(shape bidirectional)
+	(global_label "P3_POL"
+		(shape input)
 		(at 245.11 297.18 180)
 		(effects
 			(font
@@ -8470,10 +8673,10 @@
 			)
 			(justify right)
 		)
-		(uuid "17acfb76-99ef-45c2-80ca-a8190a8614aa")
+		(uuid "6b2254d0-2e5e-4beb-9bbf-e0498e00bf72")
 	)
-	(global_label "P1_TX_P"
-		(shape bidirectional)
+	(global_label "P3_TX_P"
+		(shape input)
 		(at 339.09 287.02 180)
 		(effects
 			(font
@@ -8481,10 +8684,10 @@
 			)
 			(justify right)
 		)
-		(uuid "9520251a-9057-4c97-ab44-834f23580426")
+		(uuid "eb3966db-3bdb-4c3a-84d8-3ac511d08005")
 	)
-	(global_label "P1_TX_N"
-		(shape bidirectional)
+	(global_label "P3_TX_N"
+		(shape input)
 		(at 339.09 297.18 180)
 		(effects
 			(font
@@ -8492,10 +8695,10 @@
 			)
 			(justify right)
 		)
-		(uuid "052ac524-2b7e-4a48-b8f2-88aa999a6796")
+		(uuid "c856e7fb-f01f-444a-8f77-747df4459fcd")
 	)
-	(global_label "P1_POL"
-		(shape bidirectional)
+	(global_label "P3_POL"
+		(shape input)
 		(at 406.4 288.29 90)
 		(effects
 			(font
@@ -8503,103 +8706,30 @@
 			)
 			(justify left)
 		)
-		(uuid "ba6e0101-602d-4b24-b648-182b11bbdad8")
+		(uuid "ab8f0b8b-b51a-4530-9655-0bd4ce827fcd")
 	)
-  (text "PD buck, 3.6..23 V set by DAC"
-    (at 38 25 0)
-    (effects (font (size 2.54 2.54) (bold yes)) (justify left top))
-    (uuid "c0acbd55-c86b-485f-9610-4b6fdc03f771")
-  )
-  (text "Vout = 23.0 V - 5.88 x Vdac. DAC 0 V = maximum: set the DAC BEFORE raising SEL.\nBuck runs only while SEL is high. L >= 14 uH needed for 20 V out."
-    (at 38 31 0)
-    (effects (font (size 1.27 1.27)) (justify left top))
-    (uuid "28d6a5f0-340f-4b4e-9b1e-df9c6667b8b0")
-  )
-  (text "VBUS switches: PD path / 5 V path"
-    (at 236 25 0)
-    (effects (font (size 2.54 2.54) (bold yes)) (justify left top))
-    (uuid "d1a26788-046c-4438-932b-c852294a694d")
-  )
-  (text "OVP: 20k = 24 V, 301k = 6.4 V. Limit: 47k + 10 mOhm = 3.4 A.\nEN pull-downs 10k because of up to 10 uA EN bias current."
-    (at 236 31 0)
-    (effects (font (size 1.27 1.27)) (justify left top))
-    (uuid "adce5693-fc0c-4fd1-bf47-856c7e849bd6")
-  )
-  (text "VBUS, discharge, sense"
-    (at 400 25 0)
-    (effects (font (size 2.54 2.54) (bold yes)) (justify left top))
-    (uuid "eabc0b36-ee4c-44c0-b8df-34683694d1a8")
-  )
-  (text "Enable interlock"
-    (at 38 133 0)
-    (effects (font (size 2.54 2.54) (bold yes)) (justify left top))
-    (uuid "0aa65460-0fe0-4b4d-bf54-a836b7bc9f16")
-  )
-  (text "GO = PWRCTL (hub) AND ON (STM32). SEL low: 5 V switch, SEL high: PD switch.\nOnly one of the two can be on. Everything is off without firmware."
-    (at 38 139 0)
-    (effects (font (size 1.27 1.27)) (justify left top))
-    (uuid "c25ce488-c94a-448b-b444-67c7fcd030a4")
-  )
-  (text "CC / D+/D- protection"
-    (at 225 133 0)
-    (effects (font (size 2.54 2.54) (bold yes)) (justify left top))
-    (uuid "478e385b-e327-4ec4-b030-ac47e0e232c7")
-  )
-  (text "VCONN"
-    (at 310 133 0)
-    (effects (font (size 2.54 2.54) (bold yes)) (justify left top))
-    (uuid "b3083fe5-35f0-461e-9926-5a3eb739a813")
-  )
-  (text "USB-C connector"
-    (at 38 235 0)
-    (effects (font (size 2.54 2.54) (bold yes)) (justify left top))
-    (uuid "1cbc3aa6-2a43-48bf-bab8-9c5a71fd2ab1")
-  )
-  (text "SuperSpeed orientation mux"
-    (at 250 255 0)
-    (effects (font (size 2.54 2.54) (bold yes)) (justify left top))
-    (uuid "0b337411-f5f9-4f78-9f77-e6789ab8ec0a")
-  )
-  (text "POL low: TX1/RX1 (CC1). POL high: TX2/RX2 (CC2)."
-    (at 250 261 0)
-    (effects (font (size 1.27 1.27)) (justify left top))
-    (uuid "248e6fd5-ed31-4166-8355-31676d7ad5ee")
-  )
-  (text "PLACEMENT: C74, then C72, C73: directly at U14 pins 2/1 (VIN, GND). Most important loop.   C75: at pin 6.   C76: at pins 7/8.\nL5: directly at U14 pin 8, small P1_SW area.   C77-C80: at the output end of L5, GND close to U14 GND.\nR48, R49, R50: directly at U14 pin 5 (FB), away from L5.   R51, C81: next to R50.   Thermal vias under U14."
-    (at 38 118.5 0)
-    (effects (font (size 1.27 1.27) (color 200 80 0 1)) (justify left top))
-    (uuid "0484658e-b616-4c99-a939-3ab021513799")
-  )
-  (text "PLACEMENT: R52: between C77-C80 and U15. R55: between +5V and U16. U17 directly beside R52.\nCSP/CSN and U17 traces from the inner side of the resistor pads (Kelvin), as a pair.\nC83: directly at U15 pins 10-12.   C84: at the +5V end of R55.   C86: directly at U16 pins 10-12.\nR53, R54, C82 at U15. R56, R57, C85 at U16. Thermal vias under both, wide copper (3 A)."
-    (at 236 119 0)
-    (effects (font (size 1.27 1.27) (color 200 80 0 1)) (justify left top))
-    (uuid "c6d62efa-05dd-4bfd-9a54-ba09c9ebd39c")
-  )
-  (text "PLACEMENT: D9: directly at the VBUS pins of J5.   C87, C88: at U15/U16 pins 1/2.\nR60, R61: some distance from other parts, they get hot while discharging.\nR58, R59, C89: next to the STM32."
-    (at 401 119 0)
-    (effects (font (size 1.27 1.27) (color 200 80 0 1)) (justify left top))
-    (uuid "f8ec64ef-ee64-485c-94fb-59d9f0c133c5")
-  )
-  (text "PLACEMENT: U20: as close to J5 as possible. Unprotected traces short and away from protected ones.\nC93: directly at U20 pin 10.   C94: directly at U20 pin 3.   C95, C96: at U20."
-    (at 195 224 0)
-    (effects (font (size 1.27 1.27) (color 200 80 0 1)) (justify left top))
-    (uuid "0561465a-8cc4-45fd-ac4f-de7b580d307e")
-  )
-  (text "PLACEMENT: Q9, Q11, F2: near U20. Traces for VCONN at least 0.3 mm wide."
-    (at 330 215 0)
-    (effects (font (size 1.27 1.27) (color 200 80 0 1)) (justify left top))
-    (uuid "63e15c42-b89b-4269-b8f3-a4dae271566f")
-  )
-  (text "PLACEMENT: U21, U22: right behind J5, before anything else. Pairs pass straight through the pads."
-    (at 38 356 0)
-    (effects (font (size 1.27 1.27) (color 200 80 0 1)) (justify left top))
-    (uuid "bda56d3b-5816-4d84-9e23-b4e08c32328a")
-  )
-  (text "PLACEMENT: U23: close to J5, connector side pins (12-19) facing J5.\nC97, C98: side by side between U23 and the hub chip, close to U23.\nC99, C100: directly at U23 pin 6."
-    (at 250 326 0)
-    (effects (font (size 1.27 1.27) (color 200 80 0 1)) (justify left top))
-    (uuid "b5a9098e-cbe3-45c2-b0c4-173ce1d136ca")
-  )
+	(global_label "P3_RX_N"
+		(shape input)
+		(at 252.73 287.02 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "47765a12-5137-458a-a387-9284ba12015d")
+	)
+	(global_label "P3_RX_P"
+		(shape input)
+		(at 231.14 289.56 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "b699b82a-9729-4cd2-98df-4a3a2f385020")
+	)
 	(symbol
 		(lib_id "Regulator_Switching:LMR33630ADDA")
 		(at 83.82 63.5 0)
@@ -8626,7 +8756,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_SO:Texas_HSOP-8-1EP_3.9x4.9mm_P1.27mm_ThermalVias"
+		(property "Footprint" "usbhub:Texas_HSOP-8-1EP_3.9x4.9mm_P1.27mm_ThermalVias"
 			(at 83.82 63.5 0)
 			(hide yes)
 			(effects
@@ -8680,15 +8810,6 @@
 				)
 			)
 		)
-		(instances
-			(project "hub-tusb8041"
-				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/0f095ef7-d9a2-49c5-bda9-81a472cd1343"
-					(reference "U14")
-					(unit 1)
-				)
-			)
-		)
-	
 		(property "JLCPCB Class" "Extended"
 			(at 83.82 63.5 0)
 			(hide yes)
@@ -8706,7 +8827,16 @@
 					(size 1.27 1.27)
 				)
 			)
-		))
+		)
+		(instances
+			(project "hub-tusb8041"
+				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/0f095ef7-d9a2-49c5-bda9-81a472cd1343"
+					(reference "U14")
+					(unit 1)
+				)
+			)
+		)
+	)
 	(symbol
 		(lib_id "Device:L")
 		(at 132.08 60.96 90)
@@ -8787,15 +8917,6 @@
 				)
 			)
 		)
-		(instances
-			(project "hub-tusb8041"
-				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/0f095ef7-d9a2-49c5-bda9-81a472cd1343"
-					(reference "L5")
-					(unit 1)
-				)
-			)
-		)
-	
 		(property "JLCPCB Class" "Extended"
 			(at 132.08 60.96 0)
 			(hide yes)
@@ -8813,7 +8934,16 @@
 					(size 1.27 1.27)
 				)
 			)
-		))
+		)
+		(instances
+			(project "hub-tusb8041"
+				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/0f095ef7-d9a2-49c5-bda9-81a472cd1343"
+					(reference "L5")
+					(unit 1)
+				)
+			)
+		)
+	)
 	(symbol
 		(lib_id "Device:C")
 		(at 38.1 104.14 0)
@@ -8896,15 +9026,6 @@
 				)
 			)
 		)
-		(instances
-			(project "hub-tusb8041"
-				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/0f095ef7-d9a2-49c5-bda9-81a472cd1343"
-					(reference "C72")
-					(unit 1)
-				)
-			)
-		)
-	
 		(property "JLCPCB Class" "Basic"
 			(at 38.1 104.14 0)
 			(hide yes)
@@ -8922,7 +9043,16 @@
 					(size 1.27 1.27)
 				)
 			)
-		))
+		)
+		(instances
+			(project "hub-tusb8041"
+				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/0f095ef7-d9a2-49c5-bda9-81a472cd1343"
+					(reference "C72")
+					(unit 1)
+				)
+			)
+		)
+	)
 	(symbol
 		(lib_id "Device:C")
 		(at 50.8 104.14 0)
@@ -9005,15 +9135,6 @@
 				)
 			)
 		)
-		(instances
-			(project "hub-tusb8041"
-				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/0f095ef7-d9a2-49c5-bda9-81a472cd1343"
-					(reference "C73")
-					(unit 1)
-				)
-			)
-		)
-	
 		(property "JLCPCB Class" "Basic"
 			(at 50.8 104.14 0)
 			(hide yes)
@@ -9031,7 +9152,16 @@
 					(size 1.27 1.27)
 				)
 			)
-		))
+		)
+		(instances
+			(project "hub-tusb8041"
+				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/0f095ef7-d9a2-49c5-bda9-81a472cd1343"
+					(reference "C73")
+					(unit 1)
+				)
+			)
+		)
+	)
 	(symbol
 		(lib_id "Device:C")
 		(at 63.5 104.14 0)
@@ -9060,7 +9190,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 63.5 104.14 0)
 			(hide yes)
 			(effects
@@ -9069,7 +9199,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8755242273678336000"
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8579706836175675392"
 			(at 63.5 104.14 0)
 			(hide yes)
 			(effects
@@ -9087,7 +9217,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C107083"
+		(property "LCSC" "C5378"
 			(at 63.5 104.14 0)
 			(hide yes)
 			(effects
@@ -9096,7 +9226,7 @@
 				)
 			)
 		)
-		(property "MPN" "CC0603KRX7R9BB224"
+		(property "MPN" "CL21B224KBFNNNE"
 			(at 63.5 104.14 0)
 			(hide yes)
 			(effects
@@ -9105,7 +9235,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
+		(property "Manufacturer" "Samsung Electro Mechanics"
 			(at 63.5 104.14 0)
 			(hide yes)
 			(effects
@@ -9114,16 +9244,7 @@
 				)
 			)
 		)
-		(instances
-			(project "hub-tusb8041"
-				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/0f095ef7-d9a2-49c5-bda9-81a472cd1343"
-					(reference "C74")
-					(unit 1)
-				)
-			)
-		)
-	
-		(property "JLCPCB Class" "Extended"
+		(property "JLCPCB Class" "Basic"
 			(at 63.5 104.14 0)
 			(hide yes)
 			(effects
@@ -9140,7 +9261,16 @@
 					(size 1.27 1.27)
 				)
 			)
-		))
+		)
+		(instances
+			(project "hub-tusb8041"
+				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/0f095ef7-d9a2-49c5-bda9-81a472cd1343"
+					(reference "C74")
+					(unit 1)
+				)
+			)
+		)
+	)
 	(symbol
 		(lib_id "Device:C")
 		(at 76.2 104.14 0)
@@ -9223,15 +9353,6 @@
 				)
 			)
 		)
-		(instances
-			(project "hub-tusb8041"
-				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/0f095ef7-d9a2-49c5-bda9-81a472cd1343"
-					(reference "C75")
-					(unit 1)
-				)
-			)
-		)
-	
 		(property "JLCPCB Class" "Basic"
 			(at 76.2 104.14 0)
 			(hide yes)
@@ -9249,7 +9370,16 @@
 					(size 1.27 1.27)
 				)
 			)
-		))
+		)
+		(instances
+			(project "hub-tusb8041"
+				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/0f095ef7-d9a2-49c5-bda9-81a472cd1343"
+					(reference "C75")
+					(unit 1)
+				)
+			)
+		)
+	)
 	(symbol
 		(lib_id "Device:C")
 		(at 88.9 104.14 0)
@@ -9332,15 +9462,6 @@
 				)
 			)
 		)
-		(instances
-			(project "hub-tusb8041"
-				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/0f095ef7-d9a2-49c5-bda9-81a472cd1343"
-					(reference "C76")
-					(unit 1)
-				)
-			)
-		)
-	
 		(property "JLCPCB Class" "Basic"
 			(at 88.9 104.14 0)
 			(hide yes)
@@ -9358,7 +9479,16 @@
 					(size 1.27 1.27)
 				)
 			)
-		))
+		)
+		(instances
+			(project "hub-tusb8041"
+				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/0f095ef7-d9a2-49c5-bda9-81a472cd1343"
+					(reference "C76")
+					(unit 1)
+				)
+			)
+		)
+	)
 	(symbol
 		(lib_id "Device:C")
 		(at 101.6 104.14 0)
@@ -9441,15 +9571,6 @@
 				)
 			)
 		)
-		(instances
-			(project "hub-tusb8041"
-				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/0f095ef7-d9a2-49c5-bda9-81a472cd1343"
-					(reference "C77")
-					(unit 1)
-				)
-			)
-		)
-	
 		(property "JLCPCB Class" "Basic"
 			(at 101.6 104.14 0)
 			(hide yes)
@@ -9467,7 +9588,16 @@
 					(size 1.27 1.27)
 				)
 			)
-		))
+		)
+		(instances
+			(project "hub-tusb8041"
+				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/0f095ef7-d9a2-49c5-bda9-81a472cd1343"
+					(reference "C77")
+					(unit 1)
+				)
+			)
+		)
+	)
 	(symbol
 		(lib_id "Device:C")
 		(at 114.3 104.14 0)
@@ -9550,15 +9680,6 @@
 				)
 			)
 		)
-		(instances
-			(project "hub-tusb8041"
-				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/0f095ef7-d9a2-49c5-bda9-81a472cd1343"
-					(reference "C78")
-					(unit 1)
-				)
-			)
-		)
-	
 		(property "JLCPCB Class" "Basic"
 			(at 114.3 104.14 0)
 			(hide yes)
@@ -9576,7 +9697,16 @@
 					(size 1.27 1.27)
 				)
 			)
-		))
+		)
+		(instances
+			(project "hub-tusb8041"
+				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/0f095ef7-d9a2-49c5-bda9-81a472cd1343"
+					(reference "C78")
+					(unit 1)
+				)
+			)
+		)
+	)
 	(symbol
 		(lib_id "Device:C")
 		(at 127 104.14 0)
@@ -9659,15 +9789,6 @@
 				)
 			)
 		)
-		(instances
-			(project "hub-tusb8041"
-				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/0f095ef7-d9a2-49c5-bda9-81a472cd1343"
-					(reference "C79")
-					(unit 1)
-				)
-			)
-		)
-	
 		(property "JLCPCB Class" "Basic"
 			(at 127 104.14 0)
 			(hide yes)
@@ -9685,7 +9806,16 @@
 					(size 1.27 1.27)
 				)
 			)
-		))
+		)
+		(instances
+			(project "hub-tusb8041"
+				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/0f095ef7-d9a2-49c5-bda9-81a472cd1343"
+					(reference "C79")
+					(unit 1)
+				)
+			)
+		)
+	)
 	(symbol
 		(lib_id "Device:C_Polarized")
 		(at 139.7 104.14 0)
@@ -9768,15 +9898,6 @@
 				)
 			)
 		)
-		(instances
-			(project "hub-tusb8041"
-				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/0f095ef7-d9a2-49c5-bda9-81a472cd1343"
-					(reference "C80")
-					(unit 1)
-				)
-			)
-		)
-	
 		(property "JLCPCB Class" "Extended"
 			(at 139.7 104.14 0)
 			(hide yes)
@@ -9794,7 +9915,16 @@
 					(size 1.27 1.27)
 				)
 			)
-		))
+		)
+		(instances
+			(project "hub-tusb8041"
+				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/0f095ef7-d9a2-49c5-bda9-81a472cd1343"
+					(reference "C80")
+					(unit 1)
+				)
+			)
+		)
+	)
 	(symbol
 		(lib_id "Device:R")
 		(at 152.4 104.14 0)
@@ -9875,15 +10005,6 @@
 				)
 			)
 		)
-		(instances
-			(project "hub-tusb8041"
-				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/0f095ef7-d9a2-49c5-bda9-81a472cd1343"
-					(reference "R48")
-					(unit 1)
-				)
-			)
-		)
-	
 		(property "JLCPCB Class" "Basic"
 			(at 152.4 104.14 0)
 			(hide yes)
@@ -9901,7 +10022,16 @@
 					(size 1.27 1.27)
 				)
 			)
-		))
+		)
+		(instances
+			(project "hub-tusb8041"
+				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/0f095ef7-d9a2-49c5-bda9-81a472cd1343"
+					(reference "R48")
+					(unit 1)
+				)
+			)
+		)
+	)
 	(symbol
 		(lib_id "Device:R")
 		(at 165.1 104.14 0)
@@ -9928,7 +10058,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 165.1 104.14 0)
 			(hide yes)
 			(effects
@@ -9937,7 +10067,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8763494357993840640"
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8579706090034024448"
 			(at 165.1 104.14 0)
 			(hide yes)
 			(effects
@@ -9955,7 +10085,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C2909371"
+		(property "LCSC" "C4260"
 			(at 165.1 104.14 0)
 			(hide yes)
 			(effects
@@ -9964,7 +10094,7 @@
 				)
 			)
 		)
-		(property "MPN" "FRC0402F6201TS"
+		(property "MPN" "0603WAF6201T5E"
 			(at 165.1 104.14 0)
 			(hide yes)
 			(effects
@@ -9973,7 +10103,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "FOJAN"
+		(property "Manufacturer" "UNI ROYAL Uniroyal Elec"
 			(at 165.1 104.14 0)
 			(hide yes)
 			(effects
@@ -9982,16 +10112,7 @@
 				)
 			)
 		)
-		(instances
-			(project "hub-tusb8041"
-				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/0f095ef7-d9a2-49c5-bda9-81a472cd1343"
-					(reference "R49")
-					(unit 1)
-				)
-			)
-		)
-	
-		(property "JLCPCB Class" "Extended"
+		(property "JLCPCB Class" "Basic"
 			(at 165.1 104.14 0)
 			(hide yes)
 			(effects
@@ -10008,7 +10129,16 @@
 					(size 1.27 1.27)
 				)
 			)
-		))
+		)
+		(instances
+			(project "hub-tusb8041"
+				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/0f095ef7-d9a2-49c5-bda9-81a472cd1343"
+					(reference "R49")
+					(unit 1)
+				)
+			)
+		)
+	)
 	(symbol
 		(lib_id "Device:R")
 		(at 177.8 104.14 0)
@@ -10027,7 +10157,7 @@
 				)
 			)
 		)
-		(property "Value" "16k"
+		(property "Value" "15k"
 			(at 177.8 104.14 90)
 			(effects
 				(font
@@ -10044,7 +10174,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8588937346285260800"
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8579705971410853888"
 			(at 177.8 104.14 0)
 			(hide yes)
 			(effects
@@ -10062,7 +10192,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C324823"
+		(property "LCSC" "C25756"
 			(at 177.8 104.14 0)
 			(hide yes)
 			(effects
@@ -10071,7 +10201,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC-02K1602FT"
+		(property "MPN" "0402WGF1502TCE"
 			(at 177.8 104.14 0)
 			(hide yes)
 			(effects
@@ -10080,7 +10210,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "FH Guangdong Fenghua Advanced Tech"
+		(property "Manufacturer" "UNI ROYAL Uniroyal Elec"
 			(at 177.8 104.14 0)
 			(hide yes)
 			(effects
@@ -10089,16 +10219,7 @@
 				)
 			)
 		)
-		(instances
-			(project "hub-tusb8041"
-				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/0f095ef7-d9a2-49c5-bda9-81a472cd1343"
-					(reference "R50")
-					(unit 1)
-				)
-			)
-		)
-	
-		(property "JLCPCB Class" "Extended"
+		(property "JLCPCB Class" "Basic"
 			(at 177.8 104.14 0)
 			(hide yes)
 			(effects
@@ -10115,7 +10236,16 @@
 					(size 1.27 1.27)
 				)
 			)
-		))
+		)
+		(instances
+			(project "hub-tusb8041"
+				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/0f095ef7-d9a2-49c5-bda9-81a472cd1343"
+					(reference "R50")
+					(unit 1)
+				)
+			)
+		)
+	)
 	(symbol
 		(lib_id "Device:R")
 		(at 190.5 104.14 0)
@@ -10196,15 +10326,6 @@
 				)
 			)
 		)
-		(instances
-			(project "hub-tusb8041"
-				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/0f095ef7-d9a2-49c5-bda9-81a472cd1343"
-					(reference "R51")
-					(unit 1)
-				)
-			)
-		)
-	
 		(property "JLCPCB Class" "Basic"
 			(at 190.5 104.14 0)
 			(hide yes)
@@ -10222,7 +10343,16 @@
 					(size 1.27 1.27)
 				)
 			)
-		))
+		)
+		(instances
+			(project "hub-tusb8041"
+				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/0f095ef7-d9a2-49c5-bda9-81a472cd1343"
+					(reference "R51")
+					(unit 1)
+				)
+			)
+		)
+	)
 	(symbol
 		(lib_id "Device:C")
 		(at 203.2 104.14 0)
@@ -10305,15 +10435,6 @@
 				)
 			)
 		)
-		(instances
-			(project "hub-tusb8041"
-				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/0f095ef7-d9a2-49c5-bda9-81a472cd1343"
-					(reference "C81")
-					(unit 1)
-				)
-			)
-		)
-	
 		(property "JLCPCB Class" "Basic"
 			(at 203.2 104.14 0)
 			(hide yes)
@@ -10331,7 +10452,16 @@
 					(size 1.27 1.27)
 				)
 			)
-		))
+		)
+		(instances
+			(project "hub-tusb8041"
+				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/0f095ef7-d9a2-49c5-bda9-81a472cd1343"
+					(reference "C81")
+					(unit 1)
+				)
+			)
+		)
+	)
 	(symbol
 		(lib_id "usbhub:AOZ1375DI")
 		(at 254 63.5 0)
@@ -10412,15 +10542,6 @@
 				)
 			)
 		)
-		(instances
-			(project "hub-tusb8041"
-				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/0f095ef7-d9a2-49c5-bda9-81a472cd1343"
-					(reference "U15")
-					(unit 1)
-				)
-			)
-		)
-	
 		(property "JLCPCB Class" "Extended"
 			(at 254 63.5 0)
 			(hide yes)
@@ -10438,7 +10559,16 @@
 					(size 1.27 1.27)
 				)
 			)
-		))
+		)
+		(instances
+			(project "hub-tusb8041"
+				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/0f095ef7-d9a2-49c5-bda9-81a472cd1343"
+					(reference "U15")
+					(unit 1)
+				)
+			)
+		)
+	)
 	(symbol
 		(lib_id "usbhub:AOZ1375DI")
 		(at 345.44 63.5 0)
@@ -10519,15 +10649,6 @@
 				)
 			)
 		)
-		(instances
-			(project "hub-tusb8041"
-				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/0f095ef7-d9a2-49c5-bda9-81a472cd1343"
-					(reference "U16")
-					(unit 1)
-				)
-			)
-		)
-	
 		(property "JLCPCB Class" "Extended"
 			(at 345.44 63.5 0)
 			(hide yes)
@@ -10545,7 +10666,16 @@
 					(size 1.27 1.27)
 				)
 			)
-		))
+		)
+		(instances
+			(project "hub-tusb8041"
+				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/0f095ef7-d9a2-49c5-bda9-81a472cd1343"
+					(reference "U16")
+					(unit 1)
+				)
+			)
+		)
+	)
 	(symbol
 		(lib_id "Device:R")
 		(at 236.22 104.14 0)
@@ -10626,15 +10756,6 @@
 				)
 			)
 		)
-		(instances
-			(project "hub-tusb8041"
-				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/0f095ef7-d9a2-49c5-bda9-81a472cd1343"
-					(reference "R52")
-					(unit 1)
-				)
-			)
-		)
-	
 		(property "JLCPCB Class" "Extended"
 			(at 236.22 104.14 0)
 			(hide yes)
@@ -10652,7 +10773,16 @@
 					(size 1.27 1.27)
 				)
 			)
-		))
+		)
+		(instances
+			(project "hub-tusb8041"
+				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/0f095ef7-d9a2-49c5-bda9-81a472cd1343"
+					(reference "R52")
+					(unit 1)
+				)
+			)
+		)
+	)
 	(symbol
 		(lib_id "Device:C")
 		(at 248.92 104.14 0)
@@ -10735,15 +10865,6 @@
 				)
 			)
 		)
-		(instances
-			(project "hub-tusb8041"
-				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/0f095ef7-d9a2-49c5-bda9-81a472cd1343"
-					(reference "C82")
-					(unit 1)
-				)
-			)
-		)
-	
 		(property "JLCPCB Class" "Basic"
 			(at 248.92 104.14 0)
 			(hide yes)
@@ -10761,7 +10882,16 @@
 					(size 1.27 1.27)
 				)
 			)
-		))
+		)
+		(instances
+			(project "hub-tusb8041"
+				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/0f095ef7-d9a2-49c5-bda9-81a472cd1343"
+					(reference "C82")
+					(unit 1)
+				)
+			)
+		)
+	)
 	(symbol
 		(lib_id "Device:R")
 		(at 261.62 104.14 0)
@@ -10842,15 +10972,6 @@
 				)
 			)
 		)
-		(instances
-			(project "hub-tusb8041"
-				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/0f095ef7-d9a2-49c5-bda9-81a472cd1343"
-					(reference "R53")
-					(unit 1)
-				)
-			)
-		)
-	
 		(property "JLCPCB Class" "Basic"
 			(at 261.62 104.14 0)
 			(hide yes)
@@ -10868,7 +10989,16 @@
 					(size 1.27 1.27)
 				)
 			)
-		))
+		)
+		(instances
+			(project "hub-tusb8041"
+				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/0f095ef7-d9a2-49c5-bda9-81a472cd1343"
+					(reference "R53")
+					(unit 1)
+				)
+			)
+		)
+	)
 	(symbol
 		(lib_id "Device:R")
 		(at 274.32 104.14 0)
@@ -10949,15 +11079,6 @@
 				)
 			)
 		)
-		(instances
-			(project "hub-tusb8041"
-				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/0f095ef7-d9a2-49c5-bda9-81a472cd1343"
-					(reference "R54")
-					(unit 1)
-				)
-			)
-		)
-	
 		(property "JLCPCB Class" "Basic"
 			(at 274.32 104.14 0)
 			(hide yes)
@@ -10975,7 +11096,16 @@
 					(size 1.27 1.27)
 				)
 			)
-		))
+		)
+		(instances
+			(project "hub-tusb8041"
+				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/0f095ef7-d9a2-49c5-bda9-81a472cd1343"
+					(reference "R54")
+					(unit 1)
+				)
+			)
+		)
+	)
 	(symbol
 		(lib_id "Device:C")
 		(at 287.02 104.14 0)
@@ -11058,15 +11188,6 @@
 				)
 			)
 		)
-		(instances
-			(project "hub-tusb8041"
-				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/0f095ef7-d9a2-49c5-bda9-81a472cd1343"
-					(reference "C83")
-					(unit 1)
-				)
-			)
-		)
-	
 		(property "JLCPCB Class" "Basic"
 			(at 287.02 104.14 0)
 			(hide yes)
@@ -11084,7 +11205,16 @@
 					(size 1.27 1.27)
 				)
 			)
-		))
+		)
+		(instances
+			(project "hub-tusb8041"
+				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/0f095ef7-d9a2-49c5-bda9-81a472cd1343"
+					(reference "C83")
+					(unit 1)
+				)
+			)
+		)
+	)
 	(symbol
 		(lib_id "Device:R")
 		(at 312.42 104.14 0)
@@ -11165,15 +11295,6 @@
 				)
 			)
 		)
-		(instances
-			(project "hub-tusb8041"
-				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/0f095ef7-d9a2-49c5-bda9-81a472cd1343"
-					(reference "R55")
-					(unit 1)
-				)
-			)
-		)
-	
 		(property "JLCPCB Class" "Extended"
 			(at 312.42 104.14 0)
 			(hide yes)
@@ -11191,7 +11312,16 @@
 					(size 1.27 1.27)
 				)
 			)
-		))
+		)
+		(instances
+			(project "hub-tusb8041"
+				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/0f095ef7-d9a2-49c5-bda9-81a472cd1343"
+					(reference "R55")
+					(unit 1)
+				)
+			)
+		)
+	)
 	(symbol
 		(lib_id "Device:C")
 		(at 325.12 104.14 0)
@@ -11274,15 +11404,6 @@
 				)
 			)
 		)
-		(instances
-			(project "hub-tusb8041"
-				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/0f095ef7-d9a2-49c5-bda9-81a472cd1343"
-					(reference "C84")
-					(unit 1)
-				)
-			)
-		)
-	
 		(property "JLCPCB Class" "Basic"
 			(at 325.12 104.14 0)
 			(hide yes)
@@ -11300,7 +11421,16 @@
 					(size 1.27 1.27)
 				)
 			)
-		))
+		)
+		(instances
+			(project "hub-tusb8041"
+				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/0f095ef7-d9a2-49c5-bda9-81a472cd1343"
+					(reference "C84")
+					(unit 1)
+				)
+			)
+		)
+	)
 	(symbol
 		(lib_id "Device:C")
 		(at 337.82 104.14 0)
@@ -11383,15 +11513,6 @@
 				)
 			)
 		)
-		(instances
-			(project "hub-tusb8041"
-				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/0f095ef7-d9a2-49c5-bda9-81a472cd1343"
-					(reference "C85")
-					(unit 1)
-				)
-			)
-		)
-	
 		(property "JLCPCB Class" "Basic"
 			(at 337.82 104.14 0)
 			(hide yes)
@@ -11409,7 +11530,16 @@
 					(size 1.27 1.27)
 				)
 			)
-		))
+		)
+		(instances
+			(project "hub-tusb8041"
+				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/0f095ef7-d9a2-49c5-bda9-81a472cd1343"
+					(reference "C85")
+					(unit 1)
+				)
+			)
+		)
+	)
 	(symbol
 		(lib_id "Device:R")
 		(at 350.52 104.14 0)
@@ -11428,7 +11558,7 @@
 				)
 			)
 		)
-		(property "Value" "301k"
+		(property "Value" "300k"
 			(at 350.52 104.14 90)
 			(effects
 				(font
@@ -11436,7 +11566,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 350.52 104.14 0)
 			(hide yes)
 			(effects
@@ -11445,7 +11575,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8763505504868290560"
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8579706206247501824"
 			(at 350.52 104.14 0)
 			(hide yes)
 			(effects
@@ -11463,7 +11593,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C3013162"
+		(property "LCSC" "C23024"
 			(at 350.52 104.14 0)
 			(hide yes)
 			(effects
@@ -11472,7 +11602,7 @@
 				)
 			)
 		)
-		(property "MPN" "FRC0402F3013TS"
+		(property "MPN" "0603WAF3003T5E"
 			(at 350.52 104.14 0)
 			(hide yes)
 			(effects
@@ -11481,7 +11611,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "FOJAN"
+		(property "Manufacturer" "UNI ROYAL Uniroyal Elec"
 			(at 350.52 104.14 0)
 			(hide yes)
 			(effects
@@ -11490,16 +11620,7 @@
 				)
 			)
 		)
-		(instances
-			(project "hub-tusb8041"
-				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/0f095ef7-d9a2-49c5-bda9-81a472cd1343"
-					(reference "R56")
-					(unit 1)
-				)
-			)
-		)
-	
-		(property "JLCPCB Class" "Extended"
+		(property "JLCPCB Class" "Basic"
 			(at 350.52 104.14 0)
 			(hide yes)
 			(effects
@@ -11516,7 +11637,16 @@
 					(size 1.27 1.27)
 				)
 			)
-		))
+		)
+		(instances
+			(project "hub-tusb8041"
+				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/0f095ef7-d9a2-49c5-bda9-81a472cd1343"
+					(reference "R56")
+					(unit 1)
+				)
+			)
+		)
+	)
 	(symbol
 		(lib_id "Device:R")
 		(at 363.22 104.14 0)
@@ -11597,15 +11727,6 @@
 				)
 			)
 		)
-		(instances
-			(project "hub-tusb8041"
-				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/0f095ef7-d9a2-49c5-bda9-81a472cd1343"
-					(reference "R57")
-					(unit 1)
-				)
-			)
-		)
-	
 		(property "JLCPCB Class" "Basic"
 			(at 363.22 104.14 0)
 			(hide yes)
@@ -11623,7 +11744,16 @@
 					(size 1.27 1.27)
 				)
 			)
-		))
+		)
+		(instances
+			(project "hub-tusb8041"
+				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/0f095ef7-d9a2-49c5-bda9-81a472cd1343"
+					(reference "R57")
+					(unit 1)
+				)
+			)
+		)
+	)
 	(symbol
 		(lib_id "Device:C")
 		(at 375.92 104.14 0)
@@ -11706,15 +11836,6 @@
 				)
 			)
 		)
-		(instances
-			(project "hub-tusb8041"
-				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/0f095ef7-d9a2-49c5-bda9-81a472cd1343"
-					(reference "C86")
-					(unit 1)
-				)
-			)
-		)
-	
 		(property "JLCPCB Class" "Basic"
 			(at 375.92 104.14 0)
 			(hide yes)
@@ -11732,7 +11853,16 @@
 					(size 1.27 1.27)
 				)
 			)
-		))
+		)
+		(instances
+			(project "hub-tusb8041"
+				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/0f095ef7-d9a2-49c5-bda9-81a472cd1343"
+					(reference "C86")
+					(unit 1)
+				)
+			)
+		)
+	)
 	(symbol
 		(lib_id "Amplifier_Current:INA180A2")
 		(at 195.58 63.5 0)
@@ -11815,15 +11945,6 @@
 				)
 			)
 		)
-		(instances
-			(project "hub-tusb8041"
-				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/0f095ef7-d9a2-49c5-bda9-81a472cd1343"
-					(reference "U17")
-					(unit 1)
-				)
-			)
-		)
-	
 		(property "JLCPCB Class" "Extended"
 			(at 195.58 63.5 0)
 			(hide yes)
@@ -11841,7 +11962,16 @@
 					(size 1.27 1.27)
 				)
 			)
-		))
+		)
+		(instances
+			(project "hub-tusb8041"
+				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/0f095ef7-d9a2-49c5-bda9-81a472cd1343"
+					(reference "U17")
+					(unit 1)
+				)
+			)
+		)
+	)
 	(symbol
 		(lib_id "Device:D_Zener")
 		(at 401.32 63.5 270)
@@ -11922,15 +12052,6 @@
 				)
 			)
 		)
-		(instances
-			(project "hub-tusb8041"
-				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/0f095ef7-d9a2-49c5-bda9-81a472cd1343"
-					(reference "D9")
-					(unit 1)
-				)
-			)
-		)
-	
 		(property "JLCPCB Class" "Preferred"
 			(at 401.32 63.5 0)
 			(hide yes)
@@ -11948,7 +12069,16 @@
 					(size 1.27 1.27)
 				)
 			)
-		))
+		)
+		(instances
+			(project "hub-tusb8041"
+				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/0f095ef7-d9a2-49c5-bda9-81a472cd1343"
+					(reference "D9")
+					(unit 1)
+				)
+			)
+		)
+	)
 	(symbol
 		(lib_id "Device:C")
 		(at 414.02 63.5 0)
@@ -12031,15 +12161,6 @@
 				)
 			)
 		)
-		(instances
-			(project "hub-tusb8041"
-				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/0f095ef7-d9a2-49c5-bda9-81a472cd1343"
-					(reference "C87")
-					(unit 1)
-				)
-			)
-		)
-	
 		(property "JLCPCB Class" "Basic"
 			(at 414.02 63.5 0)
 			(hide yes)
@@ -12057,7 +12178,16 @@
 					(size 1.27 1.27)
 				)
 			)
-		))
+		)
+		(instances
+			(project "hub-tusb8041"
+				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/0f095ef7-d9a2-49c5-bda9-81a472cd1343"
+					(reference "C87")
+					(unit 1)
+				)
+			)
+		)
+	)
 	(symbol
 		(lib_id "Device:C")
 		(at 426.72 63.5 0)
@@ -12140,15 +12270,6 @@
 				)
 			)
 		)
-		(instances
-			(project "hub-tusb8041"
-				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/0f095ef7-d9a2-49c5-bda9-81a472cd1343"
-					(reference "C88")
-					(unit 1)
-				)
-			)
-		)
-	
 		(property "JLCPCB Class" "Basic"
 			(at 426.72 63.5 0)
 			(hide yes)
@@ -12166,7 +12287,16 @@
 					(size 1.27 1.27)
 				)
 			)
-		))
+		)
+		(instances
+			(project "hub-tusb8041"
+				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/0f095ef7-d9a2-49c5-bda9-81a472cd1343"
+					(reference "C88")
+					(unit 1)
+				)
+			)
+		)
+	)
 	(symbol
 		(lib_id "Device:R")
 		(at 439.42 63.5 0)
@@ -12247,15 +12377,6 @@
 				)
 			)
 		)
-		(instances
-			(project "hub-tusb8041"
-				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/0f095ef7-d9a2-49c5-bda9-81a472cd1343"
-					(reference "R58")
-					(unit 1)
-				)
-			)
-		)
-	
 		(property "JLCPCB Class" "Basic"
 			(at 439.42 63.5 0)
 			(hide yes)
@@ -12273,7 +12394,16 @@
 					(size 1.27 1.27)
 				)
 			)
-		))
+		)
+		(instances
+			(project "hub-tusb8041"
+				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/0f095ef7-d9a2-49c5-bda9-81a472cd1343"
+					(reference "R58")
+					(unit 1)
+				)
+			)
+		)
+	)
 	(symbol
 		(lib_id "Device:R")
 		(at 452.12 63.5 0)
@@ -12354,15 +12484,6 @@
 				)
 			)
 		)
-		(instances
-			(project "hub-tusb8041"
-				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/0f095ef7-d9a2-49c5-bda9-81a472cd1343"
-					(reference "R59")
-					(unit 1)
-				)
-			)
-		)
-	
 		(property "JLCPCB Class" "Basic"
 			(at 452.12 63.5 0)
 			(hide yes)
@@ -12380,7 +12501,16 @@
 					(size 1.27 1.27)
 				)
 			)
-		))
+		)
+		(instances
+			(project "hub-tusb8041"
+				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/0f095ef7-d9a2-49c5-bda9-81a472cd1343"
+					(reference "R59")
+					(unit 1)
+				)
+			)
+		)
+	)
 	(symbol
 		(lib_id "Device:C")
 		(at 464.82 63.5 0)
@@ -12463,15 +12593,6 @@
 				)
 			)
 		)
-		(instances
-			(project "hub-tusb8041"
-				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/0f095ef7-d9a2-49c5-bda9-81a472cd1343"
-					(reference "C89")
-					(unit 1)
-				)
-			)
-		)
-	
 		(property "JLCPCB Class" "Basic"
 			(at 464.82 63.5 0)
 			(hide yes)
@@ -12489,7 +12610,16 @@
 					(size 1.27 1.27)
 				)
 			)
-		))
+		)
+		(instances
+			(project "hub-tusb8041"
+				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/0f095ef7-d9a2-49c5-bda9-81a472cd1343"
+					(reference "C89")
+					(unit 1)
+				)
+			)
+		)
+	)
 	(symbol
 		(lib_id "Device:R")
 		(at 477.52 63.5 0)
@@ -12570,15 +12700,6 @@
 				)
 			)
 		)
-		(instances
-			(project "hub-tusb8041"
-				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/0f095ef7-d9a2-49c5-bda9-81a472cd1343"
-					(reference "R60")
-					(unit 1)
-				)
-			)
-		)
-	
 		(property "JLCPCB Class" "Extended"
 			(at 477.52 63.5 0)
 			(hide yes)
@@ -12596,7 +12717,16 @@
 					(size 1.27 1.27)
 				)
 			)
-		))
+		)
+		(instances
+			(project "hub-tusb8041"
+				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/0f095ef7-d9a2-49c5-bda9-81a472cd1343"
+					(reference "R60")
+					(unit 1)
+				)
+			)
+		)
+	)
 	(symbol
 		(lib_id "Device:R")
 		(at 490.22 63.5 0)
@@ -12677,15 +12807,6 @@
 				)
 			)
 		)
-		(instances
-			(project "hub-tusb8041"
-				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/0f095ef7-d9a2-49c5-bda9-81a472cd1343"
-					(reference "R61")
-					(unit 1)
-				)
-			)
-		)
-	
 		(property "JLCPCB Class" "Extended"
 			(at 490.22 63.5 0)
 			(hide yes)
@@ -12703,7 +12824,16 @@
 					(size 1.27 1.27)
 				)
 			)
-		))
+		)
+		(instances
+			(project "hub-tusb8041"
+				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/0f095ef7-d9a2-49c5-bda9-81a472cd1343"
+					(reference "R61")
+					(unit 1)
+				)
+			)
+		)
+	)
 	(symbol
 		(lib_id "Transistor_FET:AO3400A")
 		(at 401.32 104.14 0)
@@ -12786,15 +12916,6 @@
 				)
 			)
 		)
-		(instances
-			(project "hub-tusb8041"
-				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/0f095ef7-d9a2-49c5-bda9-81a472cd1343"
-					(reference "Q7")
-					(unit 1)
-				)
-			)
-		)
-	
 		(property "JLCPCB Class" "Basic"
 			(at 401.32 104.14 0)
 			(hide yes)
@@ -12812,7 +12933,16 @@
 					(size 1.27 1.27)
 				)
 			)
-		))
+		)
+		(instances
+			(project "hub-tusb8041"
+				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/0f095ef7-d9a2-49c5-bda9-81a472cd1343"
+					(reference "Q7")
+					(unit 1)
+				)
+			)
+		)
+	)
 	(symbol
 		(lib_id "Device:R")
 		(at 426.72 104.14 0)
@@ -12893,15 +13023,6 @@
 				)
 			)
 		)
-		(instances
-			(project "hub-tusb8041"
-				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/0f095ef7-d9a2-49c5-bda9-81a472cd1343"
-					(reference "R62")
-					(unit 1)
-				)
-			)
-		)
-	
 		(property "JLCPCB Class" "Basic"
 			(at 426.72 104.14 0)
 			(hide yes)
@@ -12919,7 +13040,16 @@
 					(size 1.27 1.27)
 				)
 			)
-		))
+		)
+		(instances
+			(project "hub-tusb8041"
+				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/0f095ef7-d9a2-49c5-bda9-81a472cd1343"
+					(reference "R62")
+					(unit 1)
+				)
+			)
+		)
+	)
 	(symbol
 		(lib_id "Device:C")
 		(at 439.42 104.14 0)
@@ -13002,15 +13132,6 @@
 				)
 			)
 		)
-		(instances
-			(project "hub-tusb8041"
-				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/0f095ef7-d9a2-49c5-bda9-81a472cd1343"
-					(reference "C90")
-					(unit 1)
-				)
-			)
-		)
-	
 		(property "JLCPCB Class" "Basic"
 			(at 439.42 104.14 0)
 			(hide yes)
@@ -13028,7 +13149,16 @@
 					(size 1.27 1.27)
 				)
 			)
-		))
+		)
+		(instances
+			(project "hub-tusb8041"
+				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/0f095ef7-d9a2-49c5-bda9-81a472cd1343"
+					(reference "C90")
+					(unit 1)
+				)
+			)
+		)
+	)
 	(symbol
 		(lib_id "Device:R")
 		(at 452.12 104.14 0)
@@ -13109,15 +13239,6 @@
 				)
 			)
 		)
-		(instances
-			(project "hub-tusb8041"
-				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/0f095ef7-d9a2-49c5-bda9-81a472cd1343"
-					(reference "R63")
-					(unit 1)
-				)
-			)
-		)
-	
 		(property "JLCPCB Class" "Basic"
 			(at 452.12 104.14 0)
 			(hide yes)
@@ -13135,7 +13256,16 @@
 					(size 1.27 1.27)
 				)
 			)
-		))
+		)
+		(instances
+			(project "hub-tusb8041"
+				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/0f095ef7-d9a2-49c5-bda9-81a472cd1343"
+					(reference "R63")
+					(unit 1)
+				)
+			)
+		)
+	)
 	(symbol
 		(lib_id "Connector:TestPoint")
 		(at 477.52 104.14 0)
@@ -13154,7 +13284,7 @@
 				)
 			)
 		)
-		(property "Value" "P1_VBUS"
+		(property "Value" "P3_VBUS"
 			(at 477.52 99.06 0)
 			(effects
 				(font
@@ -13216,7 +13346,7 @@
 				)
 			)
 		)
-		(property "Value" "P1_BUCK"
+		(property "Value" "P3_BUCK"
 			(at 497.84 99.06 0)
 			(effects
 				(font
@@ -13340,15 +13470,6 @@
 				)
 			)
 		)
-		(instances
-			(project "hub-tusb8041"
-				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/0f095ef7-d9a2-49c5-bda9-81a472cd1343"
-					(reference "U18")
-					(unit 1)
-				)
-			)
-		)
-	
 		(property "JLCPCB Class" "Extended"
 			(at 66.04 162.56 0)
 			(hide yes)
@@ -13366,7 +13487,16 @@
 					(size 1.27 1.27)
 				)
 			)
-		))
+		)
+		(instances
+			(project "hub-tusb8041"
+				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/0f095ef7-d9a2-49c5-bda9-81a472cd1343"
+					(reference "U18")
+					(unit 1)
+				)
+			)
+		)
+	)
 	(symbol
 		(lib_id "74xGxx:74LVC1G18")
 		(at 124.46 162.56 0)
@@ -13447,15 +13577,6 @@
 				)
 			)
 		)
-		(instances
-			(project "hub-tusb8041"
-				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/0f095ef7-d9a2-49c5-bda9-81a472cd1343"
-					(reference "U19")
-					(unit 1)
-				)
-			)
-		)
-	
 		(property "JLCPCB Class" "Extended"
 			(at 124.46 162.56 0)
 			(hide yes)
@@ -13473,7 +13594,16 @@
 					(size 1.27 1.27)
 				)
 			)
-		))
+		)
+		(instances
+			(project "hub-tusb8041"
+				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/0f095ef7-d9a2-49c5-bda9-81a472cd1343"
+					(reference "U19")
+					(unit 1)
+				)
+			)
+		)
+	)
 	(symbol
 		(lib_id "74xGxx:74LVC1G18")
 		(at 149.86 162.56 0)
@@ -13554,15 +13684,6 @@
 				)
 			)
 		)
-		(instances
-			(project "hub-tusb8041"
-				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/0f095ef7-d9a2-49c5-bda9-81a472cd1343"
-					(reference "U19")
-					(unit 2)
-				)
-			)
-		)
-	
 		(property "JLCPCB Class" "Extended"
 			(at 149.86 162.56 0)
 			(hide yes)
@@ -13580,7 +13701,16 @@
 					(size 1.27 1.27)
 				)
 			)
-		))
+		)
+		(instances
+			(project "hub-tusb8041"
+				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/0f095ef7-d9a2-49c5-bda9-81a472cd1343"
+					(reference "U19")
+					(unit 2)
+				)
+			)
+		)
+	)
 	(symbol
 		(lib_id "Device:R")
 		(at 38.1 200.66 0)
@@ -13661,15 +13791,6 @@
 				)
 			)
 		)
-		(instances
-			(project "hub-tusb8041"
-				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/0f095ef7-d9a2-49c5-bda9-81a472cd1343"
-					(reference "R64")
-					(unit 1)
-				)
-			)
-		)
-	
 		(property "JLCPCB Class" "Basic"
 			(at 38.1 200.66 0)
 			(hide yes)
@@ -13687,7 +13808,16 @@
 					(size 1.27 1.27)
 				)
 			)
-		))
+		)
+		(instances
+			(project "hub-tusb8041"
+				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/0f095ef7-d9a2-49c5-bda9-81a472cd1343"
+					(reference "R64")
+					(unit 1)
+				)
+			)
+		)
+	)
 	(symbol
 		(lib_id "Device:R")
 		(at 50.8 200.66 0)
@@ -13768,15 +13898,6 @@
 				)
 			)
 		)
-		(instances
-			(project "hub-tusb8041"
-				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/0f095ef7-d9a2-49c5-bda9-81a472cd1343"
-					(reference "R65")
-					(unit 1)
-				)
-			)
-		)
-	
 		(property "JLCPCB Class" "Basic"
 			(at 50.8 200.66 0)
 			(hide yes)
@@ -13794,7 +13915,16 @@
 					(size 1.27 1.27)
 				)
 			)
-		))
+		)
+		(instances
+			(project "hub-tusb8041"
+				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/0f095ef7-d9a2-49c5-bda9-81a472cd1343"
+					(reference "R65")
+					(unit 1)
+				)
+			)
+		)
+	)
 	(symbol
 		(lib_id "Device:R")
 		(at 63.5 200.66 0)
@@ -13875,15 +14005,6 @@
 				)
 			)
 		)
-		(instances
-			(project "hub-tusb8041"
-				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/0f095ef7-d9a2-49c5-bda9-81a472cd1343"
-					(reference "R66")
-					(unit 1)
-				)
-			)
-		)
-	
 		(property "JLCPCB Class" "Basic"
 			(at 63.5 200.66 0)
 			(hide yes)
@@ -13901,7 +14022,16 @@
 					(size 1.27 1.27)
 				)
 			)
-		))
+		)
+		(instances
+			(project "hub-tusb8041"
+				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/0f095ef7-d9a2-49c5-bda9-81a472cd1343"
+					(reference "R66")
+					(unit 1)
+				)
+			)
+		)
+	)
 	(symbol
 		(lib_id "Device:R")
 		(at 76.2 200.66 0)
@@ -13982,15 +14112,6 @@
 				)
 			)
 		)
-		(instances
-			(project "hub-tusb8041"
-				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/0f095ef7-d9a2-49c5-bda9-81a472cd1343"
-					(reference "R67")
-					(unit 1)
-				)
-			)
-		)
-	
 		(property "JLCPCB Class" "Basic"
 			(at 76.2 200.66 0)
 			(hide yes)
@@ -14008,7 +14129,16 @@
 					(size 1.27 1.27)
 				)
 			)
-		))
+		)
+		(instances
+			(project "hub-tusb8041"
+				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/0f095ef7-d9a2-49c5-bda9-81a472cd1343"
+					(reference "R67")
+					(unit 1)
+				)
+			)
+		)
+	)
 	(symbol
 		(lib_id "Device:C")
 		(at 88.9 200.66 0)
@@ -14091,15 +14221,6 @@
 				)
 			)
 		)
-		(instances
-			(project "hub-tusb8041"
-				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/0f095ef7-d9a2-49c5-bda9-81a472cd1343"
-					(reference "C91")
-					(unit 1)
-				)
-			)
-		)
-	
 		(property "JLCPCB Class" "Basic"
 			(at 88.9 200.66 0)
 			(hide yes)
@@ -14117,7 +14238,16 @@
 					(size 1.27 1.27)
 				)
 			)
-		))
+		)
+		(instances
+			(project "hub-tusb8041"
+				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/0f095ef7-d9a2-49c5-bda9-81a472cd1343"
+					(reference "C91")
+					(unit 1)
+				)
+			)
+		)
+	)
 	(symbol
 		(lib_id "Device:C")
 		(at 101.6 200.66 0)
@@ -14200,15 +14330,6 @@
 				)
 			)
 		)
-		(instances
-			(project "hub-tusb8041"
-				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/0f095ef7-d9a2-49c5-bda9-81a472cd1343"
-					(reference "C92")
-					(unit 1)
-				)
-			)
-		)
-	
 		(property "JLCPCB Class" "Basic"
 			(at 101.6 200.66 0)
 			(hide yes)
@@ -14226,7 +14347,16 @@
 					(size 1.27 1.27)
 				)
 			)
-		))
+		)
+		(instances
+			(project "hub-tusb8041"
+				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/0f095ef7-d9a2-49c5-bda9-81a472cd1343"
+					(reference "C92")
+					(unit 1)
+				)
+			)
+		)
+	)
 	(symbol
 		(lib_id "Device:R")
 		(at 114.3 200.66 0)
@@ -14307,15 +14437,6 @@
 				)
 			)
 		)
-		(instances
-			(project "hub-tusb8041"
-				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/0f095ef7-d9a2-49c5-bda9-81a472cd1343"
-					(reference "R68")
-					(unit 1)
-				)
-			)
-		)
-	
 		(property "JLCPCB Class" "Basic"
 			(at 114.3 200.66 0)
 			(hide yes)
@@ -14333,7 +14454,16 @@
 					(size 1.27 1.27)
 				)
 			)
-		))
+		)
+		(instances
+			(project "hub-tusb8041"
+				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/0f095ef7-d9a2-49c5-bda9-81a472cd1343"
+					(reference "R68")
+					(unit 1)
+				)
+			)
+		)
+	)
 	(symbol
 		(lib_id "Device:LED")
 		(at 127 200.66 90)
@@ -14423,15 +14553,6 @@
 				)
 			)
 		)
-		(instances
-			(project "hub-tusb8041"
-				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/0f095ef7-d9a2-49c5-bda9-81a472cd1343"
-					(reference "D10")
-					(unit 1)
-				)
-			)
-		)
-	
 		(property "JLCPCB Class" "Basic"
 			(at 127 200.66 0)
 			(hide yes)
@@ -14449,7 +14570,16 @@
 					(size 1.27 1.27)
 				)
 			)
-		))
+		)
+		(instances
+			(project "hub-tusb8041"
+				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/0f095ef7-d9a2-49c5-bda9-81a472cd1343"
+					(reference "D10")
+					(unit 1)
+				)
+			)
+		)
+	)
 	(symbol
 		(lib_id "Device:R")
 		(at 139.7 200.66 0)
@@ -14530,15 +14660,6 @@
 				)
 			)
 		)
-		(instances
-			(project "hub-tusb8041"
-				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/0f095ef7-d9a2-49c5-bda9-81a472cd1343"
-					(reference "R69")
-					(unit 1)
-				)
-			)
-		)
-	
 		(property "JLCPCB Class" "Basic"
 			(at 139.7 200.66 0)
 			(hide yes)
@@ -14556,7 +14677,16 @@
 					(size 1.27 1.27)
 				)
 			)
-		))
+		)
+		(instances
+			(project "hub-tusb8041"
+				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/0f095ef7-d9a2-49c5-bda9-81a472cd1343"
+					(reference "R69")
+					(unit 1)
+				)
+			)
+		)
+	)
 	(symbol
 		(lib_id "Device:LED")
 		(at 152.4 200.66 90)
@@ -14646,15 +14776,6 @@
 				)
 			)
 		)
-		(instances
-			(project "hub-tusb8041"
-				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/0f095ef7-d9a2-49c5-bda9-81a472cd1343"
-					(reference "D11")
-					(unit 1)
-				)
-			)
-		)
-	
 		(property "JLCPCB Class" "Basic"
 			(at 152.4 200.66 0)
 			(hide yes)
@@ -14672,7 +14793,16 @@
 					(size 1.27 1.27)
 				)
 			)
-		))
+		)
+		(instances
+			(project "hub-tusb8041"
+				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/0f095ef7-d9a2-49c5-bda9-81a472cd1343"
+					(reference "D11")
+					(unit 1)
+				)
+			)
+		)
+	)
 	(symbol
 		(lib_id "Transistor_FET:2N7002")
 		(at 175.26 162.56 0)
@@ -14755,15 +14885,6 @@
 				)
 			)
 		)
-		(instances
-			(project "hub-tusb8041"
-				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/0f095ef7-d9a2-49c5-bda9-81a472cd1343"
-					(reference "Q8")
-					(unit 1)
-				)
-			)
-		)
-	
 		(property "JLCPCB Class" "Preferred"
 			(at 175.26 162.56 0)
 			(hide yes)
@@ -14781,7 +14902,16 @@
 					(size 1.27 1.27)
 				)
 			)
-		))
+		)
+		(instances
+			(project "hub-tusb8041"
+				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/0f095ef7-d9a2-49c5-bda9-81a472cd1343"
+					(reference "Q8")
+					(unit 1)
+				)
+			)
+		)
+	)
 	(symbol
 		(lib_id "Power_Protection:TPD6S300A")
 		(at 251.46 170.18 0)
@@ -14862,15 +14992,6 @@
 				)
 			)
 		)
-		(instances
-			(project "hub-tusb8041"
-				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/0f095ef7-d9a2-49c5-bda9-81a472cd1343"
-					(reference "U20")
-					(unit 1)
-				)
-			)
-		)
-	
 		(property "JLCPCB Class" "Extended"
 			(at 251.46 170.18 0)
 			(hide yes)
@@ -14888,7 +15009,16 @@
 					(size 1.27 1.27)
 				)
 			)
-		))
+		)
+		(instances
+			(project "hub-tusb8041"
+				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/0f095ef7-d9a2-49c5-bda9-81a472cd1343"
+					(reference "U20")
+					(unit 1)
+				)
+			)
+		)
+	)
 	(symbol
 		(lib_id "Device:C")
 		(at 195.58 213.36 0)
@@ -14971,15 +15101,6 @@
 				)
 			)
 		)
-		(instances
-			(project "hub-tusb8041"
-				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/0f095ef7-d9a2-49c5-bda9-81a472cd1343"
-					(reference "C93")
-					(unit 1)
-				)
-			)
-		)
-	
 		(property "JLCPCB Class" "Basic"
 			(at 195.58 213.36 0)
 			(hide yes)
@@ -14997,7 +15118,16 @@
 					(size 1.27 1.27)
 				)
 			)
-		))
+		)
+		(instances
+			(project "hub-tusb8041"
+				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/0f095ef7-d9a2-49c5-bda9-81a472cd1343"
+					(reference "C93")
+					(unit 1)
+				)
+			)
+		)
+	)
 	(symbol
 		(lib_id "Device:C")
 		(at 208.28 213.36 0)
@@ -15080,15 +15210,6 @@
 				)
 			)
 		)
-		(instances
-			(project "hub-tusb8041"
-				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/0f095ef7-d9a2-49c5-bda9-81a472cd1343"
-					(reference "C94")
-					(unit 1)
-				)
-			)
-		)
-	
 		(property "JLCPCB Class" "Basic"
 			(at 208.28 213.36 0)
 			(hide yes)
@@ -15106,7 +15227,16 @@
 					(size 1.27 1.27)
 				)
 			)
-		))
+		)
+		(instances
+			(project "hub-tusb8041"
+				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/0f095ef7-d9a2-49c5-bda9-81a472cd1343"
+					(reference "C94")
+					(unit 1)
+				)
+			)
+		)
+	)
 	(symbol
 		(lib_id "Device:C")
 		(at 220.98 213.36 0)
@@ -15189,15 +15319,6 @@
 				)
 			)
 		)
-		(instances
-			(project "hub-tusb8041"
-				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/0f095ef7-d9a2-49c5-bda9-81a472cd1343"
-					(reference "C95")
-					(unit 1)
-				)
-			)
-		)
-	
 		(property "JLCPCB Class" "Preferred"
 			(at 220.98 213.36 0)
 			(hide yes)
@@ -15215,7 +15336,16 @@
 					(size 1.27 1.27)
 				)
 			)
-		))
+		)
+		(instances
+			(project "hub-tusb8041"
+				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/0f095ef7-d9a2-49c5-bda9-81a472cd1343"
+					(reference "C95")
+					(unit 1)
+				)
+			)
+		)
+	)
 	(symbol
 		(lib_id "Device:C")
 		(at 233.68 213.36 0)
@@ -15298,15 +15428,6 @@
 				)
 			)
 		)
-		(instances
-			(project "hub-tusb8041"
-				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/0f095ef7-d9a2-49c5-bda9-81a472cd1343"
-					(reference "C96")
-					(unit 1)
-				)
-			)
-		)
-	
 		(property "JLCPCB Class" "Preferred"
 			(at 233.68 213.36 0)
 			(hide yes)
@@ -15324,7 +15445,16 @@
 					(size 1.27 1.27)
 				)
 			)
-		))
+		)
+		(instances
+			(project "hub-tusb8041"
+				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/0f095ef7-d9a2-49c5-bda9-81a472cd1343"
+					(reference "C96")
+					(unit 1)
+				)
+			)
+		)
+	)
 	(symbol
 		(lib_id "Device:Polyfuse")
 		(at 312.42 162.56 0)
@@ -15405,15 +15535,6 @@
 				)
 			)
 		)
-		(instances
-			(project "hub-tusb8041"
-				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/0f095ef7-d9a2-49c5-bda9-81a472cd1343"
-					(reference "F2")
-					(unit 1)
-				)
-			)
-		)
-	
 		(property "JLCPCB Class" "Extended"
 			(at 312.42 162.56 0)
 			(hide yes)
@@ -15431,7 +15552,16 @@
 					(size 1.27 1.27)
 				)
 			)
-		))
+		)
+		(instances
+			(project "hub-tusb8041"
+				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/0f095ef7-d9a2-49c5-bda9-81a472cd1343"
+					(reference "F2")
+					(unit 1)
+				)
+			)
+		)
+	)
 	(symbol
 		(lib_id "Transistor_FET:AO3401A")
 		(at 347.98 162.56 0)
@@ -15514,15 +15644,6 @@
 				)
 			)
 		)
-		(instances
-			(project "hub-tusb8041"
-				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/0f095ef7-d9a2-49c5-bda9-81a472cd1343"
-					(reference "Q9")
-					(unit 1)
-				)
-			)
-		)
-	
 		(property "JLCPCB Class" "Basic"
 			(at 347.98 162.56 0)
 			(hide yes)
@@ -15540,7 +15661,16 @@
 					(size 1.27 1.27)
 				)
 			)
-		))
+		)
+		(instances
+			(project "hub-tusb8041"
+				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/0f095ef7-d9a2-49c5-bda9-81a472cd1343"
+					(reference "Q9")
+					(unit 1)
+				)
+			)
+		)
+	)
 	(symbol
 		(lib_id "Device:R")
 		(at 365.76 162.56 0)
@@ -15621,15 +15751,6 @@
 				)
 			)
 		)
-		(instances
-			(project "hub-tusb8041"
-				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/0f095ef7-d9a2-49c5-bda9-81a472cd1343"
-					(reference "R70")
-					(unit 1)
-				)
-			)
-		)
-	
 		(property "JLCPCB Class" "Basic"
 			(at 365.76 162.56 0)
 			(hide yes)
@@ -15647,7 +15768,16 @@
 					(size 1.27 1.27)
 				)
 			)
-		))
+		)
+		(instances
+			(project "hub-tusb8041"
+				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/0f095ef7-d9a2-49c5-bda9-81a472cd1343"
+					(reference "R70")
+					(unit 1)
+				)
+			)
+		)
+	)
 	(symbol
 		(lib_id "Transistor_FET:2N7002")
 		(at 383.54 162.56 0)
@@ -15730,15 +15860,6 @@
 				)
 			)
 		)
-		(instances
-			(project "hub-tusb8041"
-				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/0f095ef7-d9a2-49c5-bda9-81a472cd1343"
-					(reference "Q10")
-					(unit 1)
-				)
-			)
-		)
-	
 		(property "JLCPCB Class" "Preferred"
 			(at 383.54 162.56 0)
 			(hide yes)
@@ -15756,7 +15877,16 @@
 					(size 1.27 1.27)
 				)
 			)
-		))
+		)
+		(instances
+			(project "hub-tusb8041"
+				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/0f095ef7-d9a2-49c5-bda9-81a472cd1343"
+					(reference "Q10")
+					(unit 1)
+				)
+			)
+		)
+	)
 	(symbol
 		(lib_id "Device:R")
 		(at 347.98 200.66 0)
@@ -15837,15 +15967,6 @@
 				)
 			)
 		)
-		(instances
-			(project "hub-tusb8041"
-				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/0f095ef7-d9a2-49c5-bda9-81a472cd1343"
-					(reference "R71")
-					(unit 1)
-				)
-			)
-		)
-	
 		(property "JLCPCB Class" "Basic"
 			(at 347.98 200.66 0)
 			(hide yes)
@@ -15863,7 +15984,16 @@
 					(size 1.27 1.27)
 				)
 			)
-		))
+		)
+		(instances
+			(project "hub-tusb8041"
+				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/0f095ef7-d9a2-49c5-bda9-81a472cd1343"
+					(reference "R71")
+					(unit 1)
+				)
+			)
+		)
+	)
 	(symbol
 		(lib_id "Transistor_FET:AO3401A")
 		(at 424.18 162.56 0)
@@ -15946,15 +16076,6 @@
 				)
 			)
 		)
-		(instances
-			(project "hub-tusb8041"
-				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/0f095ef7-d9a2-49c5-bda9-81a472cd1343"
-					(reference "Q11")
-					(unit 1)
-				)
-			)
-		)
-	
 		(property "JLCPCB Class" "Basic"
 			(at 424.18 162.56 0)
 			(hide yes)
@@ -15972,7 +16093,16 @@
 					(size 1.27 1.27)
 				)
 			)
-		))
+		)
+		(instances
+			(project "hub-tusb8041"
+				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/0f095ef7-d9a2-49c5-bda9-81a472cd1343"
+					(reference "Q11")
+					(unit 1)
+				)
+			)
+		)
+	)
 	(symbol
 		(lib_id "Device:R")
 		(at 441.96 162.56 0)
@@ -16053,15 +16183,6 @@
 				)
 			)
 		)
-		(instances
-			(project "hub-tusb8041"
-				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/0f095ef7-d9a2-49c5-bda9-81a472cd1343"
-					(reference "R72")
-					(unit 1)
-				)
-			)
-		)
-	
 		(property "JLCPCB Class" "Basic"
 			(at 441.96 162.56 0)
 			(hide yes)
@@ -16079,7 +16200,16 @@
 					(size 1.27 1.27)
 				)
 			)
-		))
+		)
+		(instances
+			(project "hub-tusb8041"
+				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/0f095ef7-d9a2-49c5-bda9-81a472cd1343"
+					(reference "R72")
+					(unit 1)
+				)
+			)
+		)
+	)
 	(symbol
 		(lib_id "Transistor_FET:2N7002")
 		(at 459.74 162.56 0)
@@ -16162,15 +16292,6 @@
 				)
 			)
 		)
-		(instances
-			(project "hub-tusb8041"
-				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/0f095ef7-d9a2-49c5-bda9-81a472cd1343"
-					(reference "Q12")
-					(unit 1)
-				)
-			)
-		)
-	
 		(property "JLCPCB Class" "Preferred"
 			(at 459.74 162.56 0)
 			(hide yes)
@@ -16188,7 +16309,16 @@
 					(size 1.27 1.27)
 				)
 			)
-		))
+		)
+		(instances
+			(project "hub-tusb8041"
+				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/0f095ef7-d9a2-49c5-bda9-81a472cd1343"
+					(reference "Q12")
+					(unit 1)
+				)
+			)
+		)
+	)
 	(symbol
 		(lib_id "Device:R")
 		(at 424.18 200.66 0)
@@ -16269,15 +16399,6 @@
 				)
 			)
 		)
-		(instances
-			(project "hub-tusb8041"
-				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/0f095ef7-d9a2-49c5-bda9-81a472cd1343"
-					(reference "R73")
-					(unit 1)
-				)
-			)
-		)
-	
 		(property "JLCPCB Class" "Basic"
 			(at 424.18 200.66 0)
 			(hide yes)
@@ -16295,7 +16416,16 @@
 					(size 1.27 1.27)
 				)
 			)
-		))
+		)
+		(instances
+			(project "hub-tusb8041"
+				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/0f095ef7-d9a2-49c5-bda9-81a472cd1343"
+					(reference "R73")
+					(unit 1)
+				)
+			)
+		)
+	)
 	(symbol
 		(lib_id "Connector:USB_C_Receptacle")
 		(at 66.04 302.26 0)
@@ -16324,7 +16454,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Connector_USB:USB_C_Receptacle_Molex_105450-0101"
+		(property "Footprint" "usbhub:USB_C_Receptacle_SHOUHAN_TYPE-C-24P-QCHT"
 			(at 66.04 302.26 0)
 			(hide yes)
 			(effects
@@ -16333,7 +16463,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.usb.org/sites/default/files/documents/usb_type-c.zip"
+		(property "Datasheet" "https://jlcpcb.com/partdetail/C22355752"
 			(at 66.04 302.26 0)
 			(hide yes)
 			(effects
@@ -16351,7 +16481,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C134092"
+		(property "LCSC" "C22355752"
 			(at 66.04 302.26 0)
 			(hide yes)
 			(effects
@@ -16360,7 +16490,7 @@
 				)
 			)
 		)
-		(property "MPN" "1054500101"
+		(property "MPN" "MC-313G"
 			(at 66.04 302.26 0)
 			(hide yes)
 			(effects
@@ -16369,7 +16499,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "MOLEX"
+		(property "Manufacturer" "SOFNG"
 			(at 66.04 302.26 0)
 			(hide yes)
 			(effects
@@ -16378,15 +16508,6 @@
 				)
 			)
 		)
-		(instances
-			(project "hub-tusb8041"
-				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/0f095ef7-d9a2-49c5-bda9-81a472cd1343"
-					(reference "J5")
-					(unit 1)
-				)
-			)
-		)
-	
 		(property "JLCPCB Class" "Extended"
 			(at 66.04 302.26 0)
 			(hide yes)
@@ -16404,7 +16525,16 @@
 					(size 1.27 1.27)
 				)
 			)
-		))
+		)
+		(instances
+			(project "hub-tusb8041"
+				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/0f095ef7-d9a2-49c5-bda9-81a472cd1343"
+					(reference "J5")
+					(unit 1)
+				)
+			)
+		)
+	)
 	(symbol
 		(lib_id "Power_Protection:TPD4E02B04DQA")
 		(at 157.48 276.86 0)
@@ -16487,15 +16617,6 @@
 				)
 			)
 		)
-		(instances
-			(project "hub-tusb8041"
-				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/0f095ef7-d9a2-49c5-bda9-81a472cd1343"
-					(reference "U21")
-					(unit 1)
-				)
-			)
-		)
-	
 		(property "JLCPCB Class" "Extended"
 			(at 157.48 276.86 0)
 			(hide yes)
@@ -16513,7 +16634,16 @@
 					(size 1.27 1.27)
 				)
 			)
-		))
+		)
+		(instances
+			(project "hub-tusb8041"
+				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/0f095ef7-d9a2-49c5-bda9-81a472cd1343"
+					(reference "U21")
+					(unit 1)
+				)
+			)
+		)
+	)
 	(symbol
 		(lib_id "Power_Protection:TPD4E02B04DQA")
 		(at 157.48 317.5 0)
@@ -16596,15 +16726,6 @@
 				)
 			)
 		)
-		(instances
-			(project "hub-tusb8041"
-				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/0f095ef7-d9a2-49c5-bda9-81a472cd1343"
-					(reference "U22")
-					(unit 1)
-				)
-			)
-		)
-	
 		(property "JLCPCB Class" "Extended"
 			(at 157.48 317.5 0)
 			(hide yes)
@@ -16622,7 +16743,16 @@
 					(size 1.27 1.27)
 				)
 			)
-		))
+		)
+		(instances
+			(project "hub-tusb8041"
+				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/0f095ef7-d9a2-49c5-bda9-81a472cd1343"
+					(reference "U22")
+					(unit 1)
+				)
+			)
+		)
+	)
 	(symbol
 		(lib_id "usbhub:TMUXHS4212RKS")
 		(at 269.24 297.18 0)
@@ -16703,15 +16833,6 @@
 				)
 			)
 		)
-		(instances
-			(project "hub-tusb8041"
-				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/0f095ef7-d9a2-49c5-bda9-81a472cd1343"
-					(reference "U23")
-					(unit 1)
-				)
-			)
-		)
-	
 		(property "JLCPCB Class" "Extended"
 			(at 269.24 297.18 0)
 			(hide yes)
@@ -16729,7 +16850,16 @@
 					(size 1.27 1.27)
 				)
 			)
-		))
+		)
+		(instances
+			(project "hub-tusb8041"
+				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/0f095ef7-d9a2-49c5-bda9-81a472cd1343"
+					(reference "U23")
+					(unit 1)
+				)
+			)
+		)
+	)
 	(symbol
 		(lib_id "Device:C")
 		(at 342.9 287.02 90)
@@ -16812,15 +16942,6 @@
 				)
 			)
 		)
-		(instances
-			(project "hub-tusb8041"
-				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/0f095ef7-d9a2-49c5-bda9-81a472cd1343"
-					(reference "C97")
-					(unit 1)
-				)
-			)
-		)
-	
 		(property "JLCPCB Class" "Basic"
 			(at 342.9 287.02 0)
 			(hide yes)
@@ -16838,7 +16959,16 @@
 					(size 1.27 1.27)
 				)
 			)
-		))
+		)
+		(instances
+			(project "hub-tusb8041"
+				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/0f095ef7-d9a2-49c5-bda9-81a472cd1343"
+					(reference "C97")
+					(unit 1)
+				)
+			)
+		)
+	)
 	(symbol
 		(lib_id "Device:C")
 		(at 342.9 297.18 90)
@@ -16921,15 +17051,6 @@
 				)
 			)
 		)
-		(instances
-			(project "hub-tusb8041"
-				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/0f095ef7-d9a2-49c5-bda9-81a472cd1343"
-					(reference "C98")
-					(unit 1)
-				)
-			)
-		)
-	
 		(property "JLCPCB Class" "Basic"
 			(at 342.9 297.18 0)
 			(hide yes)
@@ -16947,7 +17068,16 @@
 					(size 1.27 1.27)
 				)
 			)
-		))
+		)
+		(instances
+			(project "hub-tusb8041"
+				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/0f095ef7-d9a2-49c5-bda9-81a472cd1343"
+					(reference "C98")
+					(unit 1)
+				)
+			)
+		)
+	)
 	(symbol
 		(lib_id "Device:C")
 		(at 381 292.1 0)
@@ -17030,15 +17160,6 @@
 				)
 			)
 		)
-		(instances
-			(project "hub-tusb8041"
-				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/0f095ef7-d9a2-49c5-bda9-81a472cd1343"
-					(reference "C99")
-					(unit 1)
-				)
-			)
-		)
-	
 		(property "JLCPCB Class" "Basic"
 			(at 381 292.1 0)
 			(hide yes)
@@ -17056,7 +17177,16 @@
 					(size 1.27 1.27)
 				)
 			)
-		))
+		)
+		(instances
+			(project "hub-tusb8041"
+				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/0f095ef7-d9a2-49c5-bda9-81a472cd1343"
+					(reference "C99")
+					(unit 1)
+				)
+			)
+		)
+	)
 	(symbol
 		(lib_id "Device:C")
 		(at 393.7 292.1 0)
@@ -17139,15 +17269,6 @@
 				)
 			)
 		)
-		(instances
-			(project "hub-tusb8041"
-				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/0f095ef7-d9a2-49c5-bda9-81a472cd1343"
-					(reference "C100")
-					(unit 1)
-				)
-			)
-		)
-	
 		(property "JLCPCB Class" "Basic"
 			(at 393.7 292.1 0)
 			(hide yes)
@@ -17165,7 +17286,16 @@
 					(size 1.27 1.27)
 				)
 			)
-		))
+		)
+		(instances
+			(project "hub-tusb8041"
+				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/0f095ef7-d9a2-49c5-bda9-81a472cd1343"
+					(reference "C100")
+					(unit 1)
+				)
+			)
+		)
+	)
 	(symbol
 		(lib_id "Device:R")
 		(at 406.4 292.1 0)
@@ -17246,15 +17376,6 @@
 				)
 			)
 		)
-		(instances
-			(project "hub-tusb8041"
-				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/0f095ef7-d9a2-49c5-bda9-81a472cd1343"
-					(reference "R74")
-					(unit 1)
-				)
-			)
-		)
-	
 		(property "JLCPCB Class" "Basic"
 			(at 406.4 292.1 0)
 			(hide yes)
@@ -17272,7 +17393,16 @@
 					(size 1.27 1.27)
 				)
 			)
-		))
+		)
+		(instances
+			(project "hub-tusb8041"
+				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/0f095ef7-d9a2-49c5-bda9-81a472cd1343"
+					(reference "R74")
+					(unit 1)
+				)
+			)
+		)
+	)
 	(symbol
 		(lib_id "power:GND")
 		(at 83.82 73.66 0)
@@ -22119,6 +22249,178 @@
 			(project "hub-tusb8041"
 				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/0f095ef7-d9a2-49c5-bda9-81a472cd1343"
 					(reference "#PWR0251")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 299.72 104.14 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f49cbf3e-8d4c-4da2-90b7-d52f86eec057")
+		(property "Reference" "C151"
+			(at 300.355 101.6 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "1uF 50V"
+			(at 300.355 106.68 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 299.72 104.14 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8556213788459761664"
+			(at 299.72 104.14 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 299.72 104.14 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C15849"
+			(at 299.72 104.14 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL10A105KB8NNNC"
+			(at 299.72 104.14 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro Mechanics"
+			(at 299.72 104.14 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Class" "Basic"
+			(at 299.72 104.14 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB PCBA" "Economic and Standard"
+			(at 299.72 104.14 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "hub-tusb8041"
+				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/0f095ef7-d9a2-49c5-bda9-81a472cd1343"
+					(reference "C151")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 299.72 110.49 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "9f3b127a-dee9-4c68-a29f-460b27d0d547")
+		(property "Reference" "#PWR0395"
+			(at 299.72 116.84 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 299.72 114.3 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 299.72 110.49 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 299.72 110.49 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 299.72 110.49 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "hub-tusb8041"
+				(path "/e3e09dbe-fb86-4b52-bdab-c9a98eb3390c/0f095ef7-d9a2-49c5-bda9-81a472cd1343"
+					(reference "#PWR0395")
 					(unit 1)
 				)
 			)
