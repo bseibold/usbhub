@@ -128,7 +128,8 @@ Use a current-limited supply and a USB port that may break.
 - [ ] Unplugging and plugging in the charger under load: do the devices stay connected?
       [PWR-05]
 - [ ] Actual cutoff voltage of U5 [PWR-03]
-- [ ] `uhubctl`: every port switches its VBUS alone, for USB 2 and USB 3 [USB-04]
+- [ ] `uhubctl`: every port switches its VBUS alone, for USB 2 and USB 3;
+      the chip follows its pin straps, not a stored configuration [USB-04, USB-07]
 - [ ] What the PC sees: self-powered or not, `bMaxPower` [USB-08]
 - [ ] Current advertised by J4 on CC, and whether it matches the 2 A limit; VCONN for
       active cables [USB-05, USB-09]
@@ -137,6 +138,12 @@ Use a current-limited supply and a USB port that may break.
 - [ ] Shorted port: current, heat, fault LED, behaviour of the other ports
       [PWR-07, PWR-12]
 - [ ] Voltage at the ports under load [PWR-08]
+- [ ] 1.2 V and 3.3 V rails: ripple at full traffic [PWR-09]
+- [ ] Fault signal: low enough for the hub chip while the fault LED's capacitor charges [PWR-11]
+- [ ] J4: attach and detach are detected, also after switching the port off and on [USB-12]
+- [ ] Crystal: frequency and reliable start [SI-04]
 - [ ] Current drawn in suspend [USB-10]
+- [ ] Before ordering: part rotations in the JLCPCB preview [PCB-07]
+- [ ] Case: fit of the joint, the plugs and the threaded inserts [MECH-01, MECH-02]
 - [ ] Temperatures of U1, U5, U6, port switches, connectors and lid at 3 A in the closed case
       [SAFE-01, SAFE-02]
