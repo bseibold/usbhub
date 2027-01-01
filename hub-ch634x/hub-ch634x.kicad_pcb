@@ -38435,6 +38435,54 @@
 			(justify mirror)
 		)
 	)
+	(gr_text "© 2027 Bernhard Seibold"
+		(at 152 94.1 0)
+		(layer "B.SilkS")
+		(uuid "478195d8-9499-47be-8341-ab1403194feb")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "github.com/bseibold/usbhub"
+		(at 152 95.9 0)
+		(layer "B.SilkS")
+		(uuid "c17d67ea-4031-4f79-9b0c-731dd6cc2a51")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "CERN-OHL-S-2.0"
+		(at 152 91.7 0)
+		(layer "B.SilkS")
+		(uuid "bb10abb2-0efa-4bf4-ab54-b87ce2c3abe8")
+		(effects
+			(font
+				(size 1.5 1.5)
+				(thickness 0.2)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "CH634X USB hub"
+		(at 152 88.6 0)
+		(layer "B.SilkS")
+		(uuid "d24d93ab-f2af-474a-b103-2bcdcf6cec43")
+		(effects
+			(font
+				(size 2 2)
+				(thickness 0.3)
+			)
+			(justify mirror)
+		)
+	)
 	(gr_text "B.Cu    35 um     other signals, power, GND"
 		(at 39.95 187 0)
 		(layer "Cmts.User")

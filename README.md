@@ -23,7 +23,7 @@ There are two variants: a simple one, and one with USB Power Delivery.
 | Supply | PC, or 5 V over a second USB-C connector | PC, or USB PD charger up to 28 V / 5 A |
 | Microcontroller | none | STM32G071 (no firmware yet) |
 | Schematic | done | done |
-| Board | routed, 4 layers, 1.2 mm (JLC04121H-7628) | not laid out |
+| Board | routed, 4 layers, 1.2 mm (JLC04121H-7628) | routed, 4 layers, 1.2 mm (JLC04121H-7628), 100 × 100 mm |
 
 Both connect to the PC over USB-C and have ESD protection on all ports, a
 status LED, one LED per port and red LEDs for faults.
